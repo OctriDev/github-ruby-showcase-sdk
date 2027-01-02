@@ -7,7 +7,7 @@ module OctridevGithub
   module ActionsListJobsForWorkflowRunFilter
     LATEST = 'latest'
     ALL = 'all'
-    VALUES = ['latest', 'all'].freeze
+    VALUES = %w[latest all].freeze
     def self.from_value(value)
       value
     end
@@ -28,9 +28,9 @@ module OctridevGithub
     REQUESTED = 'requested'
     WAITING = 'waiting'
     PENDING = 'pending'
-    VALUES = [
-      'completed', 'action_required', 'cancelled', 'failure', 'neutral', 'skipped', 'stale', 'success',
-      'timed_out', 'in_progress', 'queued', 'requested', 'waiting', 'pending'
+    VALUES = %w[
+      completed action_required cancelled failure neutral skipped stale success
+      timed_out in_progress queued requested waiting pending
     ].freeze
     def self.from_value(value)
       value

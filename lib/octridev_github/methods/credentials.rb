@@ -11,8 +11,7 @@ module OctridevGithub
           credentials: 'credentials'
         }.freeze
         REQUIRED_FIELDS = %i[credentials].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] A list of credentials to be revoked, up to 1000

@@ -132,21 +132,92 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[owner description homepage language mirror_url license].freeze
 
-    attr_reader :id, :node_id, :name, :full_name, :private, :html_url, :description, :fork, :url,
-                :created_at, :updated_at, :pushed_at, :homepage, :size, :stargazers_count,
-                :watchers_count, :language, :forks_count, :open_issues_count, :master_branch,
-                :default_branch, :score, :forks_url, :keys_url, :collaborators_url, :teams_url,
-                :hooks_url, :issue_events_url, :events_url, :assignees_url, :branches_url, :tags_url,
-                :blobs_url, :git_tags_url, :git_refs_url, :trees_url, :statuses_url, :languages_url,
-                :stargazers_url, :contributors_url, :subscribers_url, :subscription_url, :commits_url,
-                :git_commits_url, :comments_url, :issue_comment_url, :contents_url, :compare_url,
-                :merges_url, :archive_url, :downloads_url, :issues_url, :pulls_url, :milestones_url,
-                :notifications_url, :labels_url, :releases_url, :deployments_url, :git_url, :ssh_url,
-                :clone_url, :svn_url, :forks, :open_issues, :watchers, :topics, :mirror_url,
-                :has_issues, :has_projects, :has_pages, :has_wiki, :has_downloads, :has_discussions,
-                :has_pull_requests, :archived, :permissions, :text_matches, :temp_clone_token,
-                :allow_merge_commit, :allow_squash_merge, :allow_rebase_merge, :allow_auto_merge,
-                :delete_branch_on_merge, :allow_forking, :is_template, :web_commit_signoff_required
+    attr_reader :id,
+                :node_id,
+                :name,
+                :full_name,
+                :private,
+                :html_url,
+                :description,
+                :fork,
+                :url,
+                :created_at,
+                :updated_at,
+                :pushed_at,
+                :homepage,
+                :size,
+                :stargazers_count,
+                :watchers_count,
+                :language,
+                :forks_count,
+                :open_issues_count,
+                :master_branch,
+                :default_branch,
+                :score,
+                :forks_url,
+                :keys_url,
+                :collaborators_url,
+                :teams_url,
+                :hooks_url,
+                :issue_events_url,
+                :events_url,
+                :assignees_url,
+                :branches_url,
+                :tags_url,
+                :blobs_url,
+                :git_tags_url,
+                :git_refs_url,
+                :trees_url,
+                :statuses_url,
+                :languages_url,
+                :stargazers_url,
+                :contributors_url,
+                :subscribers_url,
+                :subscription_url,
+                :commits_url,
+                :git_commits_url,
+                :comments_url,
+                :issue_comment_url,
+                :contents_url,
+                :compare_url,
+                :merges_url,
+                :archive_url,
+                :downloads_url,
+                :issues_url,
+                :pulls_url,
+                :milestones_url,
+                :notifications_url,
+                :labels_url,
+                :releases_url,
+                :deployments_url,
+                :git_url,
+                :ssh_url,
+                :clone_url,
+                :svn_url,
+                :forks,
+                :open_issues,
+                :watchers,
+                :topics,
+                :mirror_url,
+                :has_issues,
+                :has_projects,
+                :has_pages,
+                :has_wiki,
+                :has_downloads,
+                :has_discussions,
+                :has_pull_requests,
+                :archived,
+                :permissions,
+                :text_matches,
+                :temp_clone_token,
+                :allow_merge_commit,
+                :allow_squash_merge,
+                :allow_rebase_merge,
+                :allow_auto_merge,
+                :delete_branch_on_merge,
+                :allow_forking,
+                :is_template,
+                :web_commit_signoff_required
     # @return [NullableSimpleUser] A GitHub user.
     attr_reader :owner
     # @return [RepoSearchResultItemPullRequestCreationPolicy] The policy
@@ -180,7 +251,7 @@ module OctridevGithub
   module RepoSearchResultItemPullRequestCreationPolicy
     ALL = 'all'
     COLLABORATORS_ONLY = 'collaborators_only'
-    VALUES = ['all', 'collaborators_only'].freeze
+    VALUES = %w[all collaborators_only].freeze
     def self.from_value(value)
       value
     end
@@ -189,7 +260,7 @@ module OctridevGithub
   module SearchCodeOrder
     DESC = 'desc'
     ASC = 'asc'
-    VALUES = ['desc', 'asc'].freeze
+    VALUES = %w[desc asc].freeze
     def self.from_value(value)
       value
     end
@@ -206,7 +277,7 @@ module OctridevGithub
   module SearchCommitsOrder
     DESC = 'desc'
     ASC = 'asc'
-    VALUES = ['desc', 'asc'].freeze
+    VALUES = %w[desc asc].freeze
     def self.from_value(value)
       value
     end
@@ -215,7 +286,7 @@ module OctridevGithub
   module SearchCommitsSort
     AUTHOR_DATE = 'author-date'
     COMMITTER_DATE = 'committer-date'
-    VALUES = ['author-date', 'committer-date'].freeze
+    VALUES = %w[author-date committer-date].freeze
     def self.from_value(value)
       value
     end
@@ -224,7 +295,7 @@ module OctridevGithub
   module SearchIssuesAndPullRequestsSearchType
     SEMANTIC = 'semantic'
     HYBRID = 'hybrid'
-    VALUES = ['semantic', 'hybrid'].freeze
+    VALUES = %w[semantic hybrid].freeze
     def self.from_value(value)
       value
     end
@@ -255,7 +326,7 @@ module OctridevGithub
   module SearchLabelsSort
     CREATED = 'created'
     UPDATED = 'updated'
-    VALUES = ['created', 'updated'].freeze
+    VALUES = %w[created updated].freeze
     def self.from_value(value)
       value
     end
@@ -266,7 +337,7 @@ module OctridevGithub
     FORKS = 'forks'
     HELP_WANTED_ISSUES = 'help-wanted-issues'
     UPDATED = 'updated'
-    VALUES = ['stars', 'forks', 'help-wanted-issues', 'updated'].freeze
+    VALUES = %w[stars forks help-wanted-issues updated].freeze
     def self.from_value(value)
       value
     end
@@ -278,8 +349,7 @@ module OctridevGithub
       indices: 'indices'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :text, :indices
@@ -341,6 +411,7 @@ module OctridevGithub
   module SearchResultTextMatches
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| ::OctridevGithub::SearchResultTextMatchesItem.from_hash(item) }
     end
   end
@@ -349,7 +420,7 @@ module OctridevGithub
     FOLLOWERS = 'followers'
     REPOSITORIES = 'repositories'
     JOINED = 'joined'
-    VALUES = ['followers', 'repositories', 'joined'].freeze
+    VALUES = %w[followers repositories joined].freeze
     def self.from_value(value)
       value
     end
@@ -363,8 +434,7 @@ module OctridevGithub
       relation_type: 'relation_type'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name, :topic_id, :relation_type
@@ -427,8 +497,7 @@ module OctridevGithub
       relation_type: 'relation_type'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name, :topic_id, :relation_type
@@ -525,9 +594,22 @@ module OctridevGithub
       aliases
     ].freeze
 
-    attr_reader :name, :display_name, :short_description, :description, :created_by, :released,
-                :created_at, :updated_at, :featured, :curated, :score, :repository_count, :logo_url,
-                :text_matches, :related, :aliases
+    attr_reader :name,
+                :display_name,
+                :short_description,
+                :description,
+                :created_by,
+                :released,
+                :created_at,
+                :updated_at,
+                :featured,
+                :curated,
+                :score,
+                :repository_count,
+                :logo_url,
+                :text_matches,
+                :related,
+                :aliases
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -603,11 +685,40 @@ module OctridevGithub
       gravatar_id name bio email location hireable blog company suspended_at
     ].freeze
 
-    attr_reader :login, :id, :node_id, :avatar_url, :gravatar_id, :url, :html_url, :followers_url,
-                :subscriptions_url, :organizations_url, :repos_url, :received_events_url, :type,
-                :score, :following_url, :gists_url, :starred_url, :events_url, :public_repos,
-                :public_gists, :followers, :following, :created_at, :updated_at, :name, :bio, :email,
-                :location, :site_admin, :hireable, :text_matches, :blog, :company, :suspended_at,
+    attr_reader :login,
+                :id,
+                :node_id,
+                :avatar_url,
+                :gravatar_id,
+                :url,
+                :html_url,
+                :followers_url,
+                :subscriptions_url,
+                :organizations_url,
+                :repos_url,
+                :received_events_url,
+                :type,
+                :score,
+                :following_url,
+                :gists_url,
+                :starred_url,
+                :events_url,
+                :public_repos,
+                :public_gists,
+                :followers,
+                :following,
+                :created_at,
+                :updated_at,
+                :name,
+                :bio,
+                :email,
+                :location,
+                :site_admin,
+                :hireable,
+                :text_matches,
+                :blog,
+                :company,
+                :suspended_at,
                 :user_view_type
 
     def initialize(**attributes)

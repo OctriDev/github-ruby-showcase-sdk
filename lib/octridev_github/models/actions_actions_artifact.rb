@@ -9,8 +9,7 @@ module OctridevGithub
       days: 'days'
     }.freeze
     REQUIRED_FIELDS = %i[days].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of days to retain checks, workflow runs, commit
@@ -41,8 +40,7 @@ module OctridevGithub
       maximum_allowed_days: 'maximum_allowed_days'
     }.freeze
     REQUIRED_FIELDS = %i[days maximum_allowed_days].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of days checks, workflow runs, commit statuses,

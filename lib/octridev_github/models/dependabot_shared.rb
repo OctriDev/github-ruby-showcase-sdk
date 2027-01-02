@@ -211,7 +211,7 @@ module OctridevGithub
     DIRECT = 'direct'
     TRANSITIVE = 'transitive'
     INCONCLUSIVE = 'inconclusive'
-    VALUES = ['unknown', 'direct', 'transitive', 'inconclusive'].freeze
+    VALUES = %w[unknown direct transitive inconclusive].freeze
     def self.from_value(value)
       value
     end
@@ -220,7 +220,7 @@ module OctridevGithub
   module DependabotAlertDependencyScope
     DEVELOPMENT = 'development'
     RUNTIME = 'runtime'
-    VALUES = ['development', 'runtime'].freeze
+    VALUES = %w[development runtime].freeze
     def self.from_value(value)
       value
     end
@@ -232,7 +232,7 @@ module OctridevGithub
     NO_BANDWIDTH = 'no_bandwidth'
     NOT_USED = 'not_used'
     TOLERABLE_RISK = 'tolerable_risk'
-    VALUES = ['fix_started', 'inaccurate', 'no_bandwidth', 'not_used', 'tolerable_risk'].freeze
+    VALUES = %w[fix_started inaccurate no_bandwidth not_used tolerable_risk].freeze
     def self.from_value(value)
       value
     end
@@ -243,7 +243,7 @@ module OctridevGithub
     DISMISSED = 'dismissed'
     FIXED = 'fixed'
     OPEN = 'open'
-    VALUES = ['auto_dismissed', 'dismissed', 'fixed', 'open'].freeze
+    VALUES = %w[auto_dismissed dismissed fixed open].freeze
     def self.from_value(value)
       value
     end
@@ -256,8 +256,7 @@ module OctridevGithub
       login: 'login'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The unique identifier of the user.
@@ -342,7 +341,7 @@ module OctridevGithub
     APPROVED = 'approved'
     REJECTED = 'rejected'
     CANCELLED = 'cancelled'
-    VALUES = ['pending', 'approved', 'rejected', 'cancelled'].freeze
+    VALUES = %w[pending approved rejected cancelled].freeze
     def self.from_value(value)
       value
     end
@@ -355,8 +354,7 @@ module OctridevGithub
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[ecosystem name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The package's language or package management ecosystem.
@@ -390,8 +388,7 @@ module OctridevGithub
       vector_string: 'vector_string'
     }.freeze
     REQUIRED_FIELDS = %i[score vector_string].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[vector_string].freeze
 
     # @return [Float] The overall CVSS score of the advisory.
@@ -424,8 +421,7 @@ module OctridevGithub
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[cwe_id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The unique CWE ID.
@@ -495,8 +491,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The URL of the reference.
@@ -643,7 +638,7 @@ module OctridevGithub
   module DependabotAlertSecurityAdvisoryClassification
     GENERAL = 'general'
     MALWARE = 'malware'
-    VALUES = ['general', 'malware'].freeze
+    VALUES = %w[general malware].freeze
     def self.from_value(value)
       value
     end
@@ -652,7 +647,7 @@ module OctridevGithub
   module DependabotAlertSecurityAdvisoryIdentifiersItemType
     CVE = 'CVE'
     GHSA = 'GHSA'
-    VALUES = ['CVE', 'GHSA'].freeze
+    VALUES = %w[CVE GHSA].freeze
     def self.from_value(value)
       value
     end
@@ -663,7 +658,7 @@ module OctridevGithub
     MEDIUM = 'medium'
     HIGH = 'high'
     CRITICAL = 'critical'
-    VALUES = ['low', 'medium', 'high', 'critical'].freeze
+    VALUES = %w[low medium high critical].freeze
     def self.from_value(value)
       value
     end

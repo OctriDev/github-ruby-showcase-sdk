@@ -111,6 +111,7 @@ module OctridevGithub
   class RepositoryRuleViolationError
     include ReposCreateOrUpdateFileContentsConflictError
     include GitCreateBlobUnprocessableEntityError
+
     FIELDS = {
       message: 'message',
       documentation_url: 'documentation_url',

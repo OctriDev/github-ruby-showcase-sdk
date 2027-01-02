@@ -12,8 +12,7 @@ module OctridevGithub
           devcontainer_path: 'devcontainer_path'
         }.freeze
         REQUIRED_FIELDS = %i[location devcontainer_path].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[devcontainer_path].freeze
 
         attr_reader :location, :devcontainer_path
@@ -76,6 +75,7 @@ module OctridevGithub
 
       class CodespacesListRepoSecretsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           secrets: 'secrets'
@@ -119,8 +119,7 @@ module OctridevGithub
           key_id: 'key_id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Value for your secret, encrypted with LibSodium using the
@@ -214,6 +213,7 @@ module OctridevGithub
 
       class CodespacesListForAuthenticatedUserResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           codespaces: 'codespaces'
@@ -253,6 +253,7 @@ module OctridevGithub
 
       class CodespacesListSecretsForAuthenticatedUserResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           secrets: 'secrets'
@@ -297,8 +298,7 @@ module OctridevGithub
           selected_repository_ids: 'selected_repository_ids'
         }.freeze
         REQUIRED_FIELDS = %i[key_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Value for your secret, encrypted with LibSodium using the
@@ -333,6 +333,7 @@ module OctridevGithub
 
       class CodespacesListRepositoriesForSecretForAuthenticatedUserResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           repositories: 'repositories'
@@ -375,8 +376,7 @@ module OctridevGithub
           selected_repository_ids: 'selected_repository_ids'
         }.freeze
         REQUIRED_FIELDS = %i[selected_repository_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] An array of repository ids for which a codespace
@@ -411,8 +411,7 @@ module OctridevGithub
           recent_folders: 'recent_folders'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] A valid machine to transition this codespace to.
@@ -444,6 +443,7 @@ module OctridevGithub
 
       class CodespacesCodespaceMachinesForAuthenticatedUserResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           machines: 'machines'
@@ -487,8 +487,7 @@ module OctridevGithub
           private: 'private'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] A name for the new repository.
@@ -519,7 +518,7 @@ module OctridevGithub
         SOUTHEAST_ASIA = 'SoutheastAsia'
         US_EAST = 'UsEast'
         US_WEST = 'UsWest'
-        VALUES = ['EuropeWest', 'SoutheastAsia', 'UsEast', 'UsWest'].freeze
+        VALUES = %w[EuropeWest SoutheastAsia UsEast UsWest].freeze
         def self.from_value(value)
           value
         end
@@ -530,7 +529,7 @@ module OctridevGithub
         SOUTHEAST_ASIA = 'SoutheastAsia'
         US_EAST = 'UsEast'
         US_WEST = 'UsWest'
-        VALUES = ['EuropeWest', 'SoutheastAsia', 'UsEast', 'UsWest'].freeze
+        VALUES = %w[EuropeWest SoutheastAsia UsEast UsWest].freeze
         def self.from_value(value)
           value
         end
@@ -540,7 +539,7 @@ module OctridevGithub
         ALL = 'all'
         PRIVATE = 'private'
         SELECTED = 'selected'
-        VALUES = ['all', 'private', 'selected'].freeze
+        VALUES = %w[all private selected].freeze
         def self.from_value(value)
           value
         end
@@ -551,8 +550,8 @@ module OctridevGithub
         SELECTED_MEMBERS = 'selected_members'
         ALL_MEMBERS = 'all_members'
         ALL_MEMBERS_AND_OUTSIDE_COLLABORATORS = 'all_members_and_outside_collaborators'
-        VALUES = [
-          'disabled', 'selected_members', 'all_members', 'all_members_and_outside_collaborators'
+        VALUES = %w[
+          disabled selected_members all_members all_members_and_outside_collaborators
         ].freeze
         def self.from_value(value)
           value

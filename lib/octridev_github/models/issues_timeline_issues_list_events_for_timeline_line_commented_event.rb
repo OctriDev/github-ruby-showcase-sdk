@@ -7,6 +7,7 @@ module OctridevGithub
   # Timeline Line Commented Event
   class TimelineLineCommentedEvent
     include TimelineIssueEvents
+
     FIELDS = {
       event: 'event',
       node_id: 'node_id',
@@ -45,8 +46,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = %i[href].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href
@@ -74,8 +74,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = %i[href].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href
@@ -137,6 +136,7 @@ module OctridevGithub
   # Timeline Reviewed Event
   class TimelineReviewedEvent
     include TimelineIssueEvents
+
     FIELDS = {
       event: 'event',
       id: 'id',
@@ -172,8 +172,16 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[body updated_at].freeze
 
-    attr_reader :event, :node_id, :state, :html_url, :pull_request_url, :links, :submitted_at,
-                :updated_at, :body_html, :body_text
+    attr_reader :event,
+                :node_id,
+                :state,
+                :html_url,
+                :pull_request_url,
+                :links,
+                :submitted_at,
+                :updated_at,
+                :body_html,
+                :body_text
     # @return [Integer] Unique identifier of the review
     attr_reader :id
     # @return [SimpleUser] A GitHub user.
@@ -207,6 +215,7 @@ module OctridevGithub
   # Timeline Unassigned Issue Event
   class TimelineUnassignedIssueEvent
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',

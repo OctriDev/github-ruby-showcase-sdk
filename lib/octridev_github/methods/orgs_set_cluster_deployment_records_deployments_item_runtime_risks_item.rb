@@ -11,8 +11,8 @@ module OctridevGithub
         INTERNET_EXPOSED = 'internet-exposed'
         LATERAL_MOVEMENT = 'lateral-movement'
         SENSITIVE_DATA = 'sensitive-data'
-        VALUES = [
-          'critical-resource', 'internet-exposed', 'lateral-movement', 'sensitive-data'
+        VALUES = %w[
+          critical-resource internet-exposed lateral-movement sensitive-data
         ].freeze
         def self.from_value(value)
           value
@@ -23,7 +23,7 @@ module OctridevGithub
         ALL = 'all'
         PRIVATE = 'private'
         NONE = 'none'
-        VALUES = ['all', 'private', 'none'].freeze
+        VALUES = %w[all private none].freeze
         def self.from_value(value)
           value
         end
@@ -32,7 +32,7 @@ module OctridevGithub
       module OrgsCreateClusterDeploymentRecordsJobDeploymentsItemStatus
         DEPLOYED = 'deployed'
         DECOMMISSIONED = 'decommissioned'
-        VALUES = ['deployed', 'decommissioned'].freeze
+        VALUES = %w[deployed decommissioned].freeze
         def self.from_value(value)
           value
         end
@@ -41,7 +41,7 @@ module OctridevGithub
       module OrgsSetMembershipForUserRole
         ADMIN = 'admin'
         MEMBER = 'member'
-        VALUES = ['admin', 'member'].freeze
+        VALUES = %w[admin member].freeze
         def self.from_value(value)
           value
         end
@@ -50,7 +50,7 @@ module OctridevGithub
       module OrgsCreateArtifactDeploymentRecordStatus
         DEPLOYED = 'deployed'
         DECOMMISSIONED = 'decommissioned'
-        VALUES = ['deployed', 'decommissioned'].freeze
+        VALUES = %w[deployed decommissioned].freeze
         def self.from_value(value)
           value
         end
@@ -60,7 +60,7 @@ module OctridevGithub
         ACTIVE = 'active'
         EOL = 'eol'
         DELETED = 'deleted'
-        VALUES = ['active', 'eol', 'deleted'].freeze
+        VALUES = %w[active eol deleted].freeze
         def self.from_value(value)
           value
         end
@@ -69,7 +69,7 @@ module OctridevGithub
       module OrgsReviewPatGrantRequestAction
         APPROVE = 'approve'
         DENY = 'deny'
-        VALUES = ['approve', 'deny'].freeze
+        VALUES = %w[approve deny].freeze
         def self.from_value(value)
           value
         end
@@ -86,7 +86,7 @@ module OctridevGithub
       module OrgsEnableOrDisableSecurityProductOnAllOrgReposQuerySuite
         DEFAULT = 'default'
         EXTENDED = 'extended'
-        VALUES = ['default', 'extended'].freeze
+        VALUES = %w[default extended].freeze
         def self.from_value(value)
           value
         end

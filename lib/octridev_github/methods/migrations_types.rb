@@ -176,8 +176,7 @@ module OctridevGithub
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The new Git author email.
@@ -313,7 +312,7 @@ module OctridevGithub
       module MigrationsSetLfsPreferenceUseLfs
         OPT_IN = 'opt_in'
         OPT_OUT = 'opt_out'
-        VALUES = ['opt_in', 'opt_out'].freeze
+        VALUES = %w[opt_in opt_out].freeze
         def self.from_value(value)
           value
         end
@@ -324,7 +323,7 @@ module OctridevGithub
         TFVC = 'tfvc'
         GIT = 'git'
         MERCURIAL = 'mercurial'
-        VALUES = ['subversion', 'tfvc', 'git', 'mercurial'].freeze
+        VALUES = %w[subversion tfvc git mercurial].freeze
         def self.from_value(value)
           value
         end
@@ -335,7 +334,7 @@ module OctridevGithub
         GIT = 'git'
         MERCURIAL = 'mercurial'
         TFVC = 'tfvc'
-        VALUES = ['subversion', 'git', 'mercurial', 'tfvc'].freeze
+        VALUES = %w[subversion git mercurial tfvc].freeze
         def self.from_value(value)
           value
         end

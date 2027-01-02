@@ -392,8 +392,7 @@ module OctridevGithub
           dsse_envelope: 'dsseEnvelope'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :media_type, :verification_material, :dsse_envelope
@@ -455,8 +454,7 @@ module OctridevGithub
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The ID of the attestation.
@@ -489,8 +487,7 @@ module OctridevGithub
           dsse_envelope: 'dsseEnvelope'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :media_type, :verification_material, :dsse_envelope

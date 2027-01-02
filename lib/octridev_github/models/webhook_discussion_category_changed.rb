@@ -25,8 +25,16 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created_at, :description, :emoji, :id, :is_answerable, :name, :node_id,
-                :repository_id, :slug, :updated_at
+    attr_reader :created_at,
+                :description,
+                :emoji,
+                :id,
+                :is_answerable,
+                :name,
+                :node_id,
+                :repository_id,
+                :slug,
+                :updated_at
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)

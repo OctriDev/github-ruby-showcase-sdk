@@ -8,7 +8,7 @@ module OctridevGithub
     MERGE = 'MERGE'
     SQUASH = 'SQUASH'
     REBASE = 'REBASE'
-    VALUES = ['MERGE', 'SQUASH', 'REBASE'].freeze
+    VALUES = %w[MERGE SQUASH REBASE].freeze
     def self.from_value(value)
       value
     end
@@ -32,6 +32,7 @@ module OctridevGithub
   class RepositoryRuleNonFastForward
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type'
     }.freeze
@@ -119,7 +120,7 @@ module OctridevGithub
     TEAM = 'Team'
     INTEGRATION_INSTALLATION = 'IntegrationInstallation'
     REPOSITORY_ROLE = 'RepositoryRole'
-    VALUES = ['User', 'Team', 'IntegrationInstallation', 'RepositoryRole'].freeze
+    VALUES = %w[User Team IntegrationInstallation RepositoryRole].freeze
     def self.from_value(value)
       value
     end
@@ -179,7 +180,7 @@ module OctridevGithub
     ERRORS = 'errors'
     ERRORS_AND_WARNINGS = 'errors_and_warnings'
     ALL = 'all'
-    VALUES = ['none', 'errors', 'errors_and_warnings', 'all'].freeze
+    VALUES = %w[none errors errors_and_warnings all].freeze
     def self.from_value(value)
       value
     end
@@ -191,7 +192,7 @@ module OctridevGithub
     HIGH_OR_HIGHER = 'high_or_higher'
     MEDIUM_OR_HIGHER = 'medium_or_higher'
     ALL = 'all'
-    VALUES = ['none', 'critical', 'high_or_higher', 'medium_or_higher', 'all'].freeze
+    VALUES = %w[none critical high_or_higher medium_or_higher all].freeze
     def self.from_value(value)
       value
     end
@@ -333,8 +334,7 @@ module OctridevGithub
       integration_id: 'integration_id'
     }.freeze
     REQUIRED_FIELDS = %i[context].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The status check context name that must be present on the
@@ -371,8 +371,7 @@ module OctridevGithub
       sha: 'sha'
     }.freeze
     REQUIRED_FIELDS = %i[path repository_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The path to the workflow file
@@ -485,6 +484,7 @@ module OctridevGithub
   class RepositoryRulePullRequest
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -524,7 +524,7 @@ module OctridevGithub
     MERGE = 'merge'
     SQUASH = 'squash'
     REBASE = 'rebase'
-    VALUES = ['merge', 'squash', 'rebase'].freeze
+    VALUES = %w[merge squash rebase].freeze
     def self.from_value(value)
       value
     end
@@ -549,8 +549,7 @@ module OctridevGithub
       required_deployment_environments: 'required_deployment_environments'
     }.freeze
     REQUIRED_FIELDS = %i[required_deployment_environments].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] The environments that must be successfully
@@ -580,6 +579,7 @@ module OctridevGithub
   class RepositoryRuleRequiredDeployments
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -633,6 +633,7 @@ module OctridevGithub
   class RepositoryRuleRequiredLinearHistory
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type'
     }.freeze

@@ -13,8 +13,7 @@ module OctridevGithub
       pull: 'pull'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :admin, :maintain, :push, :triage, :pull
@@ -46,8 +45,7 @@ module OctridevGithub
       node_id: 'node_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[url].freeze
 
     attr_reader :key, :name, :spdx_id, :url, :node_id
@@ -200,21 +198,90 @@ module OctridevGithub
       security_and_analysis
     ].freeze
 
-    attr_reader :id, :node_id, :name, :full_name, :private, :html_url, :description, :fork, :url,
-                :archive_url, :assignees_url, :blobs_url, :branches_url, :collaborators_url,
-                :comments_url, :commits_url, :compare_url, :contents_url, :contributors_url,
-                :deployments_url, :downloads_url, :events_url, :forks_url, :git_commits_url,
-                :git_refs_url, :git_tags_url, :git_url, :issue_comment_url, :issue_events_url,
-                :issues_url, :keys_url, :labels_url, :languages_url, :merges_url, :milestones_url,
-                :notifications_url, :pulls_url, :releases_url, :ssh_url, :stargazers_url,
-                :statuses_url, :subscribers_url, :subscription_url, :tags_url, :teams_url, :trees_url,
-                :clone_url, :mirror_url, :hooks_url, :svn_url, :homepage, :language, :forks_count,
-                :stargazers_count, :watchers_count, :default_branch, :open_issues_count, :is_template,
-                :topics, :has_issues, :has_projects, :has_wiki, :has_pages, :has_downloads,
-                :has_discussions, :has_pull_requests, :archived, :disabled, :visibility, :pushed_at,
-                :created_at, :updated_at, :permissions, :role_name, :temp_clone_token,
-                :delete_branch_on_merge, :subscribers_count, :network_count, :license, :forks,
-                :open_issues, :watchers, :allow_forking, :web_commit_signoff_required,
+    attr_reader :id,
+                :node_id,
+                :name,
+                :full_name,
+                :private,
+                :html_url,
+                :description,
+                :fork,
+                :url,
+                :archive_url,
+                :assignees_url,
+                :blobs_url,
+                :branches_url,
+                :collaborators_url,
+                :comments_url,
+                :commits_url,
+                :compare_url,
+                :contents_url,
+                :contributors_url,
+                :deployments_url,
+                :downloads_url,
+                :events_url,
+                :forks_url,
+                :git_commits_url,
+                :git_refs_url,
+                :git_tags_url,
+                :git_url,
+                :issue_comment_url,
+                :issue_events_url,
+                :issues_url,
+                :keys_url,
+                :labels_url,
+                :languages_url,
+                :merges_url,
+                :milestones_url,
+                :notifications_url,
+                :pulls_url,
+                :releases_url,
+                :ssh_url,
+                :stargazers_url,
+                :statuses_url,
+                :subscribers_url,
+                :subscription_url,
+                :tags_url,
+                :teams_url,
+                :trees_url,
+                :clone_url,
+                :mirror_url,
+                :hooks_url,
+                :svn_url,
+                :homepage,
+                :language,
+                :forks_count,
+                :stargazers_count,
+                :watchers_count,
+                :default_branch,
+                :open_issues_count,
+                :is_template,
+                :topics,
+                :has_issues,
+                :has_projects,
+                :has_wiki,
+                :has_pages,
+                :has_downloads,
+                :has_discussions,
+                :has_pull_requests,
+                :archived,
+                :disabled,
+                :visibility,
+                :pushed_at,
+                :created_at,
+                :updated_at,
+                :permissions,
+                :role_name,
+                :temp_clone_token,
+                :delete_branch_on_merge,
+                :subscribers_count,
+                :network_count,
+                :license,
+                :forks,
+                :open_issues,
+                :watchers,
+                :allow_forking,
+                :web_commit_signoff_required,
                 :security_and_analysis
     # @return [SimpleUser] A GitHub user.
     attr_reader :owner
@@ -252,7 +319,7 @@ module OctridevGithub
   module NullableMinimalRepositoryPullRequestCreationPolicy
     ALL = 'all'
     COLLABORATORS_ONLY = 'collaborators_only'
-    VALUES = ['all', 'collaborators_only'].freeze
+    VALUES = %w[all collaborators_only].freeze
     def self.from_value(value)
       value
     end
@@ -331,7 +398,7 @@ module OctridevGithub
     DOCKER = 'docker'
     NUGET = 'nuget'
     CONTAINER = 'container'
-    VALUES = ['npm', 'maven', 'rubygems', 'docker', 'nuget', 'container'].freeze
+    VALUES = %w[npm maven rubygems docker nuget container].freeze
     def self.from_value(value)
       value
     end
@@ -340,7 +407,7 @@ module OctridevGithub
   module PackageVisibility
     PRIVATE = 'private'
     PUBLIC = 'public'
-    VALUES = ['private', 'public'].freeze
+    VALUES = %w[private public].freeze
     def self.from_value(value)
       value
     end
@@ -349,7 +416,7 @@ module OctridevGithub
   module PackagesGetAllPackageVersionsForPackageOwnedByAuthenticatedUserState
     ACTIVE = 'active'
     DELETED = 'deleted'
-    VALUES = ['active', 'deleted'].freeze
+    VALUES = %w[active deleted].freeze
     def self.from_value(value)
       value
     end
@@ -358,7 +425,7 @@ module OctridevGithub
   module PackagesGetAllPackageVersionsForPackageOwnedByOrgState
     ACTIVE = 'active'
     DELETED = 'deleted'
-    VALUES = ['active', 'deleted'].freeze
+    VALUES = %w[active deleted].freeze
     def self.from_value(value)
       value
     end
@@ -371,7 +438,7 @@ module OctridevGithub
     DOCKER = 'docker'
     NUGET = 'nuget'
     CONTAINER = 'container'
-    VALUES = ['npm', 'maven', 'rubygems', 'docker', 'nuget', 'container'].freeze
+    VALUES = %w[npm maven rubygems docker nuget container].freeze
     def self.from_value(value)
       value
     end
@@ -384,7 +451,7 @@ module OctridevGithub
     DOCKER = 'docker'
     NUGET = 'nuget'
     CONTAINER = 'container'
-    VALUES = ['npm', 'maven', 'rubygems', 'docker', 'nuget', 'container'].freeze
+    VALUES = %w[npm maven rubygems docker nuget container].freeze
     def self.from_value(value)
       value
     end
@@ -397,7 +464,7 @@ module OctridevGithub
     DOCKER = 'docker'
     NUGET = 'nuget'
     CONTAINER = 'container'
-    VALUES = ['npm', 'maven', 'rubygems', 'docker', 'nuget', 'container'].freeze
+    VALUES = %w[npm maven rubygems docker nuget container].freeze
     def self.from_value(value)
       value
     end
@@ -407,7 +474,7 @@ module OctridevGithub
     PUBLIC = 'public'
     PRIVATE = 'private'
     INTERNAL = 'internal'
-    VALUES = ['public', 'private', 'internal'].freeze
+    VALUES = %w[public private internal].freeze
     def self.from_value(value)
       value
     end
@@ -420,7 +487,7 @@ module OctridevGithub
     DOCKER = 'docker'
     NUGET = 'nuget'
     CONTAINER = 'container'
-    VALUES = ['npm', 'maven', 'rubygems', 'docker', 'nuget', 'container'].freeze
+    VALUES = %w[npm maven rubygems docker nuget container].freeze
     def self.from_value(value)
       value
     end
@@ -431,8 +498,7 @@ module OctridevGithub
       tags: 'tags'
     }.freeze
     REQUIRED_FIELDS = %i[tags].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :tags
@@ -460,8 +526,7 @@ module OctridevGithub
       tag: 'tag'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :tag
@@ -550,8 +615,15 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :url, :package_html_url, :html_url, :license, :description, :created_at, :updated_at,
-                :deleted_at, :metadata
+    attr_reader :url,
+                :package_html_url,
+                :html_url,
+                :license,
+                :description,
+                :created_at,
+                :updated_at,
+                :deleted_at,
+                :metadata
     # @return [Integer] Unique identifier of the package version.
     attr_reader :id
     # @return [String] The name of the package version.
@@ -582,7 +654,7 @@ module OctridevGithub
     DOCKER = 'docker'
     NUGET = 'nuget'
     CONTAINER = 'container'
-    VALUES = ['npm', 'maven', 'rubygems', 'docker', 'nuget', 'container'].freeze
+    VALUES = %w[npm maven rubygems docker nuget container].freeze
     def self.from_value(value)
       value
     end

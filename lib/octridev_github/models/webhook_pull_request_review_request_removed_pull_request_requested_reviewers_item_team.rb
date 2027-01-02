@@ -35,7 +35,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description parent].freeze
 
-    attr_reader :deleted, :html_url, :members_url, :node_id, :parent, :privacy, :repositories_url,
+    attr_reader :deleted,
+                :html_url,
+                :members_url,
+                :node_id,
+                :parent,
+                :privacy,
+                :repositories_url,
                 :slug
     # @return [String] Description of the team
     attr_reader :description
@@ -151,7 +157,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description parent].freeze
 
-    attr_reader :deleted, :html_url, :members_url, :node_id, :parent, :privacy, :repositories_url,
+    attr_reader :deleted,
+                :html_url,
+                :members_url,
+                :node_id,
+                :parent,
+                :privacy,
+                :repositories_url,
                 :slug
     # @return [String] Description of the team
     attr_reader :description
@@ -215,10 +227,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -359,13 +389,46 @@ module OctridevGithub
       merged_at merged_by milestone rebaseable stack user
     ].freeze
 
-    attr_reader :links, :active_lock_reason, :additions, :assignee, :assignees, :base, :body,
-                :changed_files, :closed_at, :comments, :comments_url, :commits, :commits_url,
-                :created_at, :deletions, :diff_url, :head, :html_url, :id, :issue_url, :labels,
-                :locked, :merge_commit_sha, :mergeable, :mergeable_state, :merged, :merged_at,
-                :merged_by, :node_id, :patch_url, :rebaseable, :requested_reviewers, :requested_teams,
-                :review_comment_url, :review_comments, :review_comments_url, :statuses_url,
-                :updated_at, :url, :user
+    attr_reader :links,
+                :active_lock_reason,
+                :additions,
+                :assignee,
+                :assignees,
+                :base,
+                :body,
+                :changed_files,
+                :closed_at,
+                :comments,
+                :comments_url,
+                :commits,
+                :commits_url,
+                :created_at,
+                :deletions,
+                :diff_url,
+                :head,
+                :html_url,
+                :id,
+                :issue_url,
+                :labels,
+                :locked,
+                :merge_commit_sha,
+                :mergeable,
+                :mergeable_state,
+                :merged,
+                :merged_at,
+                :merged_by,
+                :node_id,
+                :patch_url,
+                :rebaseable,
+                :requested_reviewers,
+                :requested_teams,
+                :review_comment_url,
+                :review_comments,
+                :review_comments_url,
+                :statuses_url,
+                :updated_at,
+                :url,
+                :user
     # @return
     #   [WebhookPullRequestReviewRequestRemovedWithRequestedReviewerPullRequestAuthorAssociation]
     #   How the author is associated with the repository.
@@ -446,10 +509,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -558,8 +639,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = %i[href].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href
@@ -587,8 +667,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = %i[href].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href
@@ -616,8 +695,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = %i[href].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href
@@ -645,8 +723,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = %i[href].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href
@@ -674,8 +751,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = %i[href].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href

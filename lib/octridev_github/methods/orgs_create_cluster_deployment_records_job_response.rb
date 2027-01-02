@@ -12,8 +12,7 @@ module OctridevGithub
           errors: 'errors'
         }.freeze
         REQUIRED_FIELDS = %i[job_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The ID of the created job.
@@ -169,12 +168,18 @@ module OctridevGithub
           updated_at: 'updated_at'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[artifact_url repository].freeze
 
-        attr_reader :id, :name, :digest, :artifact_url, :registry_url, :repository, :status,
-                    :created_at, :updated_at
+        attr_reader :id,
+                    :name,
+                    :digest,
+                    :artifact_url,
+                    :registry_url,
+                    :repository,
+                    :status,
+                    :created_at,
+                    :updated_at
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -231,6 +236,7 @@ module OctridevGithub
 
       class OrgsListArtifactDeploymentRecordsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           deployment_records: 'deployment_records'
@@ -284,12 +290,18 @@ module OctridevGithub
           updated_at: 'updated_at'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :id, :name, :digest, :artifact_url, :registry_url, :repository, :status,
-                    :created_at, :updated_at
+        attr_reader :id,
+                    :name,
+                    :digest,
+                    :artifact_url,
+                    :registry_url,
+                    :repository,
+                    :status,
+                    :created_at,
+                    :updated_at
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -311,6 +323,7 @@ module OctridevGithub
 
       class OrgsListArtifactStorageRecordsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           storage_records: 'storage_records'
@@ -359,8 +372,7 @@ module OctridevGithub
           predicate_type: 'predicate_type'
         }.freeze
         REQUIRED_FIELDS = %i[subject_digests].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] List of subject digests to fetch attestations for.
@@ -397,8 +409,7 @@ module OctridevGithub
           previous: 'previous'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Indicates whether there is a next page.
@@ -474,8 +485,7 @@ module OctridevGithub
           dsse_envelope: 'dsseEnvelope'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :media_type, :verification_material, :dsse_envelope

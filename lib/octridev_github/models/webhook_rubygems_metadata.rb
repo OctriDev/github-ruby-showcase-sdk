@@ -9,8 +9,7 @@ module OctridevGithub
       version: 'version'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :version
@@ -54,8 +53,16 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :name, :description, :readme, :homepage, :version_info, :platform, :metadata, :repo,
-                :dependencies, :commit_oid
+    attr_reader :name,
+                :description,
+                :readme,
+                :homepage,
+                :version_info,
+                :platform,
+                :metadata,
+                :repo,
+                :dependencies,
+                :commit_oid
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)

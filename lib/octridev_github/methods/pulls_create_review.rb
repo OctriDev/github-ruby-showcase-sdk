@@ -64,8 +64,7 @@ module OctridevGithub
           body: 'body'
         }.freeze
         REQUIRED_FIELDS = %i[body].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The body text of the pull request review.
@@ -169,8 +168,7 @@ module OctridevGithub
           expected_head_sha: 'expected_head_sha'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The expected SHA of the pull request's HEAD ref. This is
@@ -205,8 +203,7 @@ module OctridevGithub
           url: 'url'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :message, :url
@@ -234,8 +231,7 @@ module OctridevGithub
           pull_requests: 'pull_requests'
         }.freeze
         REQUIRED_FIELDS = %i[pull_requests].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] An ordered list of pull request numbers forming
@@ -265,8 +261,7 @@ module OctridevGithub
           ref: 'ref'
         }.freeze
         REQUIRED_FIELDS = %i[ref].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :ref
@@ -340,8 +335,7 @@ module OctridevGithub
           ref: 'ref'
         }.freeze
         REQUIRED_FIELDS = %i[ref].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :ref
@@ -415,8 +409,7 @@ module OctridevGithub
           pull_requests: 'pull_requests'
         }.freeze
         REQUIRED_FIELDS = %i[pull_requests].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] An ordered list of pull request numbers to append
@@ -446,8 +439,7 @@ module OctridevGithub
           ref: 'ref'
         }.freeze
         REQUIRED_FIELDS = %i[ref].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :ref
@@ -521,8 +513,7 @@ module OctridevGithub
           ref: 'ref'
         }.freeze
         REQUIRED_FIELDS = %i[ref].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :ref

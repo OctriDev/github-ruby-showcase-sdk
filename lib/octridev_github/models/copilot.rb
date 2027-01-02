@@ -7,6 +7,7 @@ module OctridevGithub
   module CopilotOrganizationContentExclusionDetails
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.transform_values { |item| item&.map { |nested_item| nested_item } }
     end
   end
@@ -96,7 +97,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     UNCONFIGURED = 'unconfigured'
-    VALUES = ['enabled', 'disabled', 'unconfigured'].freeze
+    VALUES = %w[enabled disabled unconfigured].freeze
     def self.from_value(value)
       value
     end
@@ -106,7 +107,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     UNCONFIGURED = 'unconfigured'
-    VALUES = ['enabled', 'disabled', 'unconfigured'].freeze
+    VALUES = %w[enabled disabled unconfigured].freeze
     def self.from_value(value)
       value
     end
@@ -115,7 +116,7 @@ module OctridevGithub
   module CopilotOrganizationDetailsPlanType
     BUSINESS = 'business'
     ENTERPRISE = 'enterprise'
-    VALUES = ['business', 'enterprise'].freeze
+    VALUES = %w[business enterprise].freeze
     def self.from_value(value)
       value
     end
@@ -125,7 +126,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     UNCONFIGURED = 'unconfigured'
-    VALUES = ['enabled', 'disabled', 'unconfigured'].freeze
+    VALUES = %w[enabled disabled unconfigured].freeze
     def self.from_value(value)
       value
     end
@@ -135,7 +136,7 @@ module OctridevGithub
     ALLOW = 'allow'
     BLOCK = 'block'
     UNCONFIGURED = 'unconfigured'
-    VALUES = ['allow', 'block', 'unconfigured'].freeze
+    VALUES = %w[allow block unconfigured].freeze
     def self.from_value(value)
       value
     end
@@ -146,7 +147,7 @@ module OctridevGithub
     ASSIGN_SELECTED = 'assign_selected'
     DISABLED = 'disabled'
     UNCONFIGURED = 'unconfigured'
-    VALUES = ['assign_all', 'assign_selected', 'disabled', 'unconfigured'].freeze
+    VALUES = %w[assign_all assign_selected disabled unconfigured].freeze
     def self.from_value(value)
       value
     end
@@ -163,8 +164,7 @@ module OctridevGithub
       inactive_this_cycle: 'inactive_this_cycle'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The total number of seats being billed for the
@@ -299,7 +299,7 @@ module OctridevGithub
     BUSINESS = 'business'
     ENTERPRISE = 'enterprise'
     UNKNOWN = 'unknown'
-    VALUES = ['business', 'enterprise', 'unknown'].freeze
+    VALUES = %w[business enterprise unknown].freeze
     def self.from_value(value)
       value
     end
@@ -315,6 +315,7 @@ module OctridevGithub
   # enterprise/organization for a specific day.
   class CopilotUsageMetrics1DayReport
     include ::Enumerable
+
     FIELDS = {
       download_links: 'download_links',
       report_day: 'report_day'
@@ -358,6 +359,7 @@ module OctridevGithub
   # enterprise/organization.
   class CopilotUsageMetrics28DayReport
     include ::Enumerable
+
     FIELDS = {
       download_links: 'download_links',
       report_start_day: 'report_start_day',
@@ -406,6 +408,7 @@ module OctridevGithub
   # Group of enterprise owners and/or members
   class EnterpriseTeam
     include CopilotSeatDetailsAssigningTeam
+
     FIELDS = {
       id: 'id',
       name: 'name',
@@ -432,8 +435,17 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[group_id group_name].freeze
 
-    attr_reader :id, :name, :description, :slug, :url, :organization_selection_type, :group_id,
-                :html_url, :members_url, :created_at, :updated_at
+    attr_reader :id,
+                :name,
+                :description,
+                :slug,
+                :url,
+                :organization_selection_type,
+                :group_id,
+                :html_url,
+                :members_url,
+                :created_at,
+                :updated_at
     # @return [String] Retired: this field will not be returned with GHEC
     #   enterprise teams.
     attr_reader :sync_to_organizations
@@ -465,7 +477,7 @@ module OctridevGithub
   module EnterpriseTeamNotificationSetting
     NOTIFICATIONS_ENABLED = 'notifications_enabled'
     NOTIFICATIONS_DISABLED = 'notifications_disabled'
-    VALUES = ['notifications_enabled', 'notifications_disabled'].freeze
+    VALUES = %w[notifications_enabled notifications_disabled].freeze
     def self.from_value(value)
       value
     end
@@ -491,12 +503,21 @@ module OctridevGithub
       login id node_id url repos_url events_url hooks_url issues_url members_url public_members_url
       avatar_url description
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[description].freeze
 
-    attr_reader :login, :id, :node_id, :url, :repos_url, :events_url, :hooks_url, :issues_url,
-                :members_url, :public_members_url, :avatar_url, :description
+    attr_reader :login,
+                :id,
+                :node_id,
+                :url,
+                :repos_url,
+                :events_url,
+                :hooks_url,
+                :issues_url,
+                :members_url,
+                :public_members_url,
+                :avatar_url,
+                :description
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)

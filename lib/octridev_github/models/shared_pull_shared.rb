@@ -11,8 +11,7 @@ module OctridevGithub
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id url name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :url, :name
@@ -76,8 +75,7 @@ module OctridevGithub
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id url name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :url, :name
@@ -178,8 +176,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = %i[href].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href
@@ -207,8 +204,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = %i[href].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href
@@ -236,8 +232,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = %i[href].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href
@@ -446,7 +441,7 @@ module OctridevGithub
   module PullRequestReviewCommentSide
     LEFT = 'LEFT'
     RIGHT = 'RIGHT'
-    VALUES = ['LEFT', 'RIGHT'].freeze
+    VALUES = %w[LEFT RIGHT].freeze
     def self.from_value(value)
       value
     end
@@ -455,7 +450,7 @@ module OctridevGithub
   module PullRequestReviewCommentStartSide
     LEFT = 'LEFT'
     RIGHT = 'RIGHT'
-    VALUES = ['LEFT', 'RIGHT'].freeze
+    VALUES = %w[LEFT RIGHT].freeze
     def self.from_value(value)
       value
     end
@@ -464,7 +459,7 @@ module OctridevGithub
   module PullRequestReviewCommentSubjectType
     LINE = 'line'
     FILE = 'file'
-    VALUES = ['line', 'file'].freeze
+    VALUES = %w[line file].freeze
     def self.from_value(value)
       value
     end

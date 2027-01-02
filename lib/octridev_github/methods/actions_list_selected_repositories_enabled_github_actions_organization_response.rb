@@ -8,6 +8,7 @@ module OctridevGithub
     module Actions
       class ActionsListSelectedRepositoriesEnabledGithubActionsOrganizationResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           repositories: 'repositories'
@@ -50,8 +51,7 @@ module OctridevGithub
           selected_repository_ids: 'selected_repository_ids'
         }.freeze
         REQUIRED_FIELDS = %i[selected_repository_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] List of repository IDs to enable for GitHub
@@ -114,6 +114,7 @@ module OctridevGithub
 
       class ActionsListSelectedRepositoriesSelfHostedRunnersOrganizationResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           repositories: 'repositories'
@@ -156,8 +157,7 @@ module OctridevGithub
           selected_repository_ids: 'selected_repository_ids'
         }.freeze
         REQUIRED_FIELDS = %i[selected_repository_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] IDs of repositories that can use repository-level
@@ -184,6 +184,7 @@ module OctridevGithub
 
       class ActionsGetOrgActionsPoliciesResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           policies: 'policies'
@@ -334,6 +335,7 @@ module OctridevGithub
 
       class ActionsListSelfHostedRunnerGroupsForOrgResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           runner_groups: 'runner_groups'
@@ -489,6 +491,7 @@ module OctridevGithub
 
       class ActionsListGithubHostedRunnersInGroupForOrgResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           runners: 'runners'
@@ -528,6 +531,7 @@ module OctridevGithub
 
       class ActionsListRepoAccessToSelfHostedRunnerGroupInOrgResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           repositories: 'repositories'

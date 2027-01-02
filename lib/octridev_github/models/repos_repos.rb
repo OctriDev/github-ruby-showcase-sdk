@@ -8,6 +8,7 @@ module OctridevGithub
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Hash)
+
       raise SdkValidationError.new(
         'ReposCreateDeploymentRequestPayload',
         'variant',
@@ -28,8 +29,7 @@ module OctridevGithub
       documentation_url: 'documentation_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :message, :documentation_url
@@ -55,7 +55,7 @@ module OctridevGithub
   module ReposGetClonesPer
     DAY = 'day'
     WEEK = 'week'
-    VALUES = ['day', 'week'].freeze
+    VALUES = %w[day week].freeze
     def self.from_value(value)
       value
     end
@@ -71,12 +71,14 @@ module OctridevGithub
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
       return SdkUnknownMember.new(hash) if hash['type'].is_a?(::String)
 
       return ContentDirectory.from_hash(hash) if hash.is_a?(::Array)
+
       SdkModel.closest([ContentFile, ContentSymlink, ContentSubmodule], hash) { SdkUnknownMember.new(hash) }
     end
   end
@@ -85,7 +87,7 @@ module OctridevGithub
     ALL = 'all'
     ACTIVE = 'active'
     EVALUATE = 'evaluate'
-    VALUES = ['all', 'active', 'evaluate'].freeze
+    VALUES = %w[all active evaluate].freeze
     def self.from_value(value)
       value
     end
@@ -96,7 +98,7 @@ module OctridevGithub
     FAIL = 'fail'
     BYPASS = 'bypass'
     ALL = 'all'
-    VALUES = ['pass', 'fail', 'bypass', 'all'].freeze
+    VALUES = %w[pass fail bypass all].freeze
     def self.from_value(value)
       value
     end
@@ -107,7 +109,7 @@ module OctridevGithub
     DAY = 'day'
     WEEK = 'week'
     MONTH = 'month'
-    VALUES = ['hour', 'day', 'week', 'month'].freeze
+    VALUES = %w[hour day week month].freeze
     def self.from_value(value)
       value
     end
@@ -117,6 +119,7 @@ module OctridevGithub
     def self.from_hash(hash)
       return hash if hash.is_a?(::Integer)
       return hash if hash.is_a?(::String)
+
       raise SdkValidationError.new(
         'ReposGetPagesDeploymentPagesDeploymentId',
         'variant',
@@ -132,8 +135,8 @@ module OctridevGithub
     BRANCH_DELETION = 'branch_deletion'
     PR_MERGE = 'pr_merge'
     MERGE_QUEUE_MERGE = 'merge_queue_merge'
-    VALUES = [
-      'push', 'force_push', 'branch_creation', 'branch_deletion', 'pr_merge', 'merge_queue_merge'
+    VALUES = %w[
+      push force_push branch_creation branch_deletion pr_merge merge_queue_merge
     ].freeze
     def self.from_value(value)
       value
@@ -146,7 +149,7 @@ module OctridevGithub
     MONTH = 'month'
     QUARTER = 'quarter'
     YEAR = 'year'
-    VALUES = ['day', 'week', 'month', 'quarter', 'year'].freeze
+    VALUES = %w[day week month quarter year].freeze
     def self.from_value(value)
       value
     end
@@ -156,7 +159,7 @@ module OctridevGithub
     OUTSIDE = 'outside'
     DIRECT = 'direct'
     ALL = 'all'
-    VALUES = ['outside', 'direct', 'all'].freeze
+    VALUES = %w[outside direct all].freeze
     def self.from_value(value)
       value
     end
@@ -169,7 +172,7 @@ module OctridevGithub
     PUSH = 'push'
     MAINTAIN = 'maintain'
     ADMIN = 'admin'
-    VALUES = ['pull', 'triage', 'triage_plus', 'push', 'maintain', 'admin'].freeze
+    VALUES = %w[pull triage triage_plus push maintain admin].freeze
     def self.from_value(value)
       value
     end
@@ -178,7 +181,7 @@ module OctridevGithub
   module ReposListForAuthenticatedUserDirection
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -189,7 +192,7 @@ module OctridevGithub
     UPDATED = 'updated'
     PUSHED = 'pushed'
     FULL_NAME = 'full_name'
-    VALUES = ['created', 'updated', 'pushed', 'full_name'].freeze
+    VALUES = %w[created updated pushed full_name].freeze
     def self.from_value(value)
       value
     end
@@ -201,7 +204,7 @@ module OctridevGithub
     PUBLIC = 'public'
     PRIVATE = 'private'
     MEMBER = 'member'
-    VALUES = ['all', 'owner', 'public', 'private', 'member'].freeze
+    VALUES = %w[all owner public private member].freeze
     def self.from_value(value)
       value
     end
@@ -211,7 +214,7 @@ module OctridevGithub
     ALL = 'all'
     PUBLIC = 'public'
     PRIVATE = 'private'
-    VALUES = ['all', 'public', 'private'].freeze
+    VALUES = %w[all public private].freeze
     def self.from_value(value)
       value
     end
@@ -222,7 +225,7 @@ module OctridevGithub
     OLDEST = 'oldest'
     STARGAZERS = 'stargazers'
     WATCHERS = 'watchers'
-    VALUES = ['newest', 'oldest', 'stargazers', 'watchers'].freeze
+    VALUES = %w[newest oldest stargazers watchers].freeze
     def self.from_value(value)
       value
     end
@@ -231,7 +234,7 @@ module OctridevGithub
   module ReposListForOrgDirection
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -242,7 +245,7 @@ module OctridevGithub
     UPDATED = 'updated'
     PUSHED = 'pushed'
     FULL_NAME = 'full_name'
-    VALUES = ['created', 'updated', 'pushed', 'full_name'].freeze
+    VALUES = %w[created updated pushed full_name].freeze
     def self.from_value(value)
       value
     end
@@ -255,7 +258,7 @@ module OctridevGithub
     FORKS = 'forks'
     SOURCES = 'sources'
     MEMBER = 'member'
-    VALUES = ['all', 'public', 'private', 'forks', 'sources', 'member'].freeze
+    VALUES = %w[all public private forks sources member].freeze
     def self.from_value(value)
       value
     end
@@ -264,7 +267,7 @@ module OctridevGithub
   module ReposListForUserDirection
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -275,7 +278,7 @@ module OctridevGithub
     UPDATED = 'updated'
     PUSHED = 'pushed'
     FULL_NAME = 'full_name'
-    VALUES = ['created', 'updated', 'pushed', 'full_name'].freeze
+    VALUES = %w[created updated pushed full_name].freeze
     def self.from_value(value)
       value
     end
@@ -285,7 +288,7 @@ module OctridevGithub
     ALL = 'all'
     OWNER = 'owner'
     MEMBER = 'member'
-    VALUES = ['all', 'owner', 'member'].freeze
+    VALUES = %w[all owner member].freeze
     def self.from_value(value)
       value
     end
@@ -333,7 +336,8 @@ module OctridevGithub
   module ReposUpdateInformationAboutPagesSiteRequestSource
     def self.from_hash(hash)
       return ReposUpdateInformationAboutPagesSiteRequestSourcePreset.from_value(hash) if hash.is_a?(::String)
-      return ReposUpdateInformationAboutPagesSiteRequestSourceObject.from_hash(hash)
+
+      ReposUpdateInformationAboutPagesSiteRequestSourceObject.from_hash(hash)
     end
   end
 

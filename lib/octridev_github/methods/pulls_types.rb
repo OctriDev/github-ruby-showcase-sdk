@@ -18,8 +18,7 @@ module OctridevGithub
           issue: 'issue'
         }.freeze
         REQUIRED_FIELDS = %i[head base].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The title of the new pull request. Required unless `issue`
@@ -73,8 +72,7 @@ module OctridevGithub
           body: 'body'
         }.freeze
         REQUIRED_FIELDS = %i[body].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The text of the reply to the review comment.
@@ -244,8 +242,7 @@ module OctridevGithub
           body: 'body'
         }.freeze
         REQUIRED_FIELDS = %i[body].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The text of the review comment.
@@ -379,8 +376,7 @@ module OctridevGithub
           team_reviewers: 'team_reviewers'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] An array of user `login`s that will be requested.
@@ -412,8 +408,7 @@ module OctridevGithub
           team_reviewers: 'team_reviewers'
         }.freeze
         REQUIRED_FIELDS = %i[reviewers].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] An array of user `login`s that will be removed.
@@ -445,8 +440,7 @@ module OctridevGithub
           team_reviewers: 'team_reviewers'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] An array of user `login`s whose reviews will be
@@ -485,8 +479,7 @@ module OctridevGithub
           start_side: 'start_side'
         }.freeze
         REQUIRED_FIELDS = %i[path body].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :line, :side, :start_line, :start_side

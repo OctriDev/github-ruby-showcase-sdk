@@ -7,7 +7,7 @@ module OctridevGithub
   module SecretScanningListAlertsForOrgSort
     CREATED = 'created'
     UPDATED = 'updated'
-    VALUES = ['created', 'updated'].freeze
+    VALUES = %w[created updated].freeze
     def self.from_value(value)
       value
     end
@@ -16,7 +16,7 @@ module OctridevGithub
   module SecretScanningListAlertsForOrgState
     OPEN = 'open'
     RESOLVED = 'resolved'
-    VALUES = ['open', 'resolved'].freeze
+    VALUES = %w[open resolved].freeze
     def self.from_value(value)
       value
     end
@@ -25,7 +25,7 @@ module OctridevGithub
   module SecretScanningListOrgCustomPatternsPushProtection
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -35,7 +35,7 @@ module OctridevGithub
     CREATED = 'created'
     UPDATED = 'updated'
     NAME = 'name'
-    VALUES = ['created', 'updated', 'name'].freeze
+    VALUES = %w[created updated name].freeze
     def self.from_value(value)
       value
     end
@@ -44,7 +44,7 @@ module OctridevGithub
   module SecretScanningListOrgCustomPatternsState
     PUBLISHED = 'published'
     UNPUBLISHED = 'unpublished'
-    VALUES = ['published', 'unpublished'].freeze
+    VALUES = %w[published unpublished].freeze
     def self.from_value(value)
       value
     end

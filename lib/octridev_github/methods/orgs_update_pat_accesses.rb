@@ -84,8 +84,7 @@ module OctridevGithub
           display_name: 'display_name'
         }.freeze
         REQUIRED_FIELDS = %i[display_name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The unique identifier of the GitHub App installation to
@@ -307,6 +306,7 @@ module OctridevGithub
 
       class OrgsGetImmutableReleasesSettingsRepositoriesResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           repositories: 'repositories'
@@ -349,8 +349,7 @@ module OctridevGithub
           selected_repository_ids: 'selected_repository_ids'
         }.freeze
         REQUIRED_FIELDS = %i[selected_repository_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] An array of repository ids for which immutable
@@ -455,7 +454,7 @@ module OctridevGithub
       module OrgsSetClusterDeploymentRecordsDeploymentsItemStatus
         DEPLOYED = 'deployed'
         DECOMMISSIONED = 'decommissioned'
-        VALUES = ['deployed', 'decommissioned'].freeze
+        VALUES = %w[deployed decommissioned].freeze
         def self.from_value(value)
           value
         end
@@ -466,7 +465,7 @@ module OctridevGithub
         DIRECT_MEMBER = 'direct_member'
         BILLING_MANAGER = 'billing_manager'
         REINSTATE = 'reinstate'
-        VALUES = ['admin', 'direct_member', 'billing_manager', 'reinstate'].freeze
+        VALUES = %w[admin direct_member billing_manager reinstate].freeze
         def self.from_value(value)
           value
         end
@@ -477,8 +476,8 @@ module OctridevGithub
         INTERNET_EXPOSED = 'internet-exposed'
         LATERAL_MOVEMENT = 'lateral-movement'
         SENSITIVE_DATA = 'sensitive-data'
-        VALUES = [
-          'critical-resource', 'internet-exposed', 'lateral-movement', 'sensitive-data'
+        VALUES = %w[
+          critical-resource internet-exposed lateral-movement sensitive-data
         ].freeze
         def self.from_value(value)
           value
@@ -498,8 +497,8 @@ module OctridevGithub
         INTERNET_EXPOSED = 'internet-exposed'
         LATERAL_MOVEMENT = 'lateral-movement'
         SENSITIVE_DATA = 'sensitive-data'
-        VALUES = [
-          'critical-resource', 'internet-exposed', 'lateral-movement', 'sensitive-data'
+        VALUES = %w[
+          critical-resource internet-exposed lateral-movement sensitive-data
         ].freeze
         def self.from_value(value)
           value
@@ -509,7 +508,7 @@ module OctridevGithub
       module OrgsSetClusterDeploymentRecordsResponseErrorsItemCause
         UNAUTHORIZED = 'unauthorized'
         NOT_FOUND = 'not_found'
-        VALUES = ['unauthorized', 'not_found'].freeze
+        VALUES = %w[unauthorized not_found].freeze
         def self.from_value(value)
           value
         end
@@ -520,7 +519,7 @@ module OctridevGithub
         PROCESSING = 'processing'
         COMPLETED = 'completed'
         FAILED = 'failed'
-        VALUES = ['pending', 'processing', 'completed', 'failed'].freeze
+        VALUES = %w[pending processing completed failed].freeze
         def self.from_value(value)
           value
         end
@@ -530,7 +529,7 @@ module OctridevGithub
         ALL = 'all'
         NONE = 'none'
         SELECTED = 'selected'
-        VALUES = ['all', 'none', 'selected'].freeze
+        VALUES = %w[all none selected].freeze
         def self.from_value(value)
           value
         end
@@ -541,7 +540,7 @@ module OctridevGithub
         WRITE = 'write'
         ADMIN = 'admin'
         NONE = 'none'
-        VALUES = ['read', 'write', 'admin', 'none'].freeze
+        VALUES = %w[read write admin none].freeze
         def self.from_value(value)
           value
         end
@@ -550,7 +549,7 @@ module OctridevGithub
       module OrgsReviewPatGrantRequestsInBulkAction
         APPROVE = 'approve'
         DENY = 'deny'
-        VALUES = ['approve', 'deny'].freeze
+        VALUES = %w[approve deny].freeze
         def self.from_value(value)
           value
         end

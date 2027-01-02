@@ -12,6 +12,7 @@ module OctridevGithub
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['rule_type']]&.call
       return type.from_hash(hash) if type
 
@@ -99,6 +100,7 @@ module OctridevGithub
   module RuleSuites
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| ::OctridevGithub::RuleSuitesItem.from_hash(item) }
     end
   end
@@ -107,7 +109,7 @@ module OctridevGithub
     PASS = 'pass'
     FAIL = 'fail'
     BYPASS = 'bypass'
-    VALUES = ['pass', 'fail', 'bypass'].freeze
+    VALUES = %w[pass fail bypass].freeze
     def self.from_value(value)
       value
     end
@@ -117,7 +119,7 @@ module OctridevGithub
     PASS = 'pass'
     FAIL = 'fail'
     BYPASS = 'bypass'
-    VALUES = ['pass', 'fail', 'bypass'].freeze
+    VALUES = %w[pass fail bypass].freeze
     def self.from_value(value)
       value
     end

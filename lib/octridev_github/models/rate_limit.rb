@@ -12,8 +12,7 @@ module OctridevGithub
       used: 'used'
     }.freeze
     REQUIRED_FIELDS = %i[limit remaining reset used].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :limit, :remaining, :reset, :used
@@ -92,9 +91,18 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :core, :graphql, :search, :code_search, :source_import, :integration_manifest,
-                :actions_runner_registration, :scim, :dependency_snapshots, :dependency_sbom,
-                :code_scanning_autofix, :copilot_usage_records
+    attr_reader :core,
+                :graphql,
+                :search,
+                :code_search,
+                :source_import,
+                :integration_manifest,
+                :actions_runner_registration,
+                :scim,
+                :dependency_snapshots,
+                :dependency_sbom,
+                :code_scanning_autofix,
+                :copilot_usage_records
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)

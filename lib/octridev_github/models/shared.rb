@@ -455,7 +455,7 @@ module OctridevGithub
   module AppPermissionsActions
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -464,7 +464,7 @@ module OctridevGithub
   module AppPermissionsAdministration
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -473,7 +473,7 @@ module OctridevGithub
   module AppPermissionsArtifactMetadata
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -482,7 +482,7 @@ module OctridevGithub
   module AppPermissionsAttestations
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -491,7 +491,7 @@ module OctridevGithub
   module AppPermissionsChecks
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -500,7 +500,7 @@ module OctridevGithub
   module AppPermissionsCodeQuality
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -509,7 +509,7 @@ module OctridevGithub
   module AppPermissionsCodespaces
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -518,7 +518,7 @@ module OctridevGithub
   module AppPermissionsContents
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -527,7 +527,7 @@ module OctridevGithub
   module AppPermissionsCustomPropertiesForOrganizations
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -536,7 +536,7 @@ module OctridevGithub
   module AppPermissionsDependabotSecrets
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -545,7 +545,7 @@ module OctridevGithub
   module AppPermissionsDeployments
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -554,7 +554,7 @@ module OctridevGithub
   module AppPermissionsDiscussions
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -563,7 +563,7 @@ module OctridevGithub
   module AppPermissionsEmailAddresses
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -573,7 +573,7 @@ module OctridevGithub
     READ = 'read'
     WRITE = 'write'
     ADMIN = 'admin'
-    VALUES = ['read', 'write', 'admin'].freeze
+    VALUES = %w[read write admin].freeze
     def self.from_value(value)
       value
     end
@@ -582,7 +582,7 @@ module OctridevGithub
   module AppPermissionsEnvironments
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -591,7 +591,7 @@ module OctridevGithub
   module AppPermissionsFollowers
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -600,7 +600,7 @@ module OctridevGithub
   module AppPermissionsGitSshKeys
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -609,7 +609,7 @@ module OctridevGithub
   module AppPermissionsGpgKeys
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -618,7 +618,7 @@ module OctridevGithub
   module AppPermissionsInteractionLimits
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -627,7 +627,7 @@ module OctridevGithub
   module AppPermissionsIssues
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -636,7 +636,7 @@ module OctridevGithub
   module AppPermissionsMembers
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -645,7 +645,7 @@ module OctridevGithub
   module AppPermissionsMergeQueues
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -654,7 +654,7 @@ module OctridevGithub
   module AppPermissionsMetadata
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -663,7 +663,7 @@ module OctridevGithub
   module AppPermissionsOrganizationAdministration
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -672,7 +672,7 @@ module OctridevGithub
   module AppPermissionsOrganizationAnnouncementBanners
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end

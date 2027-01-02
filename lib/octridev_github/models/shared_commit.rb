@@ -10,8 +10,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[sha url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :sha, :url
@@ -94,8 +93,7 @@ module OctridevGithub
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = %i[sha url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :sha, :url, :html_url
@@ -125,8 +123,7 @@ module OctridevGithub
       total: 'total'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :additions, :deletions, :total
@@ -152,6 +149,7 @@ module OctridevGithub
   # Commit
   class Commit
     include ::Enumerable
+
     FIELDS = {
       url: 'url',
       sha: 'sha',
@@ -188,8 +186,17 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[author committer].freeze
 
-    attr_reader :url, :sha, :node_id, :html_url, :comments_url, :commit, :author, :committer, :parents,
-                :stats, :files
+    attr_reader :url,
+                :sha,
+                :node_id,
+                :html_url,
+                :comments_url,
+                :commit,
+                :author,
+                :committer,
+                :parents,
+                :stats,
+                :files
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -257,8 +264,18 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[path position line user].freeze
 
-    attr_reader :html_url, :url, :id, :node_id, :body, :path, :position, :line, :commit_id,
-                :created_at, :updated_at, :reactions
+    attr_reader :html_url,
+                :url,
+                :id,
+                :node_id,
+                :body,
+                :path,
+                :position,
+                :line,
+                :commit_id,
+                :created_at,
+                :updated_at,
+                :reactions
     # @return [NullableSimpleUser] A GitHub user.
     attr_reader :user
     # @return [AuthorAssociation] How the author is associated with the

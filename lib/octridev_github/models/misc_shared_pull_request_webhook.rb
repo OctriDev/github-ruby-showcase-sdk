@@ -139,12 +139,43 @@ module OctridevGithub
       mergeable rebaseable merged_by
     ].freeze
 
-    attr_reader :url, :id, :node_id, :html_url, :diff_url, :patch_url, :issue_url, :commits_url,
-                :review_comments_url, :review_comment_url, :comments_url, :statuses_url, :locked,
-                :body, :labels, :active_lock_reason, :created_at, :updated_at, :closed_at, :merged_at,
-                :merge_commit_sha, :assignees, :requested_reviewers, :requested_teams, :head, :base,
-                :links, :merged, :mergeable, :rebaseable, :mergeable_state, :comments,
-                :review_comments, :commits, :additions, :deletions, :changed_files
+    attr_reader :url,
+                :id,
+                :node_id,
+                :html_url,
+                :diff_url,
+                :patch_url,
+                :issue_url,
+                :commits_url,
+                :review_comments_url,
+                :review_comment_url,
+                :comments_url,
+                :statuses_url,
+                :locked,
+                :body,
+                :labels,
+                :active_lock_reason,
+                :created_at,
+                :updated_at,
+                :closed_at,
+                :merged_at,
+                :merge_commit_sha,
+                :assignees,
+                :requested_reviewers,
+                :requested_teams,
+                :head,
+                :base,
+                :links,
+                :merged,
+                :mergeable,
+                :rebaseable,
+                :mergeable_state,
+                :comments,
+                :review_comments,
+                :commits,
+                :additions,
+                :deletions,
+                :changed_files
     # @return [Integer] Number uniquely identifying the pull request within its
     #   repository.
     attr_reader :number
@@ -228,7 +259,7 @@ module OctridevGithub
     PR_BODY = 'PR_BODY'
     PR_TITLE = 'PR_TITLE'
     BLANK = 'BLANK'
-    VALUES = ['PR_BODY', 'PR_TITLE', 'BLANK'].freeze
+    VALUES = %w[PR_BODY PR_TITLE BLANK].freeze
     def self.from_value(value)
       value
     end
@@ -237,7 +268,7 @@ module OctridevGithub
   module PullRequestWebhookMergeCommitTitle
     PR_TITLE = 'PR_TITLE'
     MERGE_MESSAGE = 'MERGE_MESSAGE'
-    VALUES = ['PR_TITLE', 'MERGE_MESSAGE'].freeze
+    VALUES = %w[PR_TITLE MERGE_MESSAGE].freeze
     def self.from_value(value)
       value
     end
@@ -247,7 +278,7 @@ module OctridevGithub
     PR_BODY = 'PR_BODY'
     COMMIT_MESSAGES = 'COMMIT_MESSAGES'
     BLANK = 'BLANK'
-    VALUES = ['PR_BODY', 'COMMIT_MESSAGES', 'BLANK'].freeze
+    VALUES = %w[PR_BODY COMMIT_MESSAGES BLANK].freeze
     def self.from_value(value)
       value
     end
@@ -256,7 +287,7 @@ module OctridevGithub
   module PullRequestWebhookSquashMergeCommitTitle
     PR_TITLE = 'PR_TITLE'
     COMMIT_OR_PR_TITLE = 'COMMIT_OR_PR_TITLE'
-    VALUES = ['PR_TITLE', 'COMMIT_OR_PR_TITLE'].freeze
+    VALUES = %w[PR_TITLE COMMIT_OR_PR_TITLE].freeze
     def self.from_value(value)
       value
     end

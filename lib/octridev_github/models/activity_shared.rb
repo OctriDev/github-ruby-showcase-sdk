@@ -7,7 +7,7 @@ module OctridevGithub
   module ActivityListReposStarredByAuthenticatedUserSort
     CREATED = 'created'
     UPDATED = 'updated'
-    VALUES = ['created', 'updated'].freeze
+    VALUES = %w[created updated].freeze
     def self.from_value(value)
       value
     end
@@ -24,8 +24,7 @@ module OctridevGithub
       avatar_url: 'avatar_url'
     }.freeze
     REQUIRED_FIELDS = %i[id login gravatar_id url avatar_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[gravatar_id].freeze
 
     attr_reader :id, :login, :display_login, :gravatar_id, :url, :avatar_url
@@ -77,8 +76,18 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[path position line user].freeze
 
-    attr_reader :html_url, :url, :id, :node_id, :body, :path, :position, :line, :commit_id,
-                :created_at, :updated_at, :reactions
+    attr_reader :html_url,
+                :url,
+                :id,
+                :node_id,
+                :body,
+                :path,
+                :position,
+                :line,
+                :commit_id,
+                :created_at,
+                :updated_at,
+                :reactions
     # @return [NullableSimpleUser] A GitHub user.
     attr_reader :user
 
@@ -102,6 +111,7 @@ module OctridevGithub
 
   class CommitCommentEvent
     include EventPayload
+
     FIELDS = {
       action: 'action',
       comment: 'comment'
@@ -136,6 +146,7 @@ module OctridevGithub
 
   class CreateEvent
     include EventPayload
+
     FIELDS = {
       ref: 'ref',
       ref_type: 'ref_type',
@@ -145,8 +156,7 @@ module OctridevGithub
       pusher_type: 'pusher_type'
     }.freeze
     REQUIRED_FIELDS = %i[ref ref_type full_ref master_branch pusher_type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[description].freeze
 
     attr_reader :ref, :ref_type, :full_ref, :master_branch, :description, :pusher_type
@@ -171,6 +181,7 @@ module OctridevGithub
 
   class DeleteEvent
     include EventPayload
+
     FIELDS = {
       ref: 'ref',
       ref_type: 'ref_type',
@@ -178,8 +189,7 @@ module OctridevGithub
       pusher_type: 'pusher_type'
     }.freeze
     REQUIRED_FIELDS = %i[ref ref_type full_ref pusher_type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :ref, :ref_type, :full_ref, :pusher_type
@@ -235,10 +245,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -279,8 +307,16 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created_at, :description, :emoji, :id, :is_answerable, :name, :node_id,
-                :repository_id, :slug, :updated_at
+    attr_reader :created_at,
+                :description,
+                :emoji,
+                :id,
+                :is_answerable,
+                :name,
+                :node_id,
+                :repository_id,
+                :slug,
+                :updated_at
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -314,11 +350,18 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[plus1 minus1 confused eyes heart hooray laugh rocket total_count url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :plus1, :minus1, :confused, :eyes, :heart, :hooray, :laugh, :rocket, :total_count,
+    attr_reader :plus1,
+                :minus1,
+                :confused,
+                :eyes,
+                :heart,
+                :hooray,
+                :laugh,
+                :rocket,
+                :total_count,
                 :url
 
     def initialize(**attributes)
@@ -372,10 +415,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -459,9 +520,26 @@ module OctridevGithub
       active_lock_reason answer_chosen_at answer_chosen_by answer_html_url state_reason user
     ].freeze
 
-    attr_reader :active_lock_reason, :answer_chosen_at, :answer_chosen_by, :answer_html_url, :body,
-                :category, :comments, :created_at, :html_url, :id, :locked, :node_id, :number,
-                :reactions, :repository_url, :timeline_url, :title, :updated_at, :user, :labels
+    attr_reader :active_lock_reason,
+                :answer_chosen_at,
+                :answer_chosen_by,
+                :answer_html_url,
+                :body,
+                :category,
+                :comments,
+                :created_at,
+                :html_url,
+                :id,
+                :locked,
+                :node_id,
+                :number,
+                :reactions,
+                :repository_url,
+                :timeline_url,
+                :title,
+                :updated_at,
+                :user,
+                :labels
     # @return [DiscussionAuthorAssociation] How the author is associated with the
     #   repository.
     attr_reader :author_association
@@ -494,7 +572,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -509,9 +587,9 @@ module OctridevGithub
     MEMBER = 'MEMBER'
     NONE = 'NONE'
     OWNER = 'OWNER'
-    VALUES = [
-      'COLLABORATOR', 'CONTRIBUTOR', 'FIRST_TIMER', 'FIRST_TIME_CONTRIBUTOR', 'MANNEQUIN', 'MEMBER',
-      'NONE', 'OWNER'
+    VALUES = %w[
+      COLLABORATOR CONTRIBUTOR FIRST_TIMER FIRST_TIME_CONTRIBUTOR MANNEQUIN MEMBER
+      NONE OWNER
     ].freeze
     def self.from_value(value)
       value
@@ -524,7 +602,7 @@ module OctridevGithub
     LOCKED = 'locked'
     CONVERTING = 'converting'
     TRANSFERRING = 'transferring'
-    VALUES = ['open', 'closed', 'locked', 'converting', 'transferring'].freeze
+    VALUES = %w[open closed locked converting transferring].freeze
     def self.from_value(value)
       value
     end
@@ -535,7 +613,7 @@ module OctridevGithub
     OUTDATED = 'outdated'
     DUPLICATE = 'duplicate'
     REOPENED = 'reopened'
-    VALUES = ['resolved', 'outdated', 'duplicate', 'reopened'].freeze
+    VALUES = %w[resolved outdated duplicate reopened].freeze
     def self.from_value(value)
       value
     end
@@ -545,7 +623,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -553,6 +631,7 @@ module OctridevGithub
 
   class DiscussionEvent
     include EventPayload
+
     FIELDS = {
       action: 'action',
       discussion: 'discussion'
@@ -594,8 +673,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id name url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name, :url

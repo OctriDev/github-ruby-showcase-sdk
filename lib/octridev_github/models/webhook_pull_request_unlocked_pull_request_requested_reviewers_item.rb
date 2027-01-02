@@ -37,10 +37,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -141,7 +159,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description parent].freeze
 
-    attr_reader :deleted, :html_url, :members_url, :node_id, :parent, :privacy, :repositories_url,
+    attr_reader :deleted,
+                :html_url,
+                :members_url,
+                :node_id,
+                :parent,
+                :privacy,
+                :repositories_url,
                 :slug
     # @return [String] Description of the team
     attr_reader :description
@@ -188,7 +212,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -198,7 +222,7 @@ module OctridevGithub
     OPEN = 'open'
     CLOSED = 'closed'
     SECRET = 'secret'
-    VALUES = ['open', 'closed', 'secret'].freeze
+    VALUES = %w[open closed secret].freeze
     def self.from_value(value)
       value
     end
@@ -208,7 +232,7 @@ module OctridevGithub
     OPEN = 'open'
     CLOSED = 'closed'
     SECRET = 'secret'
-    VALUES = ['open', 'closed', 'secret'].freeze
+    VALUES = %w[open closed secret].freeze
     def self.from_value(value)
       value
     end

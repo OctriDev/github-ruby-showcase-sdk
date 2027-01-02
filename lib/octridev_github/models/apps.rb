@@ -7,7 +7,7 @@ module OctridevGithub
   module AppsListAccountsForPlanDirection
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -16,7 +16,7 @@ module OctridevGithub
   module AppsListAccountsForPlanStubbedDirection
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -29,8 +29,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[client_id name url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :client_id, :name, :url
@@ -94,8 +93,19 @@ module OctridevGithub
       scopes token_last_eight hashed_token note note_url fingerprint user installation expires_at
     ].freeze
 
-    attr_reader :id, :url, :token, :token_last_eight, :hashed_token, :app, :note, :note_url,
-                :updated_at, :created_at, :fingerprint, :installation, :expires_at
+    attr_reader :id,
+                :url,
+                :token,
+                :token_last_eight,
+                :hashed_token,
+                :app,
+                :note,
+                :note_url,
+                :updated_at,
+                :created_at,
+                :fingerprint,
+                :installation,
+                :expires_at
     # @return [Array_of_String] A list of scopes that this authorization is in.
     attr_reader :scopes
     # @return [NullableSimpleUser] A GitHub user.
@@ -145,8 +155,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :token, :expires_at, :repository_selection, :repositories, :single_file,
-                :has_multiple_single_files, :single_file_paths
+    attr_reader :token,
+                :expires_at,
+                :repository_selection,
+                :repositories,
+                :single_file,
+                :has_multiple_single_files,
+                :single_file_paths
     # @return [AppPermissions] The permissions granted to the fine-grained access
     #   token.
     attr_reader :permissions
@@ -172,7 +187,7 @@ module OctridevGithub
   module InstallationTokenRepositorySelection
     ALL = 'all'
     SELECTED = 'selected'
-    VALUES = ['all', 'selected'].freeze
+    VALUES = %w[all selected].freeze
     def self.from_value(value)
       value
     end
@@ -240,8 +255,7 @@ module OctridevGithub
       organization_billing_email: 'organization_billing_email'
     }.freeze
     REQUIRED_FIELDS = %i[url id type login].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[email organization_billing_email].freeze
 
     attr_reader :url, :id, :type, :node_id, :login, :email, :organization_billing_email
@@ -292,8 +306,19 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[unit_name].freeze
 
-    attr_reader :url, :accounts_url, :id, :number, :name, :description, :monthly_price_in_cents,
-                :yearly_price_in_cents, :price_model, :has_free_trial, :unit_name, :state, :bullets
+    attr_reader :url,
+                :accounts_url,
+                :id,
+                :number,
+                :name,
+                :description,
+                :monthly_price_in_cents,
+                :yearly_price_in_cents,
+                :price_model,
+                :has_free_trial,
+                :unit_name,
+                :state,
+                :bullets
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -317,7 +342,7 @@ module OctridevGithub
     FREE = 'FREE'
     FLAT_RATE = 'FLAT_RATE'
     PER_UNIT = 'PER_UNIT'
-    VALUES = ['FREE', 'FLAT_RATE', 'PER_UNIT'].freeze
+    VALUES = %w[FREE FLAT_RATE PER_UNIT].freeze
     def self.from_value(value)
       value
     end
@@ -380,8 +405,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[next_billing_date unit_count free_trial_ends_on].freeze
 
-    attr_reader :billing_cycle, :next_billing_date, :is_installed, :unit_count, :on_free_trial,
-                :free_trial_ends_on, :updated_at
+    attr_reader :billing_cycle,
+                :next_billing_date,
+                :is_installed,
+                :unit_count,
+                :on_free_trial,
+                :free_trial_ends_on,
+                :updated_at
     # @return [MarketplaceListingPlan] Marketplace Listing Plan
     attr_reader :plan
 
@@ -426,8 +456,14 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email marketplace_pending_change].freeze
 
-    attr_reader :url, :type, :id, :login, :organization_billing_email, :email,
-                :marketplace_pending_change, :marketplace_purchase
+    attr_reader :url,
+                :type,
+                :id,
+                :login,
+                :organization_billing_email,
+                :email,
+                :marketplace_pending_change,
+                :marketplace_purchase
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -504,7 +540,7 @@ module OctridevGithub
   module NullableScopedInstallationRepositorySelection
     ALL = 'all'
     SELECTED = 'selected'
-    VALUES = ['all', 'selected'].freeze
+    VALUES = %w[all selected].freeze
     def self.from_value(value)
       value
     end
@@ -539,8 +575,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[next_billing_date unit_count free_trial_ends_on updated_at].freeze
 
-    attr_reader :billing_cycle, :next_billing_date, :unit_count, :on_free_trial, :free_trial_ends_on,
-                :updated_at, :account
+    attr_reader :billing_cycle,
+                :next_billing_date,
+                :unit_count,
+                :on_free_trial,
+                :free_trial_ends_on,
+                :updated_at,
+                :account
     # @return [MarketplaceListingPlan] Marketplace Listing Plan
     attr_reader :plan
 

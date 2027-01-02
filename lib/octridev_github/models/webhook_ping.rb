@@ -90,8 +90,15 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :config, :created_at, :deliveries_url, :last_response, :ping_url, :test_url, :type,
-                :updated_at, :url
+    attr_reader :config,
+                :created_at,
+                :deliveries_url,
+                :last_response,
+                :ping_url,
+                :test_url,
+                :type,
+                :updated_at,
+                :url
     # @return [Boolean] Determines whether the hook is actually triggered for the
     #   events it subscribes to.
     attr_reader :active

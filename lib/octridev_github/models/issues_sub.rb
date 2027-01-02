@@ -8,6 +8,7 @@ module OctridevGithub
   class SubIssueAddedIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -70,6 +71,7 @@ module OctridevGithub
   class SubIssueRemovedIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',

@@ -7,7 +7,7 @@ module OctridevGithub
   module WebhookIssuesUnlockedIssuePerformedViaGithubAppPermissionsRepositoryHooks
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -16,7 +16,7 @@ module OctridevGithub
   module WebhookIssuesUnlockedIssuePerformedViaGithubAppPermissionsRepositoryProjects
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -25,7 +25,7 @@ module OctridevGithub
   module WebhookIssuesUnlockedIssuePerformedViaGithubAppPermissionsSecretScanningAlerts
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -34,7 +34,7 @@ module OctridevGithub
   module WebhookIssuesUnlockedIssuePerformedViaGithubAppPermissionsSecrets
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -43,7 +43,7 @@ module OctridevGithub
   module WebhookIssuesUnlockedIssuePerformedViaGithubAppPermissionsSecurityEvents
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -52,7 +52,7 @@ module OctridevGithub
   module WebhookIssuesUnlockedIssuePerformedViaGithubAppPermissionsSecurityScanningAlert
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -61,7 +61,7 @@ module OctridevGithub
   module WebhookIssuesUnlockedIssuePerformedViaGithubAppPermissionsSingleFile
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -70,7 +70,7 @@ module OctridevGithub
   module WebhookIssuesUnlockedIssuePerformedViaGithubAppPermissionsStatuses
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -79,7 +79,7 @@ module OctridevGithub
   module WebhookIssuesUnlockedIssuePerformedViaGithubAppPermissionsVulnerabilityAlerts
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -88,7 +88,7 @@ module OctridevGithub
   module WebhookIssuesUnlockedIssuePerformedViaGithubAppPermissionsWorkflows
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -97,7 +97,7 @@ module OctridevGithub
   module WebhookIssuesUnlockedIssueState
     OPEN = 'open'
     CLOSED = 'closed'
-    VALUES = ['open', 'closed'].freeze
+    VALUES = %w[open closed].freeze
     def self.from_value(value)
       value
     end
@@ -107,7 +107,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end

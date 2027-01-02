@@ -11,8 +11,7 @@ module OctridevGithub
       source: 'source'
     }.freeze
     REQUIRED_FIELDS = %i[name source].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name, :source

@@ -8,7 +8,7 @@ module OctridevGithub
     ADMIN = 'admin'
     MEMBER = 'member'
     BILLING_MANAGER = 'billing_manager'
-    VALUES = ['admin', 'member', 'billing_manager'].freeze
+    VALUES = %w[admin member billing_manager].freeze
     def self.from_value(value)
       value
     end
@@ -17,7 +17,7 @@ module OctridevGithub
   module OrgMembershipState
     ACTIVE = 'active'
     PENDING = 'pending'
-    VALUES = ['active', 'pending'].freeze
+    VALUES = %w[active pending].freeze
     def self.from_value(value)
       value
     end
@@ -65,7 +65,7 @@ module OctridevGithub
   module OrgsEnableOrDisableSecurityProductOnAllOrgReposEnablement
     ENABLE_ALL = 'enable_all'
     DISABLE_ALL = 'disable_all'
-    VALUES = ['enable_all', 'disable_all'].freeze
+    VALUES = %w[enable_all disable_all].freeze
     def self.from_value(value)
       value
     end
@@ -79,9 +79,9 @@ module OctridevGithub
     CODE_SCANNING_DEFAULT_SETUP = 'code_scanning_default_setup'
     SECRET_SCANNING = 'secret_scanning'
     SECRET_SCANNING_PUSH_PROTECTION = 'secret_scanning_push_protection'
-    VALUES = [
-      'dependency_graph', 'dependabot_alerts', 'dependabot_security_updates', 'advanced_security',
-      'code_scanning_default_setup', 'secret_scanning', 'secret_scanning_push_protection'
+    VALUES = %w[
+      dependency_graph dependabot_alerts dependabot_security_updates advanced_security
+      code_scanning_default_setup secret_scanning secret_scanning_push_protection
     ].freeze
     def self.from_value(value)
       value
@@ -92,7 +92,7 @@ module OctridevGithub
     V_2_FA_DISABLED = '2fa_disabled'
     V_2_FA_INSECURE = '2fa_insecure'
     ALL = 'all'
-    VALUES = ['2fa_disabled', '2fa_insecure', 'all'].freeze
+    VALUES = %w[2fa_disabled 2fa_insecure all].freeze
     def self.from_value(value)
       value
     end
@@ -101,7 +101,7 @@ module OctridevGithub
   module OrgsListMembershipsForAuthenticatedUserState
     ACTIVE = 'active'
     PENDING = 'pending'
-    VALUES = ['active', 'pending'].freeze
+    VALUES = %w[active pending].freeze
     def self.from_value(value)
       value
     end
@@ -111,7 +111,7 @@ module OctridevGithub
     ALL = 'all'
     ADMIN = 'admin'
     MEMBER = 'member'
-    VALUES = ['all', 'admin', 'member'].freeze
+    VALUES = %w[all admin member].freeze
     def self.from_value(value)
       value
     end
@@ -121,7 +121,7 @@ module OctridevGithub
     V_2_FA_DISABLED = '2fa_disabled'
     V_2_FA_INSECURE = '2fa_insecure'
     ALL = 'all'
-    VALUES = ['2fa_disabled', '2fa_insecure', 'all'].freeze
+    VALUES = %w[2fa_disabled 2fa_insecure all].freeze
     def self.from_value(value)
       value
     end
@@ -139,7 +139,7 @@ module OctridevGithub
     ALL = 'all'
     MEMBER = 'member'
     SCIM = 'scim'
-    VALUES = ['all', 'member', 'scim'].freeze
+    VALUES = %w[all member scim].freeze
     def self.from_value(value)
       value
     end
@@ -151,7 +151,7 @@ module OctridevGithub
     DIRECT_MEMBER = 'direct_member'
     BILLING_MANAGER = 'billing_manager'
     HIRING_MANAGER = 'hiring_manager'
-    VALUES = ['all', 'admin', 'direct_member', 'billing_manager', 'hiring_manager'].freeze
+    VALUES = %w[all admin direct_member billing_manager hiring_manager].freeze
     def self.from_value(value)
       value
     end
@@ -163,8 +163,7 @@ module OctridevGithub
       documentation_url: 'documentation_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :message, :documentation_url
@@ -200,8 +199,7 @@ module OctridevGithub
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[repository_name value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[value].freeze
 
     # @return [String] The name of the repository
@@ -237,8 +235,7 @@ module OctridevGithub
       admin: 'admin'
     }.freeze
     REQUIRED_FIELDS = %i[pull triage push maintain admin].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :pull, :triage, :push, :maintain, :admin
@@ -303,8 +300,19 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description parent].freeze
 
-    attr_reader :id, :node_id, :name, :slug, :description, :privacy, :notification_setting,
-                :permission, :permissions, :url, :html_url, :members_url, :repositories_url
+    attr_reader :id,
+                :node_id,
+                :name,
+                :slug,
+                :description,
+                :privacy,
+                :notification_setting,
+                :permission,
+                :permissions,
+                :url,
+                :html_url,
+                :members_url,
+                :repositories_url
     # @return [TeamRoleAssignmentAssignment] Determines if the team has a direct,
     #   indirect, or mixed relationship to a role
     attr_reader :assignment
@@ -342,7 +350,7 @@ module OctridevGithub
     DIRECT = 'direct'
     INDIRECT = 'indirect'
     MIXED = 'mixed'
-    VALUES = ['direct', 'indirect', 'mixed'].freeze
+    VALUES = %w[direct indirect mixed].freeze
     def self.from_value(value)
       value
     end
@@ -351,7 +359,7 @@ module OctridevGithub
   module TeamRoleAssignmentType
     ENTERPRISE = 'enterprise'
     ORGANIZATION = 'organization'
-    VALUES = ['enterprise', 'organization'].freeze
+    VALUES = %w[enterprise organization].freeze
     def self.from_value(value)
       value
     end
@@ -400,10 +408,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[name email gravatar_id].freeze
 
-    attr_reader :name, :email, :login, :id, :node_id, :avatar_url, :gravatar_id, :url, :html_url,
-                :followers_url, :following_url, :gists_url, :starred_url, :subscriptions_url,
-                :organizations_url, :repos_url, :events_url, :received_events_url, :type, :site_admin,
-                :starred_at, :user_view_type
+    attr_reader :name,
+                :email,
+                :login,
+                :id,
+                :node_id,
+                :avatar_url,
+                :gravatar_id,
+                :url,
+                :html_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :starred_url,
+                :subscriptions_url,
+                :organizations_url,
+                :repos_url,
+                :events_url,
+                :received_events_url,
+                :type,
+                :site_admin,
+                :starred_at,
+                :user_view_type
     # @return [UserRoleAssignmentAssignment] Determines if the user has a direct,
     #   indirect, or mixed relationship to a role
     attr_reader :assignment
@@ -432,7 +458,7 @@ module OctridevGithub
     DIRECT = 'direct'
     INDIRECT = 'indirect'
     MIXED = 'mixed'
-    VALUES = ['direct', 'indirect', 'mixed'].freeze
+    VALUES = %w[direct indirect mixed].freeze
     def self.from_value(value)
       value
     end

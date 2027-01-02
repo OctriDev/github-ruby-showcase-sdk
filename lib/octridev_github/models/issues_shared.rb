@@ -14,8 +14,7 @@ module OctridevGithub
       previous_column_name: 'previous_column_name'
     }.freeze
     REQUIRED_FIELDS = %i[id url project_id project_url column_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :url, :project_id, :project_url, :column_name, :previous_column_name
@@ -42,6 +41,7 @@ module OctridevGithub
   class AddedToProjectIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -100,6 +100,7 @@ module OctridevGithub
   # Assigned Issue Event
   class AssignedIssueEvent
     include IssueEventForIssue
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -185,8 +186,7 @@ module OctridevGithub
       previous_column_name: 'previous_column_name'
     }.freeze
     REQUIRED_FIELDS = %i[id url project_id project_url column_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :url, :project_id, :project_url, :column_name, :previous_column_name
@@ -213,6 +213,7 @@ module OctridevGithub
   class ConvertedNoteToIssueIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -273,8 +274,7 @@ module OctridevGithub
       title: 'title'
     }.freeze
     REQUIRED_FIELDS = %i[title].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :title
@@ -301,6 +301,7 @@ module OctridevGithub
   class DemilestonedIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -362,8 +363,7 @@ module OctridevGithub
       color: 'color'
     }.freeze
     REQUIRED_FIELDS = %i[name color].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name, :color
@@ -390,6 +390,7 @@ module OctridevGithub
   class LabeledIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -460,6 +461,7 @@ module OctridevGithub
   class LockedIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -550,8 +552,18 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description creator closed_at due_on].freeze
 
-    attr_reader :url, :html_url, :labels_url, :id, :node_id, :description, :open_issues,
-                :closed_issues, :created_at, :updated_at, :closed_at, :due_on
+    attr_reader :url,
+                :html_url,
+                :labels_url,
+                :id,
+                :node_id,
+                :description,
+                :open_issues,
+                :closed_issues,
+                :created_at,
+                :updated_at,
+                :closed_at,
+                :due_on
     # @return [Integer] The number of the milestone.
     attr_reader :number
     # @return [MilestoneState] The state of the milestone.
@@ -582,7 +594,7 @@ module OctridevGithub
   module MilestoneState
     OPEN = 'open'
     CLOSED = 'closed'
-    VALUES = ['open', 'closed'].freeze
+    VALUES = %w[open closed].freeze
     def self.from_value(value)
       value
     end
@@ -593,8 +605,7 @@ module OctridevGithub
       title: 'title'
     }.freeze
     REQUIRED_FIELDS = %i[title].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :title
@@ -621,6 +632,7 @@ module OctridevGithub
   class MilestonedIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',

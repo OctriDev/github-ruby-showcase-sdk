@@ -36,7 +36,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :type, :updated_at, :created_at, :url, :test_url, :ping_url, :deliveries_url,
+    attr_reader :type,
+                :updated_at,
+                :created_at,
+                :url,
+                :test_url,
+                :ping_url,
+                :deliveries_url,
                 :last_response
     # @return [Integer] Unique identifier of the webhook.
     attr_reader :id
@@ -76,8 +82,7 @@ module OctridevGithub
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code status message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[code status message].freeze
 
     attr_reader :code, :status, :message

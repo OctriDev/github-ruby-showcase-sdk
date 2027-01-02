@@ -53,9 +53,21 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[account single_file_name suspended_by suspended_at contact_email].freeze
 
-    attr_reader :account, :access_tokens_url, :repositories_url, :html_url, :app_id, :client_id,
-                :target_type, :events, :created_at, :updated_at, :single_file_name,
-                :has_multiple_single_files, :single_file_paths, :app_slug, :suspended_at,
+    attr_reader :account,
+                :access_tokens_url,
+                :repositories_url,
+                :html_url,
+                :app_id,
+                :client_id,
+                :target_type,
+                :events,
+                :created_at,
+                :updated_at,
+                :single_file_name,
+                :has_multiple_single_files,
+                :single_file_paths,
+                :app_slug,
+                :suspended_at,
                 :contact_email
     # @return [Integer] The ID of the installation.
     attr_reader :id
@@ -92,7 +104,7 @@ module OctridevGithub
   module InstallationRepositorySelection
     ALL = 'all'
     SELECTED = 'selected'
-    VALUES = ['all', 'selected'].freeze
+    VALUES = %w[all selected].freeze
     def self.from_value(value)
       value
     end

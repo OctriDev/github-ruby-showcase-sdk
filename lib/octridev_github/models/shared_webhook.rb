@@ -67,6 +67,7 @@ module OctridevGithub
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Numeric)
+
       raise SdkValidationError.new(
         'WebhookConfigInsecureSsl',
         'variant',

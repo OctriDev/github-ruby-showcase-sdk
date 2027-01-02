@@ -12,8 +12,7 @@ module OctridevGithub
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[field_id value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The ID of the issue field to set
@@ -119,8 +118,7 @@ module OctridevGithub
           body: 'body'
         }.freeze
         REQUIRED_FIELDS = %i[body].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The contents of the comment.
@@ -504,8 +502,14 @@ module OctridevGithub
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :value, :state_reason, :duplicate_issue_id, :rationale, :suggest, :confidence,
-                    :ignored, :ignored_reason
+        attr_reader :value,
+                    :state_reason,
+                    :duplicate_issue_id,
+                    :rationale,
+                    :suggest,
+                    :confidence,
+                    :ignored,
+                    :ignored_reason
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)

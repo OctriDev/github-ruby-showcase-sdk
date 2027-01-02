@@ -211,7 +211,7 @@ module OctridevGithub
     ACTIVE = 'active'
     INACTIVE = 'inactive'
     UNKNOWN = 'unknown'
-    VALUES = ['active', 'inactive', 'unknown'].freeze
+    VALUES = %w[active inactive unknown].freeze
     def self.from_value(value)
       value
     end

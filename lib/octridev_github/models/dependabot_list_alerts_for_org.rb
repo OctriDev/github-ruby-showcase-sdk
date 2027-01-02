@@ -10,8 +10,7 @@ module OctridevGithub
       identifier: 'identifier'
     }.freeze
     REQUIRED_FIELDS = %i[identifier].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The package version that patches this vulnerability.
@@ -92,7 +91,7 @@ module OctridevGithub
     MEDIUM = 'medium'
     HIGH = 'high'
     CRITICAL = 'critical'
-    VALUES = ['low', 'medium', 'high', 'critical'].freeze
+    VALUES = %w[low medium high critical].freeze
     def self.from_value(value)
       value
     end
@@ -159,8 +158,7 @@ module OctridevGithub
       cve_id: 'cve_id'
     }.freeze
     REQUIRED_FIELDS = %i[ghsa_id cve_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[cve_id].freeze
 
     # @return [String] The unique GitHub identifier assigned to the advisory.
@@ -280,7 +278,7 @@ module OctridevGithub
     DIRECT = 'direct'
     TRANSITIVE = 'transitive'
     INCONCLUSIVE = 'inconclusive'
-    VALUES = ['unknown', 'direct', 'transitive', 'inconclusive'].freeze
+    VALUES = %w[unknown direct transitive inconclusive].freeze
     def self.from_value(value)
       value
     end
@@ -289,7 +287,7 @@ module OctridevGithub
   module DependabotAlertWithdrawnWebhookDependencyScope
     DEVELOPMENT = 'development'
     RUNTIME = 'runtime'
-    VALUES = ['development', 'runtime'].freeze
+    VALUES = %w[development runtime].freeze
     def self.from_value(value)
       value
     end
@@ -512,7 +510,7 @@ module OctridevGithub
     DIRECT = 'direct'
     TRANSITIVE = 'transitive'
     INCONCLUSIVE = 'inconclusive'
-    VALUES = ['unknown', 'direct', 'transitive', 'inconclusive'].freeze
+    VALUES = %w[unknown direct transitive inconclusive].freeze
     def self.from_value(value)
       value
     end
@@ -521,7 +519,7 @@ module OctridevGithub
   module DependabotAlertWithRepositoryDependencyScope
     DEVELOPMENT = 'development'
     RUNTIME = 'runtime'
-    VALUES = ['development', 'runtime'].freeze
+    VALUES = %w[development runtime].freeze
     def self.from_value(value)
       value
     end
@@ -533,7 +531,7 @@ module OctridevGithub
     NO_BANDWIDTH = 'no_bandwidth'
     NOT_USED = 'not_used'
     TOLERABLE_RISK = 'tolerable_risk'
-    VALUES = ['fix_started', 'inaccurate', 'no_bandwidth', 'not_used', 'tolerable_risk'].freeze
+    VALUES = %w[fix_started inaccurate no_bandwidth not_used tolerable_risk].freeze
     def self.from_value(value)
       value
     end
@@ -544,7 +542,7 @@ module OctridevGithub
     DISMISSED = 'dismissed'
     FIXED = 'fixed'
     OPEN = 'open'
-    VALUES = ['auto_dismissed', 'dismissed', 'fixed', 'open'].freeze
+    VALUES = %w[auto_dismissed dismissed fixed open].freeze
     def self.from_value(value)
       value
     end
@@ -554,6 +552,7 @@ module OctridevGithub
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash.map { |item| DependabotListAlertsForEnterpriseHasListItem.from_value(item) } if hash.is_a?(::Array)
+
       raise SdkValidationError.new(
         'DependabotListAlertsForEnterpriseHas',
         'variant',
@@ -573,7 +572,7 @@ module OctridevGithub
   module DependabotListAlertsForEnterpriseScope
     DEVELOPMENT = 'development'
     RUNTIME = 'runtime'
-    VALUES = ['development', 'runtime'].freeze
+    VALUES = %w[development runtime].freeze
     def self.from_value(value)
       value
     end
@@ -583,7 +582,7 @@ module OctridevGithub
     CREATED = 'created'
     UPDATED = 'updated'
     EPSS_PERCENTAGE = 'epss_percentage'
-    VALUES = ['created', 'updated', 'epss_percentage'].freeze
+    VALUES = %w[created updated epss_percentage].freeze
     def self.from_value(value)
       value
     end
@@ -593,6 +592,7 @@ module OctridevGithub
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash.map { |item| DependabotListAlertsForOrgHasListItem.from_value(item) } if hash.is_a?(::Array)
+
       raise SdkValidationError.new(
         'DependabotListAlertsForOrgHas',
         'variant',
@@ -604,7 +604,7 @@ module OctridevGithub
   module DependabotListAlertsForOrgHasListItem
     PATCH = 'patch'
     DEPLOYMENT = 'deployment'
-    VALUES = ['patch', 'deployment'].freeze
+    VALUES = %w[patch deployment].freeze
     def self.from_value(value)
       value
     end
@@ -617,8 +617,7 @@ module OctridevGithub
       key: 'key'
     }.freeze
     REQUIRED_FIELDS = %i[key_id key].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The identifier for the key.
@@ -648,6 +647,7 @@ module OctridevGithub
   # organization
   class DependabotRepositoryAccessDetails
     include ::Enumerable
+
     FIELDS = {
       default_level: 'default_level',
       accessible_repositories: 'accessible_repositories'

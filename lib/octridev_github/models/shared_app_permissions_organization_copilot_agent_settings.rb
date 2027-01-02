@@ -7,7 +7,7 @@ module OctridevGithub
   module AppPermissionsOrganizationCopilotAgentSettings
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -24,7 +24,7 @@ module OctridevGithub
   module AppPermissionsOrganizationCopilotSeatManagement
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -33,7 +33,7 @@ module OctridevGithub
   module AppPermissionsOrganizationCustomOrgRoles
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -43,7 +43,7 @@ module OctridevGithub
     READ = 'read'
     WRITE = 'write'
     ADMIN = 'admin'
-    VALUES = ['read', 'write', 'admin'].freeze
+    VALUES = %w[read write admin].freeze
     def self.from_value(value)
       value
     end
@@ -52,7 +52,7 @@ module OctridevGithub
   module AppPermissionsOrganizationCustomRoles
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -70,7 +70,7 @@ module OctridevGithub
     READ = 'read'
     WRITE = 'write'
     ADMIN = 'admin'
-    VALUES = ['read', 'write', 'admin'].freeze
+    VALUES = %w[read write admin].freeze
     def self.from_value(value)
       value
     end
@@ -79,7 +79,7 @@ module OctridevGithub
   module AppPermissionsOrganizationHooks
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -88,7 +88,7 @@ module OctridevGithub
   module AppPermissionsOrganizationPackages
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -97,7 +97,7 @@ module OctridevGithub
   module AppPermissionsOrganizationPersonalAccessTokenRequests
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -106,7 +106,7 @@ module OctridevGithub
   module AppPermissionsOrganizationPersonalAccessTokens
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -124,7 +124,7 @@ module OctridevGithub
     READ = 'read'
     WRITE = 'write'
     ADMIN = 'admin'
-    VALUES = ['read', 'write', 'admin'].freeze
+    VALUES = %w[read write admin].freeze
     def self.from_value(value)
       value
     end
@@ -133,7 +133,7 @@ module OctridevGithub
   module AppPermissionsOrganizationSecrets
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -142,7 +142,7 @@ module OctridevGithub
   module AppPermissionsOrganizationSelfHostedRunners
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -151,7 +151,7 @@ module OctridevGithub
   module AppPermissionsOrganizationUserBlocking
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -160,7 +160,7 @@ module OctridevGithub
   module AppPermissionsPackages
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -169,7 +169,7 @@ module OctridevGithub
   module AppPermissionsPages
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -186,7 +186,7 @@ module OctridevGithub
   module AppPermissionsPullRequests
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -195,7 +195,7 @@ module OctridevGithub
   module AppPermissionsRepositoryCustomProperties
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -204,7 +204,7 @@ module OctridevGithub
   module AppPermissionsRepositoryHooks
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -214,7 +214,7 @@ module OctridevGithub
     READ = 'read'
     WRITE = 'write'
     ADMIN = 'admin'
-    VALUES = ['read', 'write', 'admin'].freeze
+    VALUES = %w[read write admin].freeze
     def self.from_value(value)
       value
     end
@@ -223,7 +223,7 @@ module OctridevGithub
   module AppPermissionsSecretScanningAlerts
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -232,7 +232,7 @@ module OctridevGithub
   module AppPermissionsSecrets
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -241,7 +241,7 @@ module OctridevGithub
   module AppPermissionsSecurityEvents
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -250,7 +250,7 @@ module OctridevGithub
   module AppPermissionsSingleFile
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -259,7 +259,7 @@ module OctridevGithub
   module AppPermissionsStarring
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -268,7 +268,7 @@ module OctridevGithub
   module AppPermissionsStatuses
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -277,7 +277,7 @@ module OctridevGithub
   module AppPermissionsVulnerabilityAlerts
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -300,9 +300,9 @@ module OctridevGithub
     MEMBER = 'MEMBER'
     NONE = 'NONE'
     OWNER = 'OWNER'
-    VALUES = [
-      'COLLABORATOR', 'CONTRIBUTOR', 'FIRST_TIMER', 'FIRST_TIME_CONTRIBUTOR', 'MANNEQUIN', 'MEMBER',
-      'NONE', 'OWNER'
+    VALUES = %w[
+      COLLABORATOR CONTRIBUTOR FIRST_TIMER FIRST_TIME_CONTRIBUTOR MANNEQUIN MEMBER
+      NONE OWNER
     ].freeze
     def self.from_value(value)
       value
@@ -359,7 +359,7 @@ module OctridevGithub
     MERGE = 'merge'
     SQUASH = 'squash'
     REBASE = 'rebase'
-    VALUES = ['merge', 'squash', 'rebase'].freeze
+    VALUES = %w[merge squash rebase].freeze
     def self.from_value(value)
       value
     end
@@ -368,6 +368,7 @@ module OctridevGithub
   # Basic Error
   class BasicError
     include ReposCreateOrUpdateFileContentsConflictError
+
     FIELDS = {
       message: 'message',
       documentation_url: 'documentation_url',
@@ -375,8 +376,7 @@ module OctridevGithub
       status: 'status'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :message, :documentation_url, :url, :status
@@ -406,8 +406,7 @@ module OctridevGithub
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[property_name value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[value].freeze
 
     # @return [String] The name of the property
@@ -439,8 +438,7 @@ module OctridevGithub
       score: 'score'
     }.freeze
     REQUIRED_FIELDS = %i[vector_string score].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[vector_string score].freeze
 
     # @return [String] The CVSS 3 vector string.
@@ -472,8 +470,7 @@ module OctridevGithub
       score: 'score'
     }.freeze
     REQUIRED_FIELDS = %i[vector_string score].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[vector_string score].freeze
 
     # @return [String] The CVSS 4 vector string.
@@ -560,8 +557,17 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[sha].freeze
 
-    attr_reader :sha, :filename, :status, :additions, :deletions, :changes, :blob_url, :raw_url,
-                :contents_url, :patch, :previous_filename
+    attr_reader :sha,
+                :filename,
+                :status,
+                :additions,
+                :deletions,
+                :changes,
+                :blob_url,
+                :raw_url,
+                :contents_url,
+                :patch,
+                :previous_filename
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -589,7 +595,7 @@ module OctridevGithub
     COPIED = 'copied'
     CHANGED = 'changed'
     UNCHANGED = 'unchanged'
-    VALUES = ['added', 'removed', 'modified', 'renamed', 'copied', 'changed', 'unchanged'].freeze
+    VALUES = %w[added removed modified renamed copied changed unchanged].freeze
     def self.from_value(value)
       value
     end
@@ -599,6 +605,7 @@ module OctridevGithub
   class EmptyObject
     include CommitAuthor
     include CommitCommitter
+
     FIELDS = {}.freeze
     REQUIRED_FIELDS = [].freeze
     DECODERS = {}.freeze

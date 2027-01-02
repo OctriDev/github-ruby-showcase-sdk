@@ -42,7 +42,7 @@ module OctridevGithub
   module RepositoryRuleParamsProofOfPresenceRequiredAuthenticationLevel
     REAUTH = 'reauth'
     MFA = 'mfa'
-    VALUES = ['reauth', 'mfa'].freeze
+    VALUES = %w[reauth mfa].freeze
     def self.from_value(value)
       value
     end
@@ -55,8 +55,7 @@ module OctridevGithub
       reason: 'reason'
     }.freeze
     REQUIRED_FIELDS = %i[oid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Full or abbreviated commit hash to reject

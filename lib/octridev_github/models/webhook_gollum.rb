@@ -129,7 +129,7 @@ module OctridevGithub
   module WebhookGollumPagesItemAction
     CREATED = 'created'
     EDITED = 'edited'
-    VALUES = ['created', 'edited'].freeze
+    VALUES = %w[created edited].freeze
     def self.from_value(value)
       value
     end

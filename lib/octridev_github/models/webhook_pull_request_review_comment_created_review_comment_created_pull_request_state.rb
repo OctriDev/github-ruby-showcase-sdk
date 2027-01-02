@@ -7,7 +7,7 @@ module OctridevGithub
   module WebhookPullRequestReviewCommentCreatedPullRequestState
     OPEN = 'open'
     CLOSED = 'closed'
-    VALUES = ['open', 'closed'].freeze
+    VALUES = %w[open closed].freeze
     def self.from_value(value)
       value
     end
@@ -18,7 +18,7 @@ module OctridevGithub
     USER = 'User'
     ORGANIZATION = 'Organization'
     MANNEQUIN = 'Mannequin'
-    VALUES = ['Bot', 'User', 'Organization', 'Mannequin'].freeze
+    VALUES = %w[Bot User Organization Mannequin].freeze
     def self.from_value(value)
       value
     end

@@ -12,8 +12,7 @@ module OctridevGithub
           repository_ids_to_remove: 'repository_ids_to_remove'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] List of repository IDs to add.
@@ -79,8 +78,7 @@ module OctridevGithub
           repository_ids_to_remove: 'repository_ids_to_remove'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] List of repository IDs to add.
@@ -142,6 +140,7 @@ module OctridevGithub
 
       class DependabotListOrgSecretsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           secrets: 'secrets'
@@ -232,6 +231,7 @@ module OctridevGithub
 
       class DependabotListSelectedReposForOrgSecretResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           repositories: 'repositories'
@@ -274,8 +274,7 @@ module OctridevGithub
           selected_repository_ids: 'selected_repository_ids'
         }.freeze
         REQUIRED_FIELDS = %i[selected_repository_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] An array of repository ids that can access the
@@ -312,8 +311,7 @@ module OctridevGithub
           model: 'model'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Custom instructions for the agent.
@@ -401,6 +399,7 @@ module OctridevGithub
 
       class DependabotListRepoSecretsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           secrets: 'secrets'
@@ -444,8 +443,7 @@ module OctridevGithub
           key_id: 'key_id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Value for your secret, encrypted with LibSodium using the
@@ -475,7 +473,7 @@ module OctridevGithub
       module DependabotUpdateAlertState
         DISMISSED = 'dismissed'
         OPEN = 'open'
-        VALUES = ['dismissed', 'open'].freeze
+        VALUES = %w[dismissed open].freeze
         def self.from_value(value)
           value
         end
@@ -484,7 +482,7 @@ module OctridevGithub
       module DependabotSetRepositoryAccessDefaultLevelDefaultLevel
         PUBLIC = 'public'
         INTERNAL = 'internal'
-        VALUES = ['public', 'internal'].freeze
+        VALUES = %w[public internal].freeze
         def self.from_value(value)
           value
         end
@@ -496,7 +494,7 @@ module OctridevGithub
         NO_BANDWIDTH = 'no_bandwidth'
         NOT_USED = 'not_used'
         TOLERABLE_RISK = 'tolerable_risk'
-        VALUES = ['fix_started', 'inaccurate', 'no_bandwidth', 'not_used', 'tolerable_risk'].freeze
+        VALUES = %w[fix_started inaccurate no_bandwidth not_used tolerable_risk].freeze
         def self.from_value(value)
           value
         end
@@ -506,7 +504,7 @@ module OctridevGithub
         ALL = 'all'
         PRIVATE = 'private'
         SELECTED = 'selected'
-        VALUES = ['all', 'private', 'selected'].freeze
+        VALUES = %w[all private selected].freeze
         def self.from_value(value)
           value
         end
@@ -515,7 +513,7 @@ module OctridevGithub
       module DependabotSetRepositoryAccessDefaultLevelForEnterpriseDefaultLevel
         PUBLIC = 'public'
         INTERNAL = 'internal'
-        VALUES = ['public', 'internal'].freeze
+        VALUES = %w[public internal].freeze
         def self.from_value(value)
           value
         end

@@ -11,7 +11,7 @@ module OctridevGithub
         SOUTHEAST_ASIA = 'SoutheastAsia'
         US_EAST = 'UsEast'
         US_WEST = 'UsWest'
-        VALUES = ['EuropeWest', 'SoutheastAsia', 'UsEast', 'UsWest'].freeze
+        VALUES = %w[EuropeWest SoutheastAsia UsEast UsWest].freeze
         def self.from_value(value)
           value
         end
@@ -22,7 +22,7 @@ module OctridevGithub
         SOUTHEAST_ASIA = 'SoutheastAsia'
         US_EAST = 'UsEast'
         US_WEST = 'UsWest'
-        VALUES = ['EuropeWest', 'SoutheastAsia', 'UsEast', 'UsWest'].freeze
+        VALUES = %w[EuropeWest SoutheastAsia UsEast UsWest].freeze
         def self.from_value(value)
           value
         end

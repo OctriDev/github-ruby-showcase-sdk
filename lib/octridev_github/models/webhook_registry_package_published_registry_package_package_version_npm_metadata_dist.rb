@@ -8,6 +8,7 @@ module OctridevGithub
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Hash)
+
       raise SdkValidationError.new(
         'WebhookRegistryPackagePublishedRegistryPackagePackageVersionNpmMetadataDist',
         'variant',

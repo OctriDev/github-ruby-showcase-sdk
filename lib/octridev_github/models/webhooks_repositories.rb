@@ -13,8 +13,7 @@ module OctridevGithub
       private: 'private'
     }.freeze
     REQUIRED_FIELDS = %i[full_name id name node_id private].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :full_name, :node_id
@@ -46,6 +45,7 @@ module OctridevGithub
   module WebhooksRepositories
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| ::OctridevGithub::WebhooksRepositoriesItem.from_hash(item) }
     end
   end
@@ -59,8 +59,7 @@ module OctridevGithub
       private: 'private'
     }.freeze
     REQUIRED_FIELDS = %i[full_name id name node_id private].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :full_name, :node_id
@@ -92,6 +91,7 @@ module OctridevGithub
   module WebhooksRepositoriesAdded
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| ::OctridevGithub::WebhooksRepositoriesAddedItem.from_hash(item) }
     end
   end

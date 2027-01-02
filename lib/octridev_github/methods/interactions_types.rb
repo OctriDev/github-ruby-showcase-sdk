@@ -13,8 +13,7 @@ module OctridevGithub
           include_drafts: 'include_drafts'
         }.freeze
         REQUIRED_FIELDS = %i[enabled max_open_pull_requests].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether the pull request creation cap is enabled
@@ -51,8 +50,7 @@ module OctridevGithub
           include_drafts: 'include_drafts'
         }.freeze
         REQUIRED_FIELDS = %i[enabled].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether the pull request creation cap is enabled
@@ -89,8 +87,7 @@ module OctridevGithub
           include_drafts: 'include_drafts'
         }.freeze
         REQUIRED_FIELDS = %i[enabled max_open_pull_requests].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether the pull request creation cap is enabled
@@ -127,8 +124,7 @@ module OctridevGithub
           include_drafts: 'include_drafts'
         }.freeze
         REQUIRED_FIELDS = %i[enabled max_open_pull_requests].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether the pull request creation cap is enabled
@@ -165,8 +161,7 @@ module OctridevGithub
           include_drafts: 'include_drafts'
         }.freeze
         REQUIRED_FIELDS = %i[enabled].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether the pull request creation cap is enabled
@@ -203,8 +198,7 @@ module OctridevGithub
           include_drafts: 'include_drafts'
         }.freeze
         REQUIRED_FIELDS = %i[enabled max_open_pull_requests].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether the pull request creation cap is enabled

@@ -7,7 +7,7 @@ module OctridevGithub
   module WebhooksIssuePerformedViaGithubAppPermissionsWorkflows
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -16,7 +16,7 @@ module OctridevGithub
   module WebhooksIssueState
     OPEN = 'open'
     CLOSED = 'closed'
-    VALUES = ['open', 'closed'].freeze
+    VALUES = %w[open closed].freeze
     def self.from_value(value)
       value
     end
@@ -27,7 +27,7 @@ module OctridevGithub
     USER = 'User'
     ORGANIZATION = 'Organization'
     MANNEQUIN = 'Mannequin'
-    VALUES = ['Bot', 'User', 'Organization', 'Mannequin'].freeze
+    VALUES = %w[Bot User Organization Mannequin].freeze
     def self.from_value(value)
       value
     end
@@ -47,11 +47,18 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[plus1 minus1 confused eyes heart hooray laugh rocket total_count url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :plus1, :minus1, :confused, :eyes, :heart, :hooray, :laugh, :rocket, :total_count,
+    attr_reader :plus1,
+                :minus1,
+                :confused,
+                :eyes,
+                :heart,
+                :hooray,
+                :laugh,
+                :rocket,
+                :total_count,
                 :url
 
     def initialize(**attributes)
@@ -105,10 +112,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -223,9 +248,9 @@ module OctridevGithub
     MEMBER = 'MEMBER'
     NONE = 'NONE'
     OWNER = 'OWNER'
-    VALUES = [
-      'COLLABORATOR', 'CONTRIBUTOR', 'FIRST_TIMER', 'FIRST_TIME_CONTRIBUTOR', 'MANNEQUIN', 'MEMBER',
-      'NONE', 'OWNER'
+    VALUES = %w[
+      COLLABORATOR CONTRIBUTOR FIRST_TIMER FIRST_TIME_CONTRIBUTOR MANNEQUIN MEMBER
+      NONE OWNER
     ].freeze
     def self.from_value(value)
       value
@@ -237,7 +262,7 @@ module OctridevGithub
     USER = 'User'
     ORGANIZATION = 'Organization'
     MANNEQUIN = 'Mannequin'
-    VALUES = ['Bot', 'User', 'Organization', 'Mannequin'].freeze
+    VALUES = %w[Bot User Organization Mannequin].freeze
     def self.from_value(value)
       value
     end

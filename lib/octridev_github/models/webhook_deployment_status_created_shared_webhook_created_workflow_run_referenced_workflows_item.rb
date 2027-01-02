@@ -11,8 +11,7 @@ module OctridevGithub
       sha: 'sha'
     }.freeze
     REQUIRED_FIELDS = %i[path sha].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :path, :ref, :sha
@@ -57,13 +56,27 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :avatar_url, :events_url, :followers_url, :following_url, :gists_url, :gravatar_id,
-                :html_url, :id, :login, :node_id, :organizations_url, :received_events_url, :repos_url,
-                :site_admin, :starred_url, :subscriptions_url, :type, :url
+    attr_reader :avatar_url,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -140,14 +153,52 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description].freeze
 
-    attr_reader :archive_url, :assignees_url, :blobs_url, :branches_url, :collaborators_url,
-                :comments_url, :commits_url, :compare_url, :contents_url, :contributors_url,
-                :deployments_url, :description, :downloads_url, :events_url, :fork, :forks_url,
-                :full_name, :git_commits_url, :git_refs_url, :git_tags_url, :hooks_url, :html_url, :id,
-                :issue_comment_url, :issue_events_url, :issues_url, :keys_url, :labels_url,
-                :languages_url, :merges_url, :milestones_url, :name, :node_id, :notifications_url,
-                :owner, :private, :pulls_url, :releases_url, :stargazers_url, :statuses_url,
-                :subscribers_url, :subscription_url, :tags_url, :teams_url, :trees_url, :url
+    attr_reader :archive_url,
+                :assignees_url,
+                :blobs_url,
+                :branches_url,
+                :collaborators_url,
+                :comments_url,
+                :commits_url,
+                :compare_url,
+                :contents_url,
+                :contributors_url,
+                :deployments_url,
+                :description,
+                :downloads_url,
+                :events_url,
+                :fork,
+                :forks_url,
+                :full_name,
+                :git_commits_url,
+                :git_refs_url,
+                :git_tags_url,
+                :hooks_url,
+                :html_url,
+                :id,
+                :issue_comment_url,
+                :issue_events_url,
+                :issues_url,
+                :keys_url,
+                :labels_url,
+                :languages_url,
+                :merges_url,
+                :milestones_url,
+                :name,
+                :node_id,
+                :notifications_url,
+                :owner,
+                :private,
+                :pulls_url,
+                :releases_url,
+                :stargazers_url,
+                :statuses_url,
+                :subscribers_url,
+                :subscription_url,
+                :tags_url,
+                :teams_url,
+                :trees_url,
+                :url
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -200,10 +251,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -303,12 +372,41 @@ module OctridevGithub
       actor conclusion head_commit previous_attempt_url referenced_workflows triggering_actor
     ].freeze
 
-    attr_reader :actor, :artifacts_url, :cancel_url, :check_suite_id, :check_suite_node_id,
-                :check_suite_url, :conclusion, :created_at, :display_title, :event, :head_branch,
-                :head_commit, :head_repository, :head_sha, :html_url, :id, :jobs_url, :logs_url, :name,
-                :node_id, :path, :previous_attempt_url, :pull_requests, :referenced_workflows,
-                :repository, :rerun_url, :run_attempt, :run_number, :run_started_at, :status,
-                :triggering_actor, :updated_at, :url, :workflow_id, :workflow_url
+    attr_reader :actor,
+                :artifacts_url,
+                :cancel_url,
+                :check_suite_id,
+                :check_suite_node_id,
+                :check_suite_url,
+                :conclusion,
+                :created_at,
+                :display_title,
+                :event,
+                :head_branch,
+                :head_commit,
+                :head_repository,
+                :head_sha,
+                :html_url,
+                :id,
+                :jobs_url,
+                :logs_url,
+                :name,
+                :node_id,
+                :path,
+                :previous_attempt_url,
+                :pull_requests,
+                :referenced_workflows,
+                :repository,
+                :rerun_url,
+                :run_attempt,
+                :run_number,
+                :run_started_at,
+                :status,
+                :triggering_actor,
+                :updated_at,
+                :url,
+                :workflow_id,
+                :workflow_url
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -443,8 +541,8 @@ module OctridevGithub
     ACTION_REQUIRED = 'action_required'
     STALE = 'stale'
     SKIPPED = 'skipped'
-    VALUES = [
-      'success', 'failure', 'neutral', 'cancelled', 'timed_out', 'action_required', 'stale', 'skipped'
+    VALUES = %w[
+      success failure neutral cancelled timed_out action_required stale skipped
     ].freeze
     def self.from_value(value)
       value
@@ -457,7 +555,7 @@ module OctridevGithub
     COMPLETED = 'completed'
     WAITING = 'waiting'
     PENDING = 'pending'
-    VALUES = ['queued', 'in_progress', 'completed', 'waiting', 'pending'].freeze
+    VALUES = %w[queued in_progress completed waiting pending].freeze
     def self.from_value(value)
       value
     end
@@ -467,7 +565,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -524,16 +622,16 @@ module OctridevGithub
     PULL_REQUEST_REVIEW_THREAD = 'pull_request_review_thread'
     SECRET_SCANNING_ALERT_LOCATION = 'secret_scanning_alert_location'
     MERGE_GROUP = 'merge_group'
-    VALUES = [
-      'branch_protection_rule', 'check_run', 'check_suite', 'code_scanning_alert', 'commit_comment',
-      'content_reference', 'create', 'delete', 'deployment', 'deployment_review', 'deployment_status',
-      'deploy_key', 'discussion', 'discussion_comment', 'fork', 'gollum', 'issues', 'issue_comment',
-      'label', 'member', 'membership', 'milestone', 'organization', 'org_block', 'page_build',
-      'project', 'project_card', 'project_column', 'public', 'pull_request', 'pull_request_review',
-      'pull_request_review_comment', 'push', 'registry_package', 'release', 'repository',
-      'repository_dispatch', 'secret_scanning_alert', 'star', 'status', 'team', 'team_add', 'watch',
-      'workflow_dispatch', 'workflow_run', 'merge_queue_entry', 'workflow_job',
-      'pull_request_review_thread', 'secret_scanning_alert_location', 'merge_group'
+    VALUES = %w[
+      branch_protection_rule check_run check_suite code_scanning_alert commit_comment
+      content_reference create delete deployment deployment_review deployment_status
+      deploy_key discussion discussion_comment fork gollum issues issue_comment
+      label member membership milestone organization org_block page_build
+      project project_card project_column public pull_request pull_request_review
+      pull_request_review_comment push registry_package release repository
+      repository_dispatch secret_scanning_alert star status team team_add watch
+      workflow_dispatch workflow_run merge_queue_entry workflow_job
+      pull_request_review_thread secret_scanning_alert_location merge_group
     ].freeze
     def self.from_value(value)
       value
@@ -544,7 +642,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -553,7 +651,7 @@ module OctridevGithub
   module WebhookDeploymentStatusCreatedDeploymentPerformedViaGithubAppPermissionsActions
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -562,7 +660,7 @@ module OctridevGithub
   module WebhookDeploymentStatusCreatedDeploymentPerformedViaGithubAppPermissionsAdministration
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -571,7 +669,7 @@ module OctridevGithub
   module WebhookDeploymentStatusCreatedDeploymentPerformedViaGithubAppPermissionsChecks
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -580,7 +678,7 @@ module OctridevGithub
   module WebhookDeploymentStatusCreatedDeploymentPerformedViaGithubAppPermissionsContentReferences
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -589,7 +687,7 @@ module OctridevGithub
   module WebhookDeploymentStatusCreatedDeploymentPerformedViaGithubAppPermissionsContents
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -598,7 +696,7 @@ module OctridevGithub
   module WebhookDeploymentStatusCreatedDeploymentPerformedViaGithubAppPermissionsDeployments
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -607,7 +705,7 @@ module OctridevGithub
   module WebhookDeploymentStatusCreatedDeploymentPerformedViaGithubAppPermissionsDiscussions
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -616,7 +714,7 @@ module OctridevGithub
   module WebhookDeploymentStatusCreatedDeploymentPerformedViaGithubAppPermissionsEmails
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -625,7 +723,7 @@ module OctridevGithub
   module WebhookDeploymentStatusCreatedDeploymentPerformedViaGithubAppPermissionsEnvironments
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -634,7 +732,7 @@ module OctridevGithub
   module WebhookDeploymentStatusCreatedDeploymentPerformedViaGithubAppPermissionsIssues
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -643,7 +741,7 @@ module OctridevGithub
   module WebhookDeploymentStatusCreatedDeploymentPerformedViaGithubAppPermissionsKeys
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -652,7 +750,7 @@ module OctridevGithub
   module WebhookDeploymentStatusCreatedDeploymentPerformedViaGithubAppPermissionsMembers
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -661,7 +759,7 @@ module OctridevGithub
   module WebhookDeploymentStatusCreatedDeploymentPerformedViaGithubAppPermissionsMetadata
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -670,7 +768,7 @@ module OctridevGithub
   module WebhookDeploymentStatusCreatedDeploymentPerformedViaGithubAppPermissionsOrganizationAdministration
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end

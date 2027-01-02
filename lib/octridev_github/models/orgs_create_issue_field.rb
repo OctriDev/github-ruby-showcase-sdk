@@ -80,7 +80,7 @@ module OctridevGithub
     SINGLE_SELECT = 'single_select'
     MULTI_SELECT = 'multi_select'
     NUMBER = 'number'
-    VALUES = ['text', 'date', 'single_select', 'multi_select', 'number'].freeze
+    VALUES = %w[text date single_select multi_select number].freeze
     def self.from_value(value)
       value
     end
@@ -95,7 +95,7 @@ module OctridevGithub
     RED = 'red'
     PINK = 'pink'
     PURPLE = 'purple'
-    VALUES = ['gray', 'blue', 'green', 'yellow', 'orange', 'red', 'pink', 'purple'].freeze
+    VALUES = %w[gray blue green yellow orange red pink purple].freeze
     def self.from_value(value)
       value
     end
@@ -104,7 +104,7 @@ module OctridevGithub
   module IssueFieldVisibility
     ORGANIZATION_MEMBERS_ONLY = 'organization_members_only'
     ALL = 'all'
-    VALUES = ['organization_members_only', 'all'].freeze
+    VALUES = %w[organization_members_only all].freeze
     def self.from_value(value)
       value
     end
@@ -217,7 +217,7 @@ module OctridevGithub
     SINGLE_SELECT = 'single_select'
     MULTI_SELECT = 'multi_select'
     NUMBER = 'number'
-    VALUES = ['text', 'date', 'single_select', 'multi_select', 'number'].freeze
+    VALUES = %w[text date single_select multi_select number].freeze
     def self.from_value(value)
       value
     end
@@ -232,7 +232,7 @@ module OctridevGithub
     RED = 'red'
     PINK = 'pink'
     PURPLE = 'purple'
-    VALUES = ['gray', 'blue', 'green', 'yellow', 'orange', 'red', 'pink', 'purple'].freeze
+    VALUES = %w[gray blue green yellow orange red pink purple].freeze
     def self.from_value(value)
       value
     end
@@ -241,7 +241,7 @@ module OctridevGithub
   module OrganizationCreateIssueFieldVisibility
     ORGANIZATION_MEMBERS_ONLY = 'organization_members_only'
     ALL = 'all'
-    VALUES = ['organization_members_only', 'all'].freeze
+    VALUES = %w[organization_members_only all].freeze
     def self.from_value(value)
       value
     end
@@ -300,7 +300,7 @@ module OctridevGithub
     RED = 'red'
     PINK = 'pink'
     PURPLE = 'purple'
-    VALUES = ['gray', 'blue', 'green', 'yellow', 'orange', 'red', 'pink', 'purple'].freeze
+    VALUES = %w[gray blue green yellow orange red pink purple].freeze
     def self.from_value(value)
       value
     end
@@ -312,8 +312,7 @@ module OctridevGithub
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The unique identifier of the GitHub App installation.
@@ -387,8 +386,7 @@ module OctridevGithub
       seats: 'seats'
     }.freeze
     REQUIRED_FIELDS = %i[name space private_repos].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name, :space, :private_repos, :filled_seats, :seats
@@ -502,22 +500,62 @@ module OctridevGithub
       members_can_fork_private_repositories secret_scanning_push_protection_custom_link archived_at
     ].freeze
 
-    attr_reader :login, :id, :node_id, :url, :repos_url, :events_url, :hooks_url, :issues_url,
-                :members_url, :public_members_url, :avatar_url, :description, :name, :company, :blog,
-                :location, :email, :twitter_username, :is_verified, :has_organization_projects,
-                :has_repository_projects, :public_repos, :public_gists, :followers, :following,
-                :html_url, :type, :total_private_repos, :owned_private_repos, :private_gists,
-                :disk_usage, :billing_email, :plan, :default_repository_permission,
-                :members_can_create_repositories, :two_factor_requirement_enabled,
-                :members_allowed_repository_creation_type, :members_can_create_public_repositories,
-                :members_can_create_private_repositories, :members_can_create_internal_repositories,
-                :members_can_create_pages, :members_can_create_public_pages,
-                :members_can_create_private_pages, :members_can_delete_repositories,
-                :members_can_change_repo_visibility, :members_can_invite_outside_collaborators,
-                :members_can_delete_issues, :display_commenter_full_name_setting_enabled,
-                :readers_can_create_discussions, :members_can_create_teams,
-                :members_can_view_dependency_insights, :members_can_fork_private_repositories,
-                :web_commit_signoff_required, :created_at, :updated_at, :archived_at
+    attr_reader :login,
+                :id,
+                :node_id,
+                :url,
+                :repos_url,
+                :events_url,
+                :hooks_url,
+                :issues_url,
+                :members_url,
+                :public_members_url,
+                :avatar_url,
+                :description,
+                :name,
+                :company,
+                :blog,
+                :location,
+                :email,
+                :twitter_username,
+                :is_verified,
+                :has_organization_projects,
+                :has_repository_projects,
+                :public_repos,
+                :public_gists,
+                :followers,
+                :following,
+                :html_url,
+                :type,
+                :total_private_repos,
+                :owned_private_repos,
+                :private_gists,
+                :disk_usage,
+                :billing_email,
+                :plan,
+                :default_repository_permission,
+                :members_can_create_repositories,
+                :two_factor_requirement_enabled,
+                :members_allowed_repository_creation_type,
+                :members_can_create_public_repositories,
+                :members_can_create_private_repositories,
+                :members_can_create_internal_repositories,
+                :members_can_create_pages,
+                :members_can_create_public_pages,
+                :members_can_create_private_pages,
+                :members_can_delete_repositories,
+                :members_can_change_repo_visibility,
+                :members_can_invite_outside_collaborators,
+                :members_can_delete_issues,
+                :display_commenter_full_name_setting_enabled,
+                :readers_can_create_discussions,
+                :members_can_create_teams,
+                :members_can_view_dependency_insights,
+                :members_can_fork_private_repositories,
+                :web_commit_signoff_required,
+                :created_at,
+                :updated_at,
+                :archived_at
     # @return [Integer] The number of collaborators on private repositories. This
     #   field may be null if the number of private repositories is over 50,000.
     attr_reader :collaborators
@@ -596,8 +634,7 @@ module OctridevGithub
       other: 'other'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :organization, :repository, :other

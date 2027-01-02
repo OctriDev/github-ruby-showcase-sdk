@@ -13,8 +13,7 @@ module OctridevGithub
           use_immutable_subject: 'use_immutable_subject'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] Array of unique strings. Each claim key can only

@@ -337,7 +337,7 @@ module OctridevGithub
         ENABLED = 'enabled'
         DISABLED = 'disabled'
         NOT_SET = 'not_set'
-        VALUES = ['enabled', 'disabled', 'not_set'].freeze
+        VALUES = %w[enabled disabled not_set].freeze
         def self.from_value(value)
           value
         end
@@ -347,7 +347,7 @@ module OctridevGithub
         ENABLED = 'enabled'
         DISABLED = 'disabled'
         NOT_SET = 'not_set'
-        VALUES = ['enabled', 'disabled', 'not_set'].freeze
+        VALUES = %w[enabled disabled not_set].freeze
         def self.from_value(value)
           value
         end
@@ -357,7 +357,7 @@ module OctridevGithub
         ENABLED = 'enabled'
         DISABLED = 'disabled'
         NOT_SET = 'not_set'
-        VALUES = ['enabled', 'disabled', 'not_set'].freeze
+        VALUES = %w[enabled disabled not_set].freeze
         def self.from_value(value)
           value
         end
@@ -368,7 +368,7 @@ module OctridevGithub
         DISABLED = 'disabled'
         CODE_SECURITY = 'code_security'
         SECRET_PROTECTION = 'secret_protection'
-        VALUES = ['enabled', 'disabled', 'code_security', 'secret_protection'].freeze
+        VALUES = %w[enabled disabled code_security secret_protection].freeze
         def self.from_value(value)
           value
         end
@@ -379,7 +379,7 @@ module OctridevGithub
         NONE = 'none'
         PRIVATE_AND_INTERNAL = 'private_and_internal'
         PUBLIC = 'public'
-        VALUES = ['all', 'none', 'private_and_internal', 'public'].freeze
+        VALUES = %w[all none private_and_internal public].freeze
         def self.from_value(value)
           value
         end
@@ -388,7 +388,7 @@ module OctridevGithub
       module CodeSecurityUpdateConfigurationEnforcement
         ENFORCED = 'enforced'
         UNENFORCED = 'unenforced'
-        VALUES = ['enforced', 'unenforced'].freeze
+        VALUES = %w[enforced unenforced].freeze
         def self.from_value(value)
           value
         end
@@ -398,7 +398,7 @@ module OctridevGithub
         ENABLED = 'enabled'
         DISABLED = 'disabled'
         NOT_SET = 'not_set'
-        VALUES = ['enabled', 'disabled', 'not_set'].freeze
+        VALUES = %w[enabled disabled not_set].freeze
         def self.from_value(value)
           value
         end
@@ -408,7 +408,7 @@ module OctridevGithub
         ENABLED = 'enabled'
         DISABLED = 'disabled'
         NOT_SET = 'not_set'
-        VALUES = ['enabled', 'disabled', 'not_set'].freeze
+        VALUES = %w[enabled disabled not_set].freeze
         def self.from_value(value)
           value
         end
@@ -418,7 +418,7 @@ module OctridevGithub
         ENABLED = 'enabled'
         DISABLED = 'disabled'
         NOT_SET = 'not_set'
-        VALUES = ['enabled', 'disabled', 'not_set'].freeze
+        VALUES = %w[enabled disabled not_set].freeze
         def self.from_value(value)
           value
         end
@@ -427,7 +427,7 @@ module OctridevGithub
       module CodeSecurityAttachEnterpriseConfigurationScope
         ALL = 'all'
         ALL_WITHOUT_CONFIGURATIONS = 'all_without_configurations'
-        VALUES = ['all', 'all_without_configurations'].freeze
+        VALUES = %w[all all_without_configurations].freeze
         def self.from_value(value)
           value
         end
@@ -437,7 +437,7 @@ module OctridevGithub
         ENABLED = 'enabled'
         DISABLED = 'disabled'
         NOT_SET = 'not_set'
-        VALUES = ['enabled', 'disabled', 'not_set'].freeze
+        VALUES = %w[enabled disabled not_set].freeze
         def self.from_value(value)
           value
         end
@@ -447,7 +447,7 @@ module OctridevGithub
         ENABLED = 'enabled'
         DISABLED = 'disabled'
         NOT_SET = 'not_set'
-        VALUES = ['enabled', 'disabled', 'not_set'].freeze
+        VALUES = %w[enabled disabled not_set].freeze
         def self.from_value(value)
           value
         end
@@ -457,7 +457,7 @@ module OctridevGithub
         ENABLED = 'enabled'
         DISABLED = 'disabled'
         NOT_SET = 'not_set'
-        VALUES = ['enabled', 'disabled', 'not_set'].freeze
+        VALUES = %w[enabled disabled not_set].freeze
         def self.from_value(value)
           value
         end
@@ -467,7 +467,7 @@ module OctridevGithub
         ENABLED = 'enabled'
         DISABLED = 'disabled'
         NOT_SET = 'not_set'
-        VALUES = ['enabled', 'disabled', 'not_set'].freeze
+        VALUES = %w[enabled disabled not_set].freeze
         def self.from_value(value)
           value
         end
@@ -477,7 +477,7 @@ module OctridevGithub
         ENABLED = 'enabled'
         DISABLED = 'disabled'
         NOT_SET = 'not_set'
-        VALUES = ['enabled', 'disabled', 'not_set'].freeze
+        VALUES = %w[enabled disabled not_set].freeze
         def self.from_value(value)
           value
         end
@@ -487,7 +487,7 @@ module OctridevGithub
         ENABLED = 'enabled'
         DISABLED = 'disabled'
         NOT_SET = 'not_set'
-        VALUES = ['enabled', 'disabled', 'not_set'].freeze
+        VALUES = %w[enabled disabled not_set].freeze
         def self.from_value(value)
           value
         end
@@ -497,7 +497,7 @@ module OctridevGithub
         ENABLED = 'enabled'
         DISABLED = 'disabled'
         NOT_SET = 'not_set'
-        VALUES = ['enabled', 'disabled', 'not_set'].freeze
+        VALUES = %w[enabled disabled not_set].freeze
         def self.from_value(value)
           value
         end
@@ -507,7 +507,7 @@ module OctridevGithub
         ENABLED = 'enabled'
         DISABLED = 'disabled'
         NOT_SET = 'not_set'
-        VALUES = ['enabled', 'disabled', 'not_set'].freeze
+        VALUES = %w[enabled disabled not_set].freeze
         def self.from_value(value)
           value
         end
@@ -516,7 +516,7 @@ module OctridevGithub
       module CodeSecurityCreateConfigurationEnforcement
         ENFORCED = 'enforced'
         UNENFORCED = 'unenforced'
-        VALUES = ['enforced', 'unenforced'].freeze
+        VALUES = %w[enforced unenforced].freeze
         def self.from_value(value)
           value
         end
@@ -528,8 +528,8 @@ module OctridevGithub
         PUBLIC = 'public'
         PRIVATE_OR_INTERNAL = 'private_or_internal'
         SELECTED = 'selected'
-        VALUES = [
-          'all', 'all_without_configurations', 'public', 'private_or_internal', 'selected'
+        VALUES = %w[
+          all all_without_configurations public private_or_internal selected
         ].freeze
         def self.from_value(value)
           value
@@ -540,7 +540,7 @@ module OctridevGithub
         ENABLED = 'enabled'
         DISABLED = 'disabled'
         NOT_SET = 'not_set'
-        VALUES = ['enabled', 'disabled', 'not_set'].freeze
+        VALUES = %w[enabled disabled not_set].freeze
         def self.from_value(value)
           value
         end
@@ -551,7 +551,7 @@ module OctridevGithub
         DISABLED = 'disabled'
         CODE_SECURITY = 'code_security'
         SECRET_PROTECTION = 'secret_protection'
-        VALUES = ['enabled', 'disabled', 'code_security', 'secret_protection'].freeze
+        VALUES = %w[enabled disabled code_security secret_protection].freeze
         def self.from_value(value)
           value
         end

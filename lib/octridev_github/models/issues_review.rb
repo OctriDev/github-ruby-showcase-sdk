@@ -12,8 +12,7 @@ module OctridevGithub
       dismissal_commit_id: 'dismissal_commit_id'
     }.freeze
     REQUIRED_FIELDS = %i[state review_id dismissal_message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[dismissal_message].freeze
 
     attr_reader :state, :review_id, :dismissal_message, :dismissal_commit_id
@@ -40,6 +39,7 @@ module OctridevGithub
   class ReviewDismissedIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -100,6 +100,7 @@ module OctridevGithub
   class ReviewRequestedIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -175,6 +176,7 @@ module OctridevGithub
   class ReviewRequestRemovedIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',

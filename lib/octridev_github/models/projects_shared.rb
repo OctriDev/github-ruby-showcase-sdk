@@ -79,7 +79,7 @@ module OctridevGithub
     AT_RISK = 'AT_RISK'
     OFF_TRACK = 'OFF_TRACK'
     COMPLETE = 'COMPLETE'
-    VALUES = ['INACTIVE', 'ON_TRACK', 'AT_RISK', 'OFF_TRACK', 'COMPLETE'].freeze
+    VALUES = %w[INACTIVE ON_TRACK AT_RISK OFF_TRACK COMPLETE].freeze
     def self.from_value(value)
       value
     end
@@ -89,6 +89,7 @@ module OctridevGithub
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Array)
+
       raise SdkValidationError.new(
         'ProjectsGetOrgItemFields',
         'variant',
@@ -101,6 +102,7 @@ module OctridevGithub
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Array)
+
       raise SdkValidationError.new(
         'ProjectsGetUserItemFields',
         'variant',
@@ -113,6 +115,7 @@ module OctridevGithub
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Array)
+
       raise SdkValidationError.new(
         'ProjectsListItemsForOrgFields',
         'variant',
@@ -125,6 +128,7 @@ module OctridevGithub
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Array)
+
       raise SdkValidationError.new(
         'ProjectsListItemsForUserFields',
         'variant',
@@ -137,6 +141,7 @@ module OctridevGithub
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Array)
+
       raise SdkValidationError.new(
         'ProjectsListViewItemsForOrgFields',
         'variant',
@@ -149,6 +154,7 @@ module OctridevGithub
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Array)
+
       raise SdkValidationError.new(
         'ProjectsListViewItemsForUserFields',
         'variant',
@@ -265,7 +271,7 @@ module OctridevGithub
   module ProjectsV2State
     OPEN = 'open'
     CLOSED = 'closed'
-    VALUES = ['open', 'closed'].freeze
+    VALUES = %w[open closed].freeze
     def self.from_value(value)
       value
     end
@@ -274,6 +280,7 @@ module OctridevGithub
   # A draft issue in a project
   class ProjectsV2DraftIssue
     include ProjectsV2ItemSimpleContent
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -451,10 +458,10 @@ module OctridevGithub
     ISSUE_TYPE = 'issue_type'
     PARENT_ISSUE = 'parent_issue'
     SUB_ISSUES_PROGRESS = 'sub_issues_progress'
-    VALUES = [
-      'assignees', 'linked_pull_requests', 'reviewers', 'labels', 'milestone', 'repository', 'title',
-      'text', 'single_select', 'number', 'date', 'iteration', 'issue_type', 'parent_issue',
-      'sub_issues_progress'
+    VALUES = %w[
+      assignees linked_pull_requests reviewers labels milestone repository title
+      text single_select number date iteration issue_type parent_issue
+      sub_issues_progress
     ].freeze
     def self.from_value(value)
       value
@@ -590,7 +597,7 @@ module OctridevGithub
     PURPLE = 'PURPLE'
     RED = 'RED'
     YELLOW = 'YELLOW'
-    VALUES = ['BLUE', 'GRAY', 'GREEN', 'ORANGE', 'PINK', 'PURPLE', 'RED', 'YELLOW'].freeze
+    VALUES = %w[BLUE GRAY GREEN ORANGE PINK PURPLE RED YELLOW].freeze
     def self.from_value(value)
       value
     end
@@ -665,7 +672,7 @@ module OctridevGithub
     ISSUE = 'Issue'
     PULL_REQUEST = 'PullRequest'
     DRAFT_ISSUE = 'DraftIssue'
-    VALUES = ['Issue', 'PullRequest', 'DraftIssue'].freeze
+    VALUES = %w[Issue PullRequest DraftIssue].freeze
     def self.from_value(value)
       value
     end

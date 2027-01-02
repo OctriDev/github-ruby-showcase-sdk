@@ -100,13 +100,27 @@ module OctridevGithub
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :interval, :issue_opened, :issue_labeled, :workflow_run, :pull_request_opened,
-                    :pull_request_synchronize, :pull_request_merged, :issue_comment,
-                    :pull_request_comment, :discussion_opened, :discussion_updated,
-                    :discussion_comment, :issue_assigned, :pull_request_assigned, :sub_issue_added,
-                    :pull_request_ready_for_review, :pull_request_labeled,
-                    :pull_request_merge_conflict, :pull_request_review_submitted,
-                    :pull_request_review_requested, :automation_completed
+        attr_reader :interval,
+                    :issue_opened,
+                    :issue_labeled,
+                    :workflow_run,
+                    :pull_request_opened,
+                    :pull_request_synchronize,
+                    :pull_request_merged,
+                    :issue_comment,
+                    :pull_request_comment,
+                    :discussion_opened,
+                    :discussion_updated,
+                    :discussion_comment,
+                    :issue_assigned,
+                    :pull_request_assigned,
+                    :sub_issue_added,
+                    :pull_request_ready_for_review,
+                    :pull_request_labeled,
+                    :pull_request_merge_conflict,
+                    :pull_request_review_submitted,
+                    :pull_request_review_requested,
+                    :automation_completed
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -132,8 +146,7 @@ module OctridevGithub
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The unique identifier of the user
@@ -275,8 +288,7 @@ module OctridevGithub
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The unique identifier of the user
@@ -306,8 +318,7 @@ module OctridevGithub
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The unique identifier of the user
@@ -337,8 +348,7 @@ module OctridevGithub
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The unique identifier of the user
@@ -368,8 +378,7 @@ module OctridevGithub
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The unique identifier of the repository
@@ -451,8 +460,7 @@ module OctridevGithub
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The custom agent's filename without the extension - for

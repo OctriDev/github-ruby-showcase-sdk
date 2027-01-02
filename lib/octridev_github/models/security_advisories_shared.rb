@@ -46,8 +46,7 @@ module OctridevGithub
       score: 'score'
     }.freeze
     REQUIRED_FIELDS = %i[vector_string score].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[vector_string score].freeze
 
     # @return [String] The CVSS vector.
@@ -79,8 +78,7 @@ module OctridevGithub
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[cwe_id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The Common Weakness Enumeration (CWE) identifier.
@@ -287,7 +285,7 @@ module OctridevGithub
   module GlobalAdvisoryIdentifiersItemType
     CVE = 'CVE'
     GHSA = 'GHSA'
-    VALUES = ['CVE', 'GHSA'].freeze
+    VALUES = %w[CVE GHSA].freeze
     def self.from_value(value)
       value
     end
@@ -299,7 +297,7 @@ module OctridevGithub
     MEDIUM = 'medium'
     LOW = 'low'
     UNKNOWN = 'unknown'
-    VALUES = ['critical', 'high', 'medium', 'low', 'unknown'].freeze
+    VALUES = %w[critical high medium low unknown].freeze
     def self.from_value(value)
       value
     end
@@ -309,7 +307,7 @@ module OctridevGithub
     REVIEWED = 'reviewed'
     UNREVIEWED = 'unreviewed'
     MALWARE = 'malware'
-    VALUES = ['reviewed', 'unreviewed', 'malware'].freeze
+    VALUES = %w[reviewed unreviewed malware].freeze
     def self.from_value(value)
       value
     end
@@ -467,7 +465,7 @@ module OctridevGithub
     HIGH = 'high'
     MEDIUM = 'medium'
     LOW = 'low'
-    VALUES = ['critical', 'high', 'medium', 'low'].freeze
+    VALUES = %w[critical high medium low].freeze
     def self.from_value(value)
       value
     end
@@ -514,8 +512,7 @@ module OctridevGithub
       accepted: 'accepted'
     }.freeze
     REQUIRED_FIELDS = %i[accepted].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether a private vulnerability report was accepted by the
@@ -546,8 +543,7 @@ module OctridevGithub
       score: 'score'
     }.freeze
     REQUIRED_FIELDS = %i[vector_string score].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[vector_string score].freeze
 
     # @return [String] The CVSS vector.
@@ -579,8 +575,7 @@ module OctridevGithub
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[cwe_id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The Common Weakness Enumeration (CWE) identifier.

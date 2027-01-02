@@ -44,8 +44,17 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[after app before conclusion head_branch].freeze
 
-    attr_reader :after, :before, :conclusion, :created_at, :head_branch, :id, :node_id, :pull_requests,
-                :status, :updated_at, :url
+    attr_reader :after,
+                :before,
+                :conclusion,
+                :created_at,
+                :head_branch,
+                :id,
+                :node_id,
+                :pull_requests,
+                :status,
+                :updated_at,
+                :url
     # @return [Integration] GitHub apps are a new way to extend GitHub. They can
     #   be installed directly on organizations and user accounts and granted access
     #   to specific repositories. They come with granular permissions and built-in
@@ -84,9 +93,9 @@ module OctridevGithub
     ACTION_REQUIRED = 'action_required'
     STALE = 'stale'
     STARTUP_FAILURE = 'startup_failure'
-    VALUES = [
-      'success', 'failure', 'neutral', 'cancelled', 'skipped', 'timed_out', 'action_required', 'stale',
-      'startup_failure'
+    VALUES = %w[
+      success failure neutral cancelled skipped timed_out action_required stale
+      startup_failure
     ].freeze
     def self.from_value(value)
       value
@@ -99,7 +108,7 @@ module OctridevGithub
     COMPLETED = 'completed'
     PENDING = 'pending'
     WAITING = 'waiting'
-    VALUES = ['queued', 'in_progress', 'completed', 'pending', 'waiting'].freeze
+    VALUES = %w[queued in_progress completed pending waiting].freeze
     def self.from_value(value)
       value
     end
@@ -114,8 +123,7 @@ module OctridevGithub
       node_id: 'node_id'
     }.freeze
     REQUIRED_FIELDS = %i[id node_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The ID of the installation.

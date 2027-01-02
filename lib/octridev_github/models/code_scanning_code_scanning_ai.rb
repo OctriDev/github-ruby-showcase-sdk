@@ -42,7 +42,7 @@ module OctridevGithub
   module CodeScanningAiScanEnablementPrScan
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -86,7 +86,7 @@ module OctridevGithub
   module CodeScanningAiScanEnablementUpdatePrScan
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -133,7 +133,7 @@ module OctridevGithub
   module CodeScanningAiScanOrgEnablementUpdatePrScan
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -179,7 +179,7 @@ module OctridevGithub
   module CodeScanningAiScanOrgSettingsPrScan
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end

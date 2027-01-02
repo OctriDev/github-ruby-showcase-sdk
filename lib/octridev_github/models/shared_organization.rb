@@ -51,7 +51,7 @@ module OctridevGithub
     ALL = 'all'
     PRIVATE = 'private'
     SELECTED = 'selected'
-    VALUES = ['all', 'private', 'selected'].freeze
+    VALUES = %w[all private selected].freeze
     def self.from_value(value)
       value
     end
@@ -113,7 +113,7 @@ module OctridevGithub
     ALL = 'all'
     PRIVATE = 'private'
     SELECTED = 'selected'
-    VALUES = ['all', 'private', 'selected'].freeze
+    VALUES = %w[all private selected].freeze
     def self.from_value(value)
       value
     end
@@ -145,8 +145,17 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[login email failed_at failed_reason].freeze
 
-    attr_reader :id, :login, :email, :role, :created_at, :failed_at, :failed_reason, :team_count,
-                :node_id, :invitation_teams_url, :invitation_source
+    attr_reader :id,
+                :login,
+                :email,
+                :role,
+                :created_at,
+                :failed_at,
+                :failed_reason,
+                :team_count,
+                :node_id,
+                :invitation_teams_url,
+                :invitation_source
     # @return [SimpleUser] A GitHub user.
     attr_reader :inviter
 
@@ -171,6 +180,7 @@ module OctridevGithub
   # A GitHub organization.
   class OrganizationSimple
     include CopilotSpaceOwner
+
     FIELDS = {
       login: 'login',
       id: 'id',
@@ -189,12 +199,21 @@ module OctridevGithub
       login id node_id url repos_url events_url hooks_url issues_url members_url public_members_url
       avatar_url description
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[description].freeze
 
-    attr_reader :login, :id, :node_id, :url, :repos_url, :events_url, :hooks_url, :issues_url,
-                :members_url, :public_members_url, :avatar_url, :description
+    attr_reader :login,
+                :id,
+                :node_id,
+                :url,
+                :repos_url,
+                :events_url,
+                :hooks_url,
+                :issues_url,
+                :members_url,
+                :public_members_url,
+                :avatar_url,
+                :description
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)

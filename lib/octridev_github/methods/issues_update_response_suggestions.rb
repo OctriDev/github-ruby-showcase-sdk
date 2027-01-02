@@ -181,10 +181,28 @@ module OctridevGithub
           performed_via_github_app parent_issue_url pinned_comment
         ].freeze
 
-        attr_reader :id, :node_id, :repository_url, :labels_url, :comments_url, :events_url,
-                    :html_url, :assignees, :locked, :active_lock_reason, :comments, :pull_request,
-                    :closed_at, :created_at, :updated_at, :draft, :body_html, :body_text,
-                    :timeline_url, :reactions, :sub_issues_summary, :issue_dependencies_summary,
+        attr_reader :id,
+                    :node_id,
+                    :repository_url,
+                    :labels_url,
+                    :comments_url,
+                    :events_url,
+                    :html_url,
+                    :assignees,
+                    :locked,
+                    :active_lock_reason,
+                    :comments,
+                    :pull_request,
+                    :closed_at,
+                    :created_at,
+                    :updated_at,
+                    :draft,
+                    :body_html,
+                    :body_text,
+                    :timeline_url,
+                    :reactions,
+                    :sub_issues_summary,
+                    :issue_dependencies_summary,
                     :issue_field_values
         # @return [String] URL for the issue
         attr_reader :url
@@ -297,8 +315,7 @@ module OctridevGithub
           assignees: 'assignees'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] Usernames of assignees to remove from an issue.
@@ -329,8 +346,7 @@ module OctridevGithub
           body: 'body'
         }.freeze
         REQUIRED_FIELDS = %i[body].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The contents of the comment.
@@ -359,8 +375,7 @@ module OctridevGithub
           issue_id: 'issue_id'
         }.freeze
         REQUIRED_FIELDS = %i[issue_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The id of the issue that blocks the current issue
@@ -390,8 +405,7 @@ module OctridevGithub
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[field_id value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The ID of the issue field to set
@@ -465,8 +479,7 @@ module OctridevGithub
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[field_id value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The ID of the issue field to set

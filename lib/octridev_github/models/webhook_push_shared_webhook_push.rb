@@ -128,7 +128,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -137,7 +137,7 @@ module OctridevGithub
   module WebhookPushRepositoryPullRequestCreationPolicy
     ALL = 'all'
     COLLABORATORS_ONLY = 'collaborators_only'
-    VALUES = ['all', 'collaborators_only'].freeze
+    VALUES = %w[all collaborators_only].freeze
     def self.from_value(value)
       value
     end
@@ -147,7 +147,7 @@ module OctridevGithub
     PUBLIC = 'public'
     PRIVATE = 'private'
     INTERNAL = 'internal'
-    VALUES = ['public', 'private', 'internal'].freeze
+    VALUES = %w[public private internal].freeze
     def self.from_value(value)
       value
     end

@@ -106,7 +106,7 @@ module OctridevGithub
   module ConcurrencyGroupGroupMembersItemStatus
     IN_PROGRESS = 'in_progress'
     PENDING = 'pending'
-    VALUES = ['in_progress', 'pending'].freeze
+    VALUES = %w[in_progress pending].freeze
     def self.from_value(value)
       value
     end
@@ -151,6 +151,7 @@ module OctridevGithub
   # A list of active concurrency groups for a repository.
   class ConcurrencyGroupList
     include ::Enumerable
+
     FIELDS = {
       total_count: 'total_count',
       concurrency_groups: 'concurrency_groups'
@@ -305,6 +306,7 @@ module OctridevGithub
   # A list of concurrency groups associated with a workflow run.
   class ConcurrencyGroupRunList
     include ::Enumerable
+
     FIELDS = {
       total_count: 'total_count',
       concurrency_groups: 'concurrency_groups'
@@ -351,7 +353,7 @@ module OctridevGithub
   module ConcurrencyGroupRunListConcurrencyGroupsItemGroupMembersItemStatus
     IN_PROGRESS = 'in_progress'
     PENDING = 'pending'
-    VALUES = ['in_progress', 'pending'].freeze
+    VALUES = %w[in_progress pending].freeze
     def self.from_value(value)
       value
     end

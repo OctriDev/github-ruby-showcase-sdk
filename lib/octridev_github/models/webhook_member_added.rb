@@ -47,8 +47,7 @@ module OctridevGithub
       to: 'to'
     }.freeze
     REQUIRED_FIELDS = %i[to].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :to
@@ -208,7 +207,7 @@ module OctridevGithub
     WRITE = 'write'
     ADMIN = 'admin'
     READ = 'read'
-    VALUES = ['write', 'admin', 'read'].freeze
+    VALUES = %w[write admin read].freeze
     def self.from_value(value)
       value
     end

@@ -18,8 +18,7 @@ module OctridevGithub
           bio: 'bio'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[twitter_username].freeze
 
         # @return [String] The new name of the user.
@@ -98,8 +97,7 @@ module OctridevGithub
           armored_public_key: 'armored_public_key'
         }.freeze
         REQUIRED_FIELDS = %i[armored_public_key].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] A descriptive name for the new key.
@@ -131,8 +129,7 @@ module OctridevGithub
           key: 'key'
         }.freeze
         REQUIRED_FIELDS = %i[key].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] A descriptive name for the new key.
@@ -163,8 +160,7 @@ module OctridevGithub
           account_urls: 'account_urls'
         }.freeze
         REQUIRED_FIELDS = %i[account_urls].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] Full URLs for the social media profiles to add.
@@ -193,8 +189,7 @@ module OctridevGithub
           account_urls: 'account_urls'
         }.freeze
         REQUIRED_FIELDS = %i[account_urls].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] Full URLs for the social media profiles to delete.
@@ -224,8 +219,7 @@ module OctridevGithub
           key: 'key'
         }.freeze
         REQUIRED_FIELDS = %i[key].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] A descriptive name for the new key.
@@ -258,8 +252,7 @@ module OctridevGithub
           predicate_type: 'predicate_type'
         }.freeze
         REQUIRED_FIELDS = %i[subject_digests].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] List of subject digests to fetch attestations for.
@@ -296,8 +289,7 @@ module OctridevGithub
           previous: 'previous'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Indicates whether there is a next page.
@@ -373,8 +365,7 @@ module OctridevGithub
           dsse_envelope: 'dsseEnvelope'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :media_type, :verification_material, :dsse_envelope
@@ -473,7 +464,7 @@ module OctridevGithub
       module UsersSetPrimaryEmailVisibilityForAuthenticatedUserVisibility
         PUBLIC = 'public'
         PRIVATE = 'private'
-        VALUES = ['public', 'private'].freeze
+        VALUES = %w[public private].freeze
         def self.from_value(value)
           value
         end

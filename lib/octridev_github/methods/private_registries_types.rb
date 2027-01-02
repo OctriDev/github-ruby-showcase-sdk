@@ -8,6 +8,7 @@ module OctridevGithub
     module PrivateRegistries
       class PrivateRegistriesListOrgPrivateRegistriesResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           configurations: 'configurations'
@@ -203,8 +204,7 @@ module OctridevGithub
           key: 'key'
         }.freeze
         REQUIRED_FIELDS = %i[key_id key].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The identifier for the key.
@@ -380,7 +380,7 @@ module OctridevGithub
         ALL = 'all'
         PRIVATE = 'private'
         SELECTED = 'selected'
-        VALUES = ['all', 'private', 'selected'].freeze
+        VALUES = %w[all private selected].freeze
         def self.from_value(value)
           value
         end
@@ -402,11 +402,11 @@ module OctridevGithub
         PUB_REPOSITORY = 'pub_repository'
         PYTHON_INDEX = 'python_index'
         TERRAFORM_REGISTRY = 'terraform_registry'
-        VALUES = [
-          'maven_repository', 'nuget_feed', 'goproxy_server', 'npm_registry', 'rubygems_server',
-          'cargo_registry', 'composer_repository', 'docker_registry', 'git_source', 'helm_registry',
-          'hex_organization', 'hex_repository', 'pub_repository', 'python_index',
-          'terraform_registry'
+        VALUES = %w[
+          maven_repository nuget_feed goproxy_server npm_registry rubygems_server
+          cargo_registry composer_repository docker_registry git_source helm_registry
+          hex_organization hex_repository pub_repository python_index
+          terraform_registry
         ].freeze
         def self.from_value(value)
           value
@@ -429,11 +429,11 @@ module OctridevGithub
         PUB_REPOSITORY = 'pub_repository'
         PYTHON_INDEX = 'python_index'
         TERRAFORM_REGISTRY = 'terraform_registry'
-        VALUES = [
-          'maven_repository', 'nuget_feed', 'goproxy_server', 'npm_registry', 'rubygems_server',
-          'cargo_registry', 'composer_repository', 'docker_registry', 'git_source', 'helm_registry',
-          'hex_organization', 'hex_repository', 'pub_repository', 'python_index',
-          'terraform_registry'
+        VALUES = %w[
+          maven_repository nuget_feed goproxy_server npm_registry rubygems_server
+          cargo_registry composer_repository docker_registry git_source helm_registry
+          hex_organization hex_repository pub_repository python_index
+          terraform_registry
         ].freeze
         def self.from_value(value)
           value
@@ -449,9 +449,9 @@ module OctridevGithub
         OIDC_CLOUDSMITH = 'oidc_cloudsmith'
         OIDC_GCP = 'oidc_gcp'
         ANONYMOUS = 'anonymous'
-        VALUES = [
-          'token', 'username_password', 'oidc_azure', 'oidc_aws', 'oidc_jfrog', 'oidc_cloudsmith',
-          'oidc_gcp', 'anonymous'
+        VALUES = %w[
+          token username_password oidc_azure oidc_aws oidc_jfrog oidc_cloudsmith
+          oidc_gcp anonymous
         ].freeze
         def self.from_value(value)
           value
@@ -462,7 +462,7 @@ module OctridevGithub
         ALL = 'all'
         PRIVATE = 'private'
         SELECTED = 'selected'
-        VALUES = ['all', 'private', 'selected'].freeze
+        VALUES = %w[all private selected].freeze
         def self.from_value(value)
           value
         end
@@ -477,9 +477,9 @@ module OctridevGithub
         OIDC_CLOUDSMITH = 'oidc_cloudsmith'
         OIDC_GCP = 'oidc_gcp'
         ANONYMOUS = 'anonymous'
-        VALUES = [
-          'token', 'username_password', 'oidc_azure', 'oidc_aws', 'oidc_jfrog', 'oidc_cloudsmith',
-          'oidc_gcp', 'anonymous'
+        VALUES = %w[
+          token username_password oidc_azure oidc_aws oidc_jfrog oidc_cloudsmith
+          oidc_gcp anonymous
         ].freeze
         def self.from_value(value)
           value

@@ -74,6 +74,7 @@ module OctridevGithub
             )
             items = page || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -99,6 +100,7 @@ module OctridevGithub
             )
             items = page || []
             break if items.empty?
+
             y << GistsListCommentsPage.new(data: page, items: items, has_more: true)
             page_number += 1
           end
@@ -118,7 +120,7 @@ module OctridevGithub
         body:,
         request_options: nil
       )
-        Validation.validate_length('body', body, max: 65535)
+        Validation.validate_length('body', body, max: 65_535)
 
         SdkClient.request(
           'POST',
@@ -184,7 +186,7 @@ module OctridevGithub
         body:,
         request_options: nil
       )
-        Validation.validate_length('body', body, max: 65535)
+        Validation.validate_length('body', body, max: 65_535)
 
         SdkClient.request(
           'PATCH',

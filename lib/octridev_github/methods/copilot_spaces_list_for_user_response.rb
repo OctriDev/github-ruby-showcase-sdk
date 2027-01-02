@@ -8,6 +8,7 @@ module OctridevGithub
     module CopilotSpaces
       class CopilotSpacesListForUserResponse
         include ::Enumerable
+
         FIELDS = {
           spaces: 'spaces'
         }.freeze
@@ -56,8 +57,7 @@ module OctridevGithub
           number: 'number'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] Repository ID for repository or file resources.
@@ -194,8 +194,7 @@ module OctridevGithub
           number: 'number'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] Repository ID for repository or file resources.
@@ -325,6 +324,7 @@ module OctridevGithub
 
       class CopilotSpacesListCollaboratorsForUserResponse
         include ::Enumerable
+
         FIELDS = {
           collaborators: 'collaborators'
         }.freeze
@@ -444,6 +444,7 @@ module OctridevGithub
 
       class CopilotSpacesListResourcesForUserResponse
         include ::Enumerable
+
         FIELDS = {
           resources: 'resources'
         }.freeze
@@ -524,8 +525,7 @@ module OctridevGithub
           metadata: 'metadata'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Hash] Updated resource-specific metadata.
@@ -555,8 +555,8 @@ module OctridevGithub
         FREE_TEXT = 'free_text'
         GITHUB_ISSUE = 'github_issue'
         GITHUB_PULL_REQUEST = 'github_pull_request'
-        VALUES = [
-          'repository', 'github_file', 'free_text', 'github_issue', 'github_pull_request'
+        VALUES = %w[
+          repository github_file free_text github_issue github_pull_request
         ].freeze
         def self.from_value(value)
           value
@@ -567,7 +567,7 @@ module OctridevGithub
         READER = 'reader'
         WRITER = 'writer'
         ADMIN = 'admin'
-        VALUES = ['reader', 'writer', 'admin'].freeze
+        VALUES = %w[reader writer admin].freeze
         def self.from_value(value)
           value
         end

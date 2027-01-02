@@ -156,18 +156,71 @@ module OctridevGithub
           license description mirror_url homepage language pushed_at created_at updated_at
         ].freeze
 
-        attr_reader :node_id, :full_name, :forks, :permissions, :html_url, :description, :fork, :url,
-                    :archive_url, :assignees_url, :blobs_url, :branches_url, :collaborators_url,
-                    :comments_url, :commits_url, :compare_url, :contents_url, :contributors_url,
-                    :deployments_url, :downloads_url, :events_url, :forks_url, :git_commits_url,
-                    :git_refs_url, :git_tags_url, :git_url, :issue_comment_url, :issue_events_url,
-                    :issues_url, :keys_url, :labels_url, :languages_url, :merges_url,
-                    :milestones_url, :notifications_url, :pulls_url, :releases_url, :ssh_url,
-                    :stargazers_url, :statuses_url, :subscribers_url, :subscription_url, :tags_url,
-                    :teams_url, :trees_url, :clone_url, :mirror_url, :hooks_url, :svn_url, :homepage,
-                    :language, :forks_count, :stargazers_count, :watchers_count, :open_issues_count,
-                    :topics, :has_pages, :pushed_at, :created_at, :updated_at, :temp_clone_token,
-                    :open_issues, :watchers, :master_branch, :starred_at
+        attr_reader :node_id,
+                    :full_name,
+                    :forks,
+                    :permissions,
+                    :html_url,
+                    :description,
+                    :fork,
+                    :url,
+                    :archive_url,
+                    :assignees_url,
+                    :blobs_url,
+                    :branches_url,
+                    :collaborators_url,
+                    :comments_url,
+                    :commits_url,
+                    :compare_url,
+                    :contents_url,
+                    :contributors_url,
+                    :deployments_url,
+                    :downloads_url,
+                    :events_url,
+                    :forks_url,
+                    :git_commits_url,
+                    :git_refs_url,
+                    :git_tags_url,
+                    :git_url,
+                    :issue_comment_url,
+                    :issue_events_url,
+                    :issues_url,
+                    :keys_url,
+                    :labels_url,
+                    :languages_url,
+                    :merges_url,
+                    :milestones_url,
+                    :notifications_url,
+                    :pulls_url,
+                    :releases_url,
+                    :ssh_url,
+                    :stargazers_url,
+                    :statuses_url,
+                    :subscribers_url,
+                    :subscription_url,
+                    :tags_url,
+                    :teams_url,
+                    :trees_url,
+                    :clone_url,
+                    :mirror_url,
+                    :hooks_url,
+                    :svn_url,
+                    :homepage,
+                    :language,
+                    :forks_count,
+                    :stargazers_count,
+                    :watchers_count,
+                    :open_issues_count,
+                    :topics,
+                    :has_pages,
+                    :pushed_at,
+                    :created_at,
+                    :updated_at,
+                    :temp_clone_token,
+                    :open_issues,
+                    :watchers,
+                    :master_branch,
+                    :starred_at
         # @return [Integer] Unique identifier of the repository
         attr_reader :id
         # @return [String] The name of the repository.
@@ -290,6 +343,7 @@ module OctridevGithub
 
       class AppsListReposAccessibleToInstallationResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           repositories: 'repositories',
@@ -332,6 +386,7 @@ module OctridevGithub
 
       class AppsListInstallationsForAuthenticatedUserResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           installations: 'installations'
@@ -378,8 +433,7 @@ module OctridevGithub
           maintain: 'maintain'
         }.freeze
         REQUIRED_FIELDS = %i[admin pull push].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :admin, :pull, :triage, :push, :maintain
@@ -409,8 +463,7 @@ module OctridevGithub
           lexical_commit_sha: 'lexical_commit_sha'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :lexical_search_ok, :lexical_commit_sha

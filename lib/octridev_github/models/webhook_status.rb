@@ -10,8 +10,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[sha url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[sha url].freeze
 
     attr_reader :sha, :url
@@ -100,9 +99,26 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
                 :url
 
     def initialize(**attributes)
@@ -131,8 +147,7 @@ module OctridevGithub
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[date email name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :date, :email, :name, :username
@@ -163,8 +178,7 @@ module OctridevGithub
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[date email name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :date, :email, :name, :username
@@ -193,8 +207,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[sha url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :sha, :url
@@ -332,9 +345,26 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
                 :url
 
     def initialize(**attributes)
@@ -362,8 +392,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[html_url sha url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :html_url, :sha, :url
@@ -549,7 +578,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -571,10 +600,10 @@ module OctridevGithub
     VALID = 'valid'
     BAD_CERT = 'bad_cert'
     OCSP_PENDING = 'ocsp_pending'
-    VALUES = [
-      'expired_key', 'not_signing_key', 'gpgverify_error', 'gpgverify_unavailable', 'unsigned',
-      'unknown_signature_type', 'no_user', 'unverified_email', 'bad_email', 'unknown_key',
-      'malformed_signature', 'invalid', 'valid', 'bad_cert', 'ocsp_pending'
+    VALUES = %w[
+      expired_key not_signing_key gpgverify_error gpgverify_unavailable unsigned
+      unknown_signature_type no_user unverified_email bad_email unknown_key
+      malformed_signature invalid valid bad_cert ocsp_pending
     ].freeze
     def self.from_value(value)
       value
@@ -585,7 +614,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -596,7 +625,7 @@ module OctridevGithub
     SUCCESS = 'success'
     FAILURE = 'failure'
     ERROR = 'error'
-    VALUES = ['pending', 'success', 'failure', 'error'].freeze
+    VALUES = %w[pending success failure error].freeze
     def self.from_value(value)
       value
     end

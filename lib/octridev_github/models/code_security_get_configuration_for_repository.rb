@@ -8,7 +8,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     NOT_SET = 'not_set'
-    VALUES = ['enabled', 'disabled', 'not_set'].freeze
+    VALUES = %w[enabled disabled not_set].freeze
     def self.from_value(value)
       value
     end
@@ -18,7 +18,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     NOT_SET = 'not_set'
-    VALUES = ['enabled', 'disabled', 'not_set'].freeze
+    VALUES = %w[enabled disabled not_set].freeze
     def self.from_value(value)
       value
     end
@@ -28,7 +28,7 @@ module OctridevGithub
     GLOBAL = 'global'
     ORGANIZATION = 'organization'
     ENTERPRISE = 'enterprise'
-    VALUES = ['global', 'organization', 'enterprise'].freeze
+    VALUES = %w[global organization enterprise].freeze
     def self.from_value(value)
       value
     end
@@ -86,9 +86,9 @@ module OctridevGithub
     UPDATING = 'updating'
     REMOVED_BY_ENTERPRISE = 'removed_by_enterprise'
     ENTERPRISE_ENFORCED = 'enterprise_enforced'
-    VALUES = [
-      'attached', 'attaching', 'detached', 'removed', 'enforced', 'failed', 'updating',
-      'removed_by_enterprise', 'enterprise_enforced'
+    VALUES = %w[
+      attached attaching detached removed enforced failed updating
+      removed_by_enterprise enterprise_enforced
     ].freeze
     def self.from_value(value)
       value
@@ -147,9 +147,9 @@ module OctridevGithub
     UPDATING = 'updating'
     REMOVED_BY_ENTERPRISE = 'removed_by_enterprise'
     ENTERPRISE_ENFORCED = 'enterprise_enforced'
-    VALUES = [
-      'attached', 'attaching', 'detached', 'removed', 'enforced', 'failed', 'updating',
-      'removed_by_enterprise', 'enterprise_enforced'
+    VALUES = %w[
+      attached attaching detached removed enforced failed updating
+      removed_by_enterprise enterprise_enforced
     ].freeze
     def self.from_value(value)
       value
@@ -200,6 +200,7 @@ module OctridevGithub
   module CodeSecurityDefaultConfigurations
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| ::OctridevGithub::CodeSecurityDefaultConfigurationsItem.from_hash(item) }
     end
   end
@@ -208,7 +209,7 @@ module OctridevGithub
     PUBLIC = 'public'
     PRIVATE_AND_INTERNAL = 'private_and_internal'
     ALL = 'all'
-    VALUES = ['public', 'private_and_internal', 'all'].freeze
+    VALUES = %w[public private_and_internal all].freeze
     def self.from_value(value)
       value
     end
@@ -217,7 +218,7 @@ module OctridevGithub
   module CodeSecurityGetConfigurationsForOrgTargetType
     GLOBAL = 'global'
     ALL = 'all'
-    VALUES = ['global', 'all'].freeze
+    VALUES = %w[global all].freeze
     def self.from_value(value)
       value
     end

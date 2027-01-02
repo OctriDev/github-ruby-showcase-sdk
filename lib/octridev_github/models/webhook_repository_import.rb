@@ -81,7 +81,7 @@ module OctridevGithub
     SUCCESS = 'success'
     CANCELLED = 'cancelled'
     FAILURE = 'failure'
-    VALUES = ['success', 'cancelled', 'failure'].freeze
+    VALUES = %w[success cancelled failure].freeze
     def self.from_value(value)
       value
     end

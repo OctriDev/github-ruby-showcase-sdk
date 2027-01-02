@@ -136,8 +136,11 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :incremental_scans, :pattern_update_scans, :backfill_scans,
-                :custom_pattern_backfill_scans, :generic_secrets_backfill_scans
+    attr_reader :incremental_scans,
+                :pattern_update_scans,
+                :backfill_scans,
+                :custom_pattern_backfill_scans,
+                :generic_secrets_backfill_scans
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)

@@ -95,7 +95,7 @@ module OctridevGithub
   module WebhookDeleteRefType
     TAG = 'tag'
     BRANCH = 'branch'
-    VALUES = ['tag', 'branch'].freeze
+    VALUES = %w[tag branch].freeze
     def self.from_value(value)
       value
     end

@@ -10,8 +10,7 @@ module OctridevGithub
       to: 'to'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[from].freeze
 
     attr_reader :from, :to

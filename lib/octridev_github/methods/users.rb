@@ -64,9 +64,11 @@ module OctridevGithub
             )
             items = page || []
             break if items.empty?
+
             items.each { |item| y << item }
             next_cursor = SdkClient.page_value(items.last, :id)
             break if next_cursor.nil?
+
             cursor = next_cursor
           end
         end
@@ -89,10 +91,12 @@ module OctridevGithub
             )
             items = page || []
             break if items.empty?
+
             next_cursor = SdkClient.page_value(items.last, :id)
             has_more = !next_cursor.nil?
             y << UsersListPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             cursor = next_cursor
           end
         end

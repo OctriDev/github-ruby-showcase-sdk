@@ -62,8 +62,7 @@ module OctridevGithub
       repository_full_names: 'repository_full_names'
     }.freeze
     REQUIRED_FIELDS = %i[repository_count repository_full_names].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The total number of repositories that were skipped for
@@ -242,7 +241,7 @@ module OctridevGithub
     NO_REPOS_QUERIED = 'no_repos_queried'
     ACTIONS_WORKFLOW_RUN_FAILED = 'actions_workflow_run_failed'
     INTERNAL_ERROR = 'internal_error'
-    VALUES = ['no_repos_queried', 'actions_workflow_run_failed', 'internal_error'].freeze
+    VALUES = %w[no_repos_queried actions_workflow_run_failed internal_error].freeze
     def self.from_value(value)
       value
     end
@@ -253,7 +252,7 @@ module OctridevGithub
     SUCCEEDED = 'succeeded'
     FAILED = 'failed'
     CANCELLED = 'cancelled'
-    VALUES = ['in_progress', 'succeeded', 'failed', 'cancelled'].freeze
+    VALUES = %w[in_progress succeeded failed cancelled].freeze
     def self.from_value(value)
       value
     end
@@ -270,8 +269,8 @@ module OctridevGithub
     RUBY = 'ruby'
     RUST = 'rust'
     SWIFT = 'swift'
-    VALUES = [
-      'actions', 'cpp', 'csharp', 'go', 'java', 'javascript', 'python', 'ruby', 'rust', 'swift'
+    VALUES = %w[
+      actions cpp csharp go java javascript python ruby rust swift
     ].freeze
     def self.from_value(value)
       value
@@ -433,7 +432,7 @@ module OctridevGithub
     FAILED = 'failed'
     CANCELED = 'canceled'
     TIMED_OUT = 'timed_out'
-    VALUES = ['pending', 'in_progress', 'succeeded', 'failed', 'canceled', 'timed_out'].freeze
+    VALUES = %w[pending in_progress succeeded failed canceled timed_out].freeze
     def self.from_value(value)
       value
     end

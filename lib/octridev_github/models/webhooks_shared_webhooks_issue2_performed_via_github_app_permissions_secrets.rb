@@ -7,7 +7,7 @@ module OctridevGithub
   module WebhooksIssue2PerformedViaGithubAppPermissionsSecrets
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -16,7 +16,7 @@ module OctridevGithub
   module WebhooksIssue2PerformedViaGithubAppPermissionsSecurityEvents
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -25,7 +25,7 @@ module OctridevGithub
   module WebhooksIssue2PerformedViaGithubAppPermissionsSecurityScanningAlert
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -34,7 +34,7 @@ module OctridevGithub
   module WebhooksIssue2PerformedViaGithubAppPermissionsSingleFile
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -43,7 +43,7 @@ module OctridevGithub
   module WebhooksIssue2PerformedViaGithubAppPermissionsStatuses
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -52,7 +52,7 @@ module OctridevGithub
   module WebhooksIssue2PerformedViaGithubAppPermissionsVulnerabilityAlerts
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -61,7 +61,7 @@ module OctridevGithub
   module WebhooksIssue2PerformedViaGithubAppPermissionsWorkflows
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -70,7 +70,7 @@ module OctridevGithub
   module WebhooksIssue2State
     OPEN = 'open'
     CLOSED = 'closed'
-    VALUES = ['open', 'closed'].freeze
+    VALUES = %w[open closed].freeze
     def self.from_value(value)
       value
     end
@@ -80,7 +80,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -95,8 +95,7 @@ module OctridevGithub
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[id login node_id organization_billing_email type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[organization_billing_email].freeze
 
     attr_reader :id, :login, :node_id, :organization_billing_email, :type
@@ -142,8 +141,15 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[unit_name].freeze
 
-    attr_reader :bullets, :description, :has_free_trial, :id, :monthly_price_in_cents, :name,
-                :price_model, :unit_name, :yearly_price_in_cents
+    attr_reader :bullets,
+                :description,
+                :has_free_trial,
+                :id,
+                :monthly_price_in_cents,
+                :name,
+                :price_model,
+                :unit_name,
+                :yearly_price_in_cents
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -186,8 +192,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[free_trial_ends_on next_billing_date].freeze
 
-    attr_reader :account, :billing_cycle, :free_trial_ends_on, :next_billing_date, :on_free_trial,
-                :plan, :unit_count
+    attr_reader :account,
+                :billing_cycle,
+                :free_trial_ends_on,
+                :next_billing_date,
+                :on_free_trial,
+                :plan,
+                :unit_count
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -211,7 +222,7 @@ module OctridevGithub
     FREE = 'FREE'
     FLAT_RATE = 'FLAT_RATE'
     PER_UNIT = 'PER_UNIT'
-    VALUES = ['FREE', 'FLAT_RATE', 'PER_UNIT'].freeze
+    VALUES = %w[FREE FLAT_RATE PER_UNIT].freeze
     def self.from_value(value)
       value
     end
@@ -250,10 +261,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -324,7 +353,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -363,10 +392,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -424,8 +471,19 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[closed_at creator description due_on].freeze
 
-    attr_reader :closed_at, :closed_issues, :created_at, :creator, :description, :due_on, :html_url,
-                :id, :labels_url, :node_id, :open_issues, :updated_at, :url
+    attr_reader :closed_at,
+                :closed_issues,
+                :created_at,
+                :creator,
+                :description,
+                :due_on,
+                :html_url,
+                :id,
+                :labels_url,
+                :node_id,
+                :open_issues,
+                :updated_at,
+                :url
     # @return [Integer] The number of the milestone.
     attr_reader :number
     # @return [WebhooksMilestoneState] The state of the milestone.
@@ -456,7 +514,7 @@ module OctridevGithub
     USER = 'User'
     ORGANIZATION = 'Organization'
     MANNEQUIN = 'Mannequin'
-    VALUES = ['Bot', 'User', 'Organization', 'Mannequin'].freeze
+    VALUES = %w[Bot User Organization Mannequin].freeze
     def self.from_value(value)
       value
     end
@@ -465,7 +523,7 @@ module OctridevGithub
   module WebhooksMilestoneState
     OPEN = 'open'
     CLOSED = 'closed'
-    VALUES = ['open', 'closed'].freeze
+    VALUES = %w[open closed].freeze
     def self.from_value(value)
       value
     end
@@ -504,10 +562,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -565,8 +641,19 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[closed_at creator description due_on].freeze
 
-    attr_reader :closed_at, :closed_issues, :created_at, :creator, :description, :due_on, :html_url,
-                :id, :labels_url, :node_id, :open_issues, :updated_at, :url
+    attr_reader :closed_at,
+                :closed_issues,
+                :created_at,
+                :creator,
+                :description,
+                :due_on,
+                :html_url,
+                :id,
+                :labels_url,
+                :node_id,
+                :open_issues,
+                :updated_at,
+                :url
     # @return [Integer] The number of the milestone.
     attr_reader :number
     # @return [WebhooksMilestone3State] The state of the milestone.
@@ -596,7 +683,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -605,7 +692,7 @@ module OctridevGithub
   module WebhooksMilestone3State
     OPEN = 'open'
     CLOSED = 'closed'
-    VALUES = ['open', 'closed'].freeze
+    VALUES = %w[open closed].freeze
     def self.from_value(value)
       value
     end
@@ -632,8 +719,7 @@ module OctridevGithub
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[id login node_id organization_billing_email type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[organization_billing_email].freeze
 
     attr_reader :id, :login, :node_id, :organization_billing_email, :type

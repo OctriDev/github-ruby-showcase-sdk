@@ -10,8 +10,7 @@ module OctridevGithub
       payload: 'payload'
     }.freeze
     REQUIRED_FIELDS = %i[headers payload].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[headers payload].freeze
 
     # @return [Hash] The request headers sent with the webhook delivery.
@@ -43,8 +42,7 @@ module OctridevGithub
       payload: 'payload'
     }.freeze
     REQUIRED_FIELDS = %i[headers payload].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[headers payload].freeze
 
     # @return [Hash] The response headers received when the delivery was made.

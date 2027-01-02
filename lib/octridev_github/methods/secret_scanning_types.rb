@@ -263,8 +263,7 @@ module OctridevGithub
           pattern_config_version: 'pattern_config_version'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The updated pattern configuration version.
@@ -508,7 +507,7 @@ module OctridevGithub
       module SecretScanningUpdateAlertValidity
         ACTIVE = 'active'
         INACTIVE = 'inactive'
-        VALUES = ['active', 'inactive'].freeze
+        VALUES = %w[active inactive].freeze
         def self.from_value(value)
           value
         end
@@ -517,7 +516,7 @@ module OctridevGithub
       module SecretScanningBulkDeleteOrgCustomPatternsPostDeleteAction
         DELETE_ALERTS = 'delete_alerts'
         RESOLVE_ALERTS = 'resolve_alerts'
-        VALUES = ['delete_alerts', 'resolve_alerts'].freeze
+        VALUES = %w[delete_alerts resolve_alerts].freeze
         def self.from_value(value)
           value
         end
@@ -526,7 +525,7 @@ module OctridevGithub
       module SecretScanningUpdateOrgPatternConfigsCustomPatternSettingsItemPushProtectionSetting
         DISABLED = 'disabled'
         ENABLED = 'enabled'
-        VALUES = ['disabled', 'enabled'].freeze
+        VALUES = %w[disabled enabled].freeze
         def self.from_value(value)
           value
         end
@@ -536,7 +535,7 @@ module OctridevGithub
         NOT_SET = 'not-set'
         DISABLED = 'disabled'
         ENABLED = 'enabled'
-        VALUES = ['not-set', 'disabled', 'enabled'].freeze
+        VALUES = %w[not-set disabled enabled].freeze
         def self.from_value(value)
           value
         end
@@ -545,7 +544,7 @@ module OctridevGithub
       module SecretScanningBulkDeleteRepoCustomPatternsPostDeleteAction
         DELETE_ALERTS = 'delete_alerts'
         RESOLVE_ALERTS = 'resolve_alerts'
-        VALUES = ['delete_alerts', 'resolve_alerts'].freeze
+        VALUES = %w[delete_alerts resolve_alerts].freeze
         def self.from_value(value)
           value
         end

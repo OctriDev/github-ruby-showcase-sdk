@@ -90,7 +90,7 @@ module OctridevGithub
     HIGH = 'high'
     MEDIUM = 'medium'
     LOW = 'low'
-    VALUES = ['critical', 'high', 'medium', 'low'].freeze
+    VALUES = %w[critical high medium low].freeze
     def self.from_value(value)
       value
     end
@@ -100,7 +100,7 @@ module OctridevGithub
     PUBLISHED = 'published'
     CLOSED = 'closed'
     DRAFT = 'draft'
-    VALUES = ['published', 'closed', 'draft'].freeze
+    VALUES = %w[published closed draft].freeze
     def self.from_value(value)
       value
     end
@@ -198,6 +198,7 @@ module OctridevGithub
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Array)
+
       raise SdkValidationError.new(
         'SecurityAdvisoriesListGlobalAdvisoriesAffects',
         'variant',
@@ -210,6 +211,7 @@ module OctridevGithub
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Array)
+
       raise SdkValidationError.new(
         'SecurityAdvisoriesListGlobalAdvisoriesCwes',
         'variant',
@@ -224,7 +226,7 @@ module OctridevGithub
     MEDIUM = 'medium'
     HIGH = 'high'
     CRITICAL = 'critical'
-    VALUES = ['unknown', 'low', 'medium', 'high', 'critical'].freeze
+    VALUES = %w[unknown low medium high critical].freeze
     def self.from_value(value)
       value
     end
@@ -235,7 +237,7 @@ module OctridevGithub
     PUBLISHED = 'published'
     EPSS_PERCENTAGE = 'epss_percentage'
     EPSS_PERCENTILE = 'epss_percentile'
-    VALUES = ['updated', 'published', 'epss_percentage', 'epss_percentile'].freeze
+    VALUES = %w[updated published epss_percentage epss_percentile].freeze
     def self.from_value(value)
       value
     end
@@ -245,7 +247,7 @@ module OctridevGithub
     REVIEWED = 'reviewed'
     MALWARE = 'malware'
     UNREVIEWED = 'unreviewed'
-    VALUES = ['reviewed', 'malware', 'unreviewed'].freeze
+    VALUES = %w[reviewed malware unreviewed].freeze
     def self.from_value(value)
       value
     end
@@ -255,7 +257,7 @@ module OctridevGithub
     CREATED = 'created'
     UPDATED = 'updated'
     PUBLISHED = 'published'
-    VALUES = ['created', 'updated', 'published'].freeze
+    VALUES = %w[created updated published].freeze
     def self.from_value(value)
       value
     end
@@ -266,7 +268,7 @@ module OctridevGithub
     DRAFT = 'draft'
     PUBLISHED = 'published'
     CLOSED = 'closed'
-    VALUES = ['triage', 'draft', 'published', 'closed'].freeze
+    VALUES = %w[triage draft published closed].freeze
     def self.from_value(value)
       value
     end
@@ -276,7 +278,7 @@ module OctridevGithub
     CREATED = 'created'
     UPDATED = 'updated'
     PUBLISHED = 'published'
-    VALUES = ['created', 'updated', 'published'].freeze
+    VALUES = %w[created updated published].freeze
     def self.from_value(value)
       value
     end
@@ -287,7 +289,7 @@ module OctridevGithub
     DRAFT = 'draft'
     PUBLISHED = 'published'
     CLOSED = 'closed'
-    VALUES = ['triage', 'draft', 'published', 'closed'].freeze
+    VALUES = %w[triage draft published closed].freeze
     def self.from_value(value)
       value
     end
@@ -304,9 +306,9 @@ module OctridevGithub
     TOOL = 'tool'
     SPONSOR = 'sponsor'
     OTHER = 'other'
-    VALUES = [
-      'analyst', 'finder', 'reporter', 'coordinator', 'remediation_developer', 'remediation_reviewer',
-      'remediation_verifier', 'tool', 'sponsor', 'other'
+    VALUES = %w[
+      analyst finder reporter coordinator remediation_developer remediation_reviewer
+      remediation_verifier tool sponsor other
     ].freeze
     def self.from_value(value)
       value
@@ -327,9 +329,9 @@ module OctridevGithub
     PUB = 'pub'
     OTHER = 'other'
     SWIFT = 'swift'
-    VALUES = [
-      'rubygems', 'npm', 'pip', 'maven', 'nuget', 'composer', 'go', 'rust', 'erlang', 'actions', 'pub',
-      'other', 'swift'
+    VALUES = %w[
+      rubygems npm pip maven nuget composer go rust erlang actions pub
+      other swift
     ].freeze
     def self.from_value(value)
       value

@@ -7,6 +7,7 @@ module OctridevGithub
   # Timeline Assigned Issue Event
   class TimelineAssignedIssueEvent
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -78,6 +79,7 @@ module OctridevGithub
   # Timeline Comment Event
   class TimelineCommentEvent
     include TimelineIssueEvents
+
     FIELDS = {
       event: 'event',
       actor: 'actor',
@@ -128,8 +130,15 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[performed_via_github_app pin minimized].freeze
 
-    attr_reader :event, :node_id, :body_text, :body_html, :html_url, :created_at, :updated_at,
-                :issue_url, :reactions
+    attr_reader :event,
+                :node_id,
+                :body_text,
+                :body_html,
+                :html_url,
+                :created_at,
+                :updated_at,
+                :issue_url,
+                :reactions
     # @return [SimpleUser] A GitHub user.
     attr_reader :actor
     # @return [Integer] Unique identifier of the issue comment
@@ -176,6 +185,7 @@ module OctridevGithub
   # Timeline Commit Commented Event
   class TimelineCommitCommentedEvent
     include TimelineIssueEvents
+
     FIELDS = {
       event: 'event',
       node_id: 'node_id',
@@ -292,8 +302,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[sha url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :url
@@ -325,8 +334,7 @@ module OctridevGithub
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = %i[sha url html_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :url, :html_url
@@ -360,8 +368,7 @@ module OctridevGithub
       verified_at: 'verified_at'
     }.freeze
     REQUIRED_FIELDS = %i[verified reason signature payload verified_at].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[signature payload verified_at].freeze
 
     attr_reader :verified, :reason, :signature, :payload, :verified_at
@@ -387,6 +394,7 @@ module OctridevGithub
   # Timeline Committed Event
   class TimelineCommittedEvent
     include TimelineIssueEvents
+
     FIELDS = {
       event: 'event',
       sha: 'sha',
@@ -455,6 +463,7 @@ module OctridevGithub
   # Timeline Connected Event
   class TimelineConnectedEvent
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -545,6 +554,7 @@ module OctridevGithub
   # Timeline Cross Referenced Event
   class TimelineCrossReferencedEvent
     include TimelineIssueEvents
+
     FIELDS = {
       event: 'event',
       actor: 'actor',
@@ -590,6 +600,7 @@ module OctridevGithub
   # Timeline Disconnected Event
   class TimelineDisconnectedEvent
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -642,45 +653,43 @@ module OctridevGithub
   end
 
   module TimelineIssueEvents
-    VARIANTS = (
-      [
-        -> { LabeledIssueEvent },
-        -> { UnlabeledIssueEvent },
-        -> { MilestonedIssueEvent },
-        -> { DemilestonedIssueEvent },
-        -> { RenamedIssueEvent },
-        -> { ReviewRequestedIssueEvent },
-        -> { ReviewRequestRemovedIssueEvent },
-        -> { ReviewDismissedIssueEvent },
-        -> { LockedIssueEvent },
-        -> { AddedToProjectIssueEvent },
-        -> { MovedColumnInProjectIssueEvent },
-        -> { RemovedFromProjectIssueEvent },
-        -> { ConvertedNoteToIssueIssueEvent },
-        -> { TimelineCommentEvent },
-        -> { TimelineCrossReferencedEvent },
-        -> { TimelineCommittedEvent },
-        -> { TimelineReviewedEvent },
-        -> { TimelineLineCommentedEvent },
-        -> { TimelineCommitCommentedEvent },
-        -> { TimelineAssignedIssueEvent },
-        -> { TimelineUnassignedIssueEvent },
-        -> { StateChangeIssueEvent },
-        -> { IssueTypeAddedIssueEvent },
-        -> { IssueTypeRemovedIssueEvent },
-        -> { IssueTypeChangedIssueEvent },
-        -> { SubIssueAddedIssueEvent },
-        -> { SubIssueRemovedIssueEvent },
-        -> { ParentIssueAddedIssueEvent },
-        -> { ParentIssueRemovedIssueEvent },
-        -> { BlockedByAddedIssueEvent },
-        -> { BlockedByRemovedIssueEvent },
-        -> { BlockingAddedIssueEvent },
-        -> { BlockingRemovedIssueEvent },
-        -> { TimelineConnectedEvent },
-        -> { TimelineDisconnectedEvent }
-      ]
-    ).freeze
+    VARIANTS = [
+      -> { LabeledIssueEvent },
+      -> { UnlabeledIssueEvent },
+      -> { MilestonedIssueEvent },
+      -> { DemilestonedIssueEvent },
+      -> { RenamedIssueEvent },
+      -> { ReviewRequestedIssueEvent },
+      -> { ReviewRequestRemovedIssueEvent },
+      -> { ReviewDismissedIssueEvent },
+      -> { LockedIssueEvent },
+      -> { AddedToProjectIssueEvent },
+      -> { MovedColumnInProjectIssueEvent },
+      -> { RemovedFromProjectIssueEvent },
+      -> { ConvertedNoteToIssueIssueEvent },
+      -> { TimelineCommentEvent },
+      -> { TimelineCrossReferencedEvent },
+      -> { TimelineCommittedEvent },
+      -> { TimelineReviewedEvent },
+      -> { TimelineLineCommentedEvent },
+      -> { TimelineCommitCommentedEvent },
+      -> { TimelineAssignedIssueEvent },
+      -> { TimelineUnassignedIssueEvent },
+      -> { StateChangeIssueEvent },
+      -> { IssueTypeAddedIssueEvent },
+      -> { IssueTypeRemovedIssueEvent },
+      -> { IssueTypeChangedIssueEvent },
+      -> { SubIssueAddedIssueEvent },
+      -> { SubIssueRemovedIssueEvent },
+      -> { ParentIssueAddedIssueEvent },
+      -> { ParentIssueRemovedIssueEvent },
+      -> { BlockedByAddedIssueEvent },
+      -> { BlockedByRemovedIssueEvent },
+      -> { BlockingAddedIssueEvent },
+      -> { BlockingRemovedIssueEvent },
+      -> { TimelineConnectedEvent },
+      -> { TimelineDisconnectedEvent }
+    ].freeze
 
     def self.from_hash(hash)
       SdkModel.closest(VARIANTS.map(&:call), hash)

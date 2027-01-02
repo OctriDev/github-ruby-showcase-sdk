@@ -10,7 +10,7 @@ module OctridevGithub
     ONE_WEEK = 'one_week'
     ONE_MONTH = 'one_month'
     SIX_MONTHS = 'six_months'
-    VALUES = ['one_day', 'three_days', 'one_week', 'one_month', 'six_months'].freeze
+    VALUES = %w[one_day three_days one_week one_month six_months].freeze
     def self.from_value(value)
       value
     end
@@ -20,7 +20,7 @@ module OctridevGithub
     EXISTING_USERS = 'existing_users'
     CONTRIBUTORS_ONLY = 'contributors_only'
     COLLABORATORS_ONLY = 'collaborators_only'
-    VALUES = ['existing_users', 'contributors_only', 'collaborators_only'].freeze
+    VALUES = %w[existing_users contributors_only collaborators_only].freeze
     def self.from_value(value)
       value
     end
@@ -75,8 +75,7 @@ module OctridevGithub
       users: 'users'
     }.freeze
     REQUIRED_FIELDS = %i[users].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] A list of user logins to add or remove from the

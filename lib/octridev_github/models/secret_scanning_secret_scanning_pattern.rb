@@ -139,7 +139,7 @@ module OctridevGithub
   module SecretScanningPatternOverrideDefaultSetting
     DISABLED = 'disabled'
     ENABLED = 'enabled'
-    VALUES = ['disabled', 'enabled'].freeze
+    VALUES = %w[disabled enabled].freeze
     def self.from_value(value)
       value
     end
@@ -149,7 +149,7 @@ module OctridevGithub
     NOT_SET = 'not-set'
     DISABLED = 'disabled'
     ENABLED = 'enabled'
-    VALUES = ['not-set', 'disabled', 'enabled'].freeze
+    VALUES = %w[not-set disabled enabled].freeze
     def self.from_value(value)
       value
     end
@@ -159,7 +159,7 @@ module OctridevGithub
     NOT_SET = 'not-set'
     DISABLED = 'disabled'
     ENABLED = 'enabled'
-    VALUES = ['not-set', 'disabled', 'enabled'].freeze
+    VALUES = %w[not-set disabled enabled].freeze
     def self.from_value(value)
       value
     end

@@ -10,6 +10,7 @@ module OctridevGithub
     include NullableIntegrationOwner
     include IntegrationOwner
     include InstallationAccount
+
     FIELDS = {
       description: 'description',
       html_url: 'html_url',
@@ -68,8 +69,7 @@ module OctridevGithub
       pull: 'pull'
     }.freeze
     REQUIRED_FIELDS = %i[admin push pull].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :admin, :maintain, :push, :triage, :pull
@@ -265,22 +265,93 @@ module OctridevGithub
       organization security_and_analysis
     ].freeze
 
-    attr_reader :id, :node_id, :name, :full_name, :private, :html_url, :description, :fork, :url,
-                :archive_url, :assignees_url, :blobs_url, :branches_url, :collaborators_url,
-                :comments_url, :commits_url, :compare_url, :contents_url, :contributors_url,
-                :deployments_url, :downloads_url, :events_url, :forks_url, :git_commits_url,
-                :git_refs_url, :git_tags_url, :git_url, :issue_comment_url, :issue_events_url,
-                :issues_url, :keys_url, :labels_url, :languages_url, :merges_url, :milestones_url,
-                :notifications_url, :pulls_url, :releases_url, :ssh_url, :stargazers_url,
-                :statuses_url, :subscribers_url, :subscription_url, :tags_url, :teams_url, :trees_url,
-                :clone_url, :mirror_url, :hooks_url, :svn_url, :homepage, :language, :forks_count,
-                :stargazers_count, :watchers_count, :default_branch, :open_issues_count, :is_template,
-                :topics, :has_issues, :has_projects, :has_wiki, :has_pages, :has_downloads,
-                :has_discussions, :has_pull_requests, :archived, :pushed_at, :created_at, :updated_at,
-                :permissions, :allow_rebase_merge, :temp_clone_token, :allow_squash_merge,
-                :allow_auto_merge, :delete_branch_on_merge, :allow_merge_commit, :allow_update_branch,
-                :use_squash_pr_title_as_default, :allow_forking, :web_commit_signoff_required,
-                :subscribers_count, :network_count, :forks, :master_branch, :open_issues, :watchers,
+    attr_reader :id,
+                :node_id,
+                :name,
+                :full_name,
+                :private,
+                :html_url,
+                :description,
+                :fork,
+                :url,
+                :archive_url,
+                :assignees_url,
+                :blobs_url,
+                :branches_url,
+                :collaborators_url,
+                :comments_url,
+                :commits_url,
+                :compare_url,
+                :contents_url,
+                :contributors_url,
+                :deployments_url,
+                :downloads_url,
+                :events_url,
+                :forks_url,
+                :git_commits_url,
+                :git_refs_url,
+                :git_tags_url,
+                :git_url,
+                :issue_comment_url,
+                :issue_events_url,
+                :issues_url,
+                :keys_url,
+                :labels_url,
+                :languages_url,
+                :merges_url,
+                :milestones_url,
+                :notifications_url,
+                :pulls_url,
+                :releases_url,
+                :ssh_url,
+                :stargazers_url,
+                :statuses_url,
+                :subscribers_url,
+                :subscription_url,
+                :tags_url,
+                :teams_url,
+                :trees_url,
+                :clone_url,
+                :mirror_url,
+                :hooks_url,
+                :svn_url,
+                :homepage,
+                :language,
+                :forks_count,
+                :stargazers_count,
+                :watchers_count,
+                :default_branch,
+                :open_issues_count,
+                :is_template,
+                :topics,
+                :has_issues,
+                :has_projects,
+                :has_wiki,
+                :has_pages,
+                :has_downloads,
+                :has_discussions,
+                :has_pull_requests,
+                :archived,
+                :pushed_at,
+                :created_at,
+                :updated_at,
+                :permissions,
+                :allow_rebase_merge,
+                :temp_clone_token,
+                :allow_squash_merge,
+                :allow_auto_merge,
+                :delete_branch_on_merge,
+                :allow_merge_commit,
+                :allow_update_branch,
+                :use_squash_pr_title_as_default,
+                :allow_forking,
+                :web_commit_signoff_required,
+                :subscribers_count,
+                :network_count,
+                :forks,
+                :master_branch,
+                :open_issues,
+                :watchers,
                 :security_and_analysis
     # @return [SimpleUser] A GitHub user.
     attr_reader :owner
@@ -355,7 +426,7 @@ module OctridevGithub
     PR_BODY = 'PR_BODY'
     PR_TITLE = 'PR_TITLE'
     BLANK = 'BLANK'
-    VALUES = ['PR_BODY', 'PR_TITLE', 'BLANK'].freeze
+    VALUES = %w[PR_BODY PR_TITLE BLANK].freeze
     def self.from_value(value)
       value
     end
@@ -364,7 +435,7 @@ module OctridevGithub
   module FullRepositoryMergeCommitTitle
     PR_TITLE = 'PR_TITLE'
     MERGE_MESSAGE = 'MERGE_MESSAGE'
-    VALUES = ['PR_TITLE', 'MERGE_MESSAGE'].freeze
+    VALUES = %w[PR_TITLE MERGE_MESSAGE].freeze
     def self.from_value(value)
       value
     end
@@ -373,7 +444,7 @@ module OctridevGithub
   module FullRepositoryPullRequestCreationPolicy
     ALL = 'all'
     COLLABORATORS_ONLY = 'collaborators_only'
-    VALUES = ['all', 'collaborators_only'].freeze
+    VALUES = %w[all collaborators_only].freeze
     def self.from_value(value)
       value
     end
@@ -383,7 +454,7 @@ module OctridevGithub
     PR_BODY = 'PR_BODY'
     COMMIT_MESSAGES = 'COMMIT_MESSAGES'
     BLANK = 'BLANK'
-    VALUES = ['PR_BODY', 'COMMIT_MESSAGES', 'BLANK'].freeze
+    VALUES = %w[PR_BODY COMMIT_MESSAGES BLANK].freeze
     def self.from_value(value)
       value
     end
@@ -392,7 +463,7 @@ module OctridevGithub
   module FullRepositorySquashMergeCommitTitle
     PR_TITLE = 'PR_TITLE'
     COMMIT_OR_PR_TITLE = 'COMMIT_OR_PR_TITLE'
-    VALUES = ['PR_TITLE', 'COMMIT_OR_PR_TITLE'].freeze
+    VALUES = %w[PR_TITLE COMMIT_OR_PR_TITLE].freeze
     def self.from_value(value)
       value
     end
@@ -466,8 +537,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = %i[href].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href
@@ -499,8 +569,7 @@ module OctridevGithub
       pull: 'pull'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :admin, :maintain, :push, :triage, :pull
@@ -532,8 +601,7 @@ module OctridevGithub
       node_id: 'node_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[url].freeze
 
     attr_reader :key, :name, :spdx_id, :url, :node_id

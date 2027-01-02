@@ -53,9 +53,24 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[tarball_url zipball_url name body published_at updated_at].freeze
 
-    attr_reader :url, :html_url, :assets_url, :upload_url, :tarball_url, :zipball_url, :id, :node_id,
-                :name, :body, :created_at, :published_at, :updated_at, :assets, :body_html, :body_text,
-                :mentions_count, :reactions
+    attr_reader :url,
+                :html_url,
+                :assets_url,
+                :upload_url,
+                :tarball_url,
+                :zipball_url,
+                :id,
+                :node_id,
+                :name,
+                :body,
+                :created_at,
+                :published_at,
+                :updated_at,
+                :assets,
+                :body_html,
+                :body_text,
+                :mentions_count,
+                :reactions
     # @return [String] The name of the tag.
     attr_reader :tag_name
     # @return [String] Specifies the commitish value that determines where the Git
@@ -99,8 +114,7 @@ module OctridevGithub
       body: 'body'
     }.freeze
     REQUIRED_FIELDS = %i[name body].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The generated name of the release

@@ -348,6 +348,7 @@ module OctridevGithub
             )
             items = SdkClient.page_value(page, :repositories) || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -373,6 +374,7 @@ module OctridevGithub
             )
             items = SdkClient.page_value(page, :repositories) || []
             break if items.empty?
+
             next_page_number = page_number + 1
             has_more = !next_page_number.nil? && next_page_number != page_number
             y << ActionsListSelectedRepositoriesEnabledGithubActionsOrganizationPage.new(
@@ -381,6 +383,7 @@ module OctridevGithub
               has_more: has_more
             )
             break unless has_more
+
             page_number = next_page_number
           end
         end

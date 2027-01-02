@@ -59,10 +59,10 @@ module OctridevGithub
     PULL_REQUEST_COMMENT = 'pull_request_comment'
     PULL_REQUEST_REVIEW = 'pull_request_review'
     PULL_REQUEST_REVIEW_COMMENT = 'pull_request_review_comment'
-    VALUES = [
-      'commit', 'wiki_commit', 'issue_title', 'issue_body', 'issue_comment', 'discussion_title',
-      'discussion_body', 'discussion_comment', 'pull_request_title', 'pull_request_body',
-      'pull_request_comment', 'pull_request_review', 'pull_request_review_comment'
+    VALUES = %w[
+      commit wiki_commit issue_title issue_body issue_comment discussion_title
+      discussion_body discussion_comment pull_request_title pull_request_body
+      pull_request_comment pull_request_review pull_request_review_comment
     ].freeze
     def self.from_value(value)
       value
@@ -74,6 +74,7 @@ module OctridevGithub
   class SecretScanningLocationCommit
     include NullableSecretScanningFirstDetectedLocation
     include SecretScanningLocationDetails
+
     FIELDS = {
       path: 'path',
       start_line: 'start_line',
@@ -89,8 +90,7 @@ module OctridevGithub
     REQUIRED_FIELDS = %i[
       path start_line end_line start_column end_column blob_sha blob_url commit_sha commit_url
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The file path in the repository
@@ -162,12 +162,12 @@ module OctridevGithub
   class SecretScanningLocationDiscussionBody
     include NullableSecretScanningFirstDetectedLocation
     include SecretScanningLocationDetails
+
     FIELDS = {
       discussion_body_url: 'discussion_body_url'
     }.freeze
     REQUIRED_FIELDS = %i[discussion_body_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The URL to the discussion where the secret was detected.
@@ -196,12 +196,12 @@ module OctridevGithub
   class SecretScanningLocationDiscussionComment
     include NullableSecretScanningFirstDetectedLocation
     include SecretScanningLocationDetails
+
     FIELDS = {
       discussion_comment_url: 'discussion_comment_url'
     }.freeze
     REQUIRED_FIELDS = %i[discussion_comment_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The API URL to get the discussion comment where the secret
@@ -231,12 +231,12 @@ module OctridevGithub
   class SecretScanningLocationDiscussionTitle
     include NullableSecretScanningFirstDetectedLocation
     include SecretScanningLocationDetails
+
     FIELDS = {
       discussion_title_url: 'discussion_title_url'
     }.freeze
     REQUIRED_FIELDS = %i[discussion_title_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The URL to the discussion where the secret was detected.
@@ -265,13 +265,13 @@ module OctridevGithub
   class SecretScanningLocationIssueBody
     include NullableSecretScanningFirstDetectedLocation
     include SecretScanningLocationDetails
+
     FIELDS = {
       issue_body_url: 'issue_body_url',
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = %i[issue_body_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The API URL to get the issue where the secret was detected.
@@ -302,13 +302,13 @@ module OctridevGithub
   class SecretScanningLocationIssueComment
     include NullableSecretScanningFirstDetectedLocation
     include SecretScanningLocationDetails
+
     FIELDS = {
       issue_comment_url: 'issue_comment_url',
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = %i[issue_comment_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The API URL to get the issue comment where the secret was
@@ -341,13 +341,13 @@ module OctridevGithub
   class SecretScanningLocationIssueTitle
     include NullableSecretScanningFirstDetectedLocation
     include SecretScanningLocationDetails
+
     FIELDS = {
       issue_title_url: 'issue_title_url',
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = %i[issue_title_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The API URL to get the issue where the secret was detected.
@@ -379,13 +379,13 @@ module OctridevGithub
   class SecretScanningLocationPullRequestBody
     include NullableSecretScanningFirstDetectedLocation
     include SecretScanningLocationDetails
+
     FIELDS = {
       pull_request_body_url: 'pull_request_body_url',
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = %i[pull_request_body_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The API URL to get the pull request where the secret was
@@ -419,13 +419,13 @@ module OctridevGithub
   class SecretScanningLocationPullRequestComment
     include NullableSecretScanningFirstDetectedLocation
     include SecretScanningLocationDetails
+
     FIELDS = {
       pull_request_comment_url: 'pull_request_comment_url',
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = %i[pull_request_comment_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The API URL to get the pull request comment where the
@@ -459,13 +459,13 @@ module OctridevGithub
   class SecretScanningLocationPullRequestReview
     include NullableSecretScanningFirstDetectedLocation
     include SecretScanningLocationDetails
+
     FIELDS = {
       pull_request_review_url: 'pull_request_review_url',
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = %i[pull_request_review_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The API URL to get the pull request review where the secret
@@ -499,13 +499,13 @@ module OctridevGithub
   class SecretScanningLocationPullRequestReviewComment
     include NullableSecretScanningFirstDetectedLocation
     include SecretScanningLocationDetails
+
     FIELDS = {
       pull_request_review_comment_url: 'pull_request_review_comment_url',
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = %i[pull_request_review_comment_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The API URL to get the pull request review comment where
@@ -539,13 +539,13 @@ module OctridevGithub
   class SecretScanningLocationPullRequestTitle
     include NullableSecretScanningFirstDetectedLocation
     include SecretScanningLocationDetails
+
     FIELDS = {
       pull_request_title_url: 'pull_request_title_url',
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = %i[pull_request_title_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The API URL to get the pull request where the secret was
@@ -578,6 +578,7 @@ module OctridevGithub
   class SecretScanningLocationWikiCommit
     include NullableSecretScanningFirstDetectedLocation
     include SecretScanningLocationDetails
+
     FIELDS = {
       path: 'path',
       start_line: 'start_line',
@@ -592,8 +593,7 @@ module OctridevGithub
     REQUIRED_FIELDS = %i[
       path start_line end_line start_column end_column blob_sha page_url commit_sha commit_url
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The file path of the wiki page

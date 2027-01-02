@@ -29,8 +29,16 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[avatar_url description target_url creator].freeze
 
-    attr_reader :url, :avatar_url, :id, :node_id, :state, :description, :target_url, :context,
-                :created_at, :updated_at
+    attr_reader :url,
+                :avatar_url,
+                :id,
+                :node_id,
+                :state,
+                :description,
+                :target_url,
+                :context,
+                :created_at,
+                :updated_at
     # @return [NullableSimpleUser] A GitHub user.
     attr_reader :creator
 
@@ -58,8 +66,7 @@ module OctridevGithub
       app_id: 'app_id'
     }.freeze
     REQUIRED_FIELDS = %i[context app_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[app_id].freeze
 
     attr_reader :context, :app_id
@@ -85,6 +92,7 @@ module OctridevGithub
   # Status Check Policy
   class StatusCheckPolicy
     include ::Enumerable
+
     FIELDS = {
       url: 'url',
       strict: 'strict',

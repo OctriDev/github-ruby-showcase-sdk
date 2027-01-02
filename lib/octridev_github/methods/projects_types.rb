@@ -12,8 +12,7 @@ module OctridevGithub
           body: 'body'
         }.freeze
         REQUIRED_FIELDS = %i[title].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The title of the draft issue item to create in the project.
@@ -93,8 +92,7 @@ module OctridevGithub
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[id value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[value].freeze
 
         # @return [Integer] The ID of the project field to update.
@@ -228,8 +226,7 @@ module OctridevGithub
           body: 'body'
         }.freeze
         REQUIRED_FIELDS = %i[title].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The title of the draft issue item to create in the project.
@@ -372,8 +369,7 @@ module OctridevGithub
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[id value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[value].freeze
 
         # @return [Integer] The ID of the project field to update.
@@ -449,7 +445,7 @@ module OctridevGithub
       module ProjectsAddItemForUserType
         ISSUE = 'Issue'
         PULL_REQUEST = 'PullRequest'
-        VALUES = ['Issue', 'PullRequest'].freeze
+        VALUES = %w[Issue PullRequest].freeze
         def self.from_value(value)
           value
         end
@@ -459,7 +455,7 @@ module OctridevGithub
         TEXT = 'text'
         NUMBER = 'number'
         DATE = 'date'
-        VALUES = ['text', 'number', 'date'].freeze
+        VALUES = %w[text number date].freeze
         def self.from_value(value)
           value
         end
@@ -477,7 +473,7 @@ module OctridevGithub
         TABLE = 'table'
         BOARD = 'board'
         ROADMAP = 'roadmap'
-        VALUES = ['table', 'board', 'roadmap'].freeze
+        VALUES = %w[table board roadmap].freeze
         def self.from_value(value)
           value
         end
@@ -486,7 +482,7 @@ module OctridevGithub
       module ProjectsAddItemForOrgType
         ISSUE = 'Issue'
         PULL_REQUEST = 'PullRequest'
-        VALUES = ['Issue', 'PullRequest'].freeze
+        VALUES = %w[Issue PullRequest].freeze
         def self.from_value(value)
           value
         end
@@ -512,7 +508,7 @@ module OctridevGithub
         TEXT = 'text'
         NUMBER = 'number'
         DATE = 'date'
-        VALUES = ['text', 'number', 'date'].freeze
+        VALUES = %w[text number date].freeze
         def self.from_value(value)
           value
         end
@@ -522,7 +518,7 @@ module OctridevGithub
         TABLE = 'table'
         BOARD = 'board'
         ROADMAP = 'roadmap'
-        VALUES = ['table', 'board', 'roadmap'].freeze
+        VALUES = %w[table board roadmap].freeze
         def self.from_value(value)
           value
         end

@@ -10,8 +10,7 @@ module OctridevGithub
       comment: 'comment'
     }.freeze
     REQUIRED_FIELDS = %i[environment_name comment].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the environment to approve or reject.
@@ -81,7 +80,7 @@ module OctridevGithub
   module ReviewCustomGatesStateRequiredState
     APPROVED = 'approved'
     REJECTED = 'rejected'
-    VALUES = ['approved', 'rejected'].freeze
+    VALUES = %w[approved rejected].freeze
     def self.from_value(value)
       value
     end

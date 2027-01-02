@@ -7,7 +7,7 @@ module OctridevGithub
   module SecurityAdvisoriesListGlobalAdvisoriesDirection
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -20,8 +20,7 @@ module OctridevGithub
       percentile: 'percentile'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :percentage, :percentile
@@ -469,9 +468,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :code_security, :secret_scanning, :secret_scanning_push_protection,
-                :secret_scanning_non_provider_patterns, :secret_scanning_ai_detection,
-                :secret_scanning_delegated_alert_dismissal, :secret_scanning_delegated_bypass,
+    attr_reader :code_security,
+                :secret_scanning,
+                :secret_scanning_push_protection,
+                :secret_scanning_non_provider_patterns,
+                :secret_scanning_ai_detection,
+                :secret_scanning_delegated_alert_dismissal,
+                :secret_scanning_delegated_bypass,
                 :secret_scanning_delegated_bypass_options
     # @return [SecurityAndAnalysisAdvancedSecurity] Enable or disable GitHub
     #   Advanced Security for the repository. For standalone Code Scanning or Secret
@@ -502,7 +505,7 @@ module OctridevGithub
   module SecurityAndAnalysisAdvancedSecurityStatus
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -511,7 +514,7 @@ module OctridevGithub
   module SecurityAndAnalysisCodeSecurityStatus
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -520,7 +523,7 @@ module OctridevGithub
   module SecurityAndAnalysisDependabotSecurityUpdatesStatus
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -529,7 +532,7 @@ module OctridevGithub
   module SecurityAndAnalysisSecretScanningStatus
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -538,7 +541,7 @@ module OctridevGithub
   module SecurityAndAnalysisSecretScanningAiDetectionStatus
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -547,7 +550,7 @@ module OctridevGithub
   module SecurityAndAnalysisSecretScanningDelegatedAlertDismissalStatus
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -556,7 +559,7 @@ module OctridevGithub
   module SecurityAndAnalysisSecretScanningDelegatedBypassStatus
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -565,7 +568,7 @@ module OctridevGithub
   module SecurityAndAnalysisSecretScanningDelegatedBypassOptionsReviewersItemMode
     ALWAYS = 'ALWAYS'
     EXEMPT = 'EXEMPT'
-    VALUES = ['ALWAYS', 'EXEMPT'].freeze
+    VALUES = %w[ALWAYS EXEMPT].freeze
     def self.from_value(value)
       value
     end
@@ -574,7 +577,7 @@ module OctridevGithub
   module SecurityAndAnalysisSecretScanningDelegatedBypassOptionsReviewersItemReviewerType
     TEAM = 'TEAM'
     ROLE = 'ROLE'
-    VALUES = ['TEAM', 'ROLE'].freeze
+    VALUES = %w[TEAM ROLE].freeze
     def self.from_value(value)
       value
     end
@@ -583,7 +586,7 @@ module OctridevGithub
   module SecurityAndAnalysisSecretScanningNonProviderPatternsStatus
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end
@@ -592,7 +595,7 @@ module OctridevGithub
   module SecurityAndAnalysisSecretScanningPushProtectionStatus
     ENABLED = 'enabled'
     DISABLED = 'disabled'
-    VALUES = ['enabled', 'disabled'].freeze
+    VALUES = %w[enabled disabled].freeze
     def self.from_value(value)
       value
     end

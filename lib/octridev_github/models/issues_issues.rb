@@ -51,7 +51,8 @@ module OctridevGithub
   module IssuesAddAssigneesRequestAssigneesItem
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return IssuesAddAssigneesRequestAssigneesItemObject.from_hash(hash)
+
+      IssuesAddAssigneesRequestAssigneesItemObject.from_hash(hash)
     end
   end
 
@@ -59,7 +60,7 @@ module OctridevGithub
     LOW = 'low'
     MEDIUM = 'medium'
     HIGH = 'high'
-    VALUES = ['low', 'medium', 'high'].freeze
+    VALUES = %w[low medium high].freeze
     def self.from_value(value)
       value
     end
@@ -73,8 +74,7 @@ module OctridevGithub
       color: 'color'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[description color].freeze
 
     attr_reader :id, :name, :description, :color
@@ -101,14 +101,15 @@ module OctridevGithub
   module IssuesCreateRequestLabelsItem
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return IssuesCreateRequestLabelsItemObject.from_hash(hash)
+
+      IssuesCreateRequestLabelsItemObject.from_hash(hash)
     end
   end
 
   module IssuesListCommentsForRepoDirection
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -121,7 +122,7 @@ module OctridevGithub
     SUBSCRIBED = 'subscribed'
     REPOS = 'repos'
     ALL = 'all'
-    VALUES = ['assigned', 'created', 'mentioned', 'subscribed', 'repos', 'all'].freeze
+    VALUES = %w[assigned created mentioned subscribed repos all].freeze
     def self.from_value(value)
       value
     end
@@ -134,7 +135,7 @@ module OctridevGithub
     SUBSCRIBED = 'subscribed'
     REPOS = 'repos'
     ALL = 'all'
-    VALUES = ['assigned', 'created', 'mentioned', 'subscribed', 'repos', 'all'].freeze
+    VALUES = %w[assigned created mentioned subscribed repos all].freeze
     def self.from_value(value)
       value
     end
@@ -144,7 +145,7 @@ module OctridevGithub
     CREATED = 'created'
     UPDATED = 'updated'
     COMMENTS = 'comments'
-    VALUES = ['created', 'updated', 'comments'].freeze
+    VALUES = %w[created updated comments].freeze
     def self.from_value(value)
       value
     end
@@ -154,7 +155,7 @@ module OctridevGithub
     OPEN = 'open'
     CLOSED = 'closed'
     ALL = 'all'
-    VALUES = ['open', 'closed', 'all'].freeze
+    VALUES = %w[open closed all].freeze
     def self.from_value(value)
       value
     end
@@ -167,7 +168,7 @@ module OctridevGithub
     SUBSCRIBED = 'subscribed'
     REPOS = 'repos'
     ALL = 'all'
-    VALUES = ['assigned', 'created', 'mentioned', 'subscribed', 'repos', 'all'].freeze
+    VALUES = %w[assigned created mentioned subscribed repos all].freeze
     def self.from_value(value)
       value
     end
@@ -177,7 +178,7 @@ module OctridevGithub
     CREATED = 'created'
     UPDATED = 'updated'
     COMMENTS = 'comments'
-    VALUES = ['created', 'updated', 'comments'].freeze
+    VALUES = %w[created updated comments].freeze
     def self.from_value(value)
       value
     end
@@ -187,7 +188,7 @@ module OctridevGithub
     OPEN = 'open'
     CLOSED = 'closed'
     ALL = 'all'
-    VALUES = ['open', 'closed', 'all'].freeze
+    VALUES = %w[open closed all].freeze
     def self.from_value(value)
       value
     end
@@ -197,7 +198,7 @@ module OctridevGithub
     CREATED = 'created'
     UPDATED = 'updated'
     COMMENTS = 'comments'
-    VALUES = ['created', 'updated', 'comments'].freeze
+    VALUES = %w[created updated comments].freeze
     def self.from_value(value)
       value
     end
@@ -207,7 +208,7 @@ module OctridevGithub
     OPEN = 'open'
     CLOSED = 'closed'
     ALL = 'all'
-    VALUES = ['open', 'closed', 'all'].freeze
+    VALUES = %w[open closed all].freeze
     def self.from_value(value)
       value
     end
@@ -216,7 +217,7 @@ module OctridevGithub
   module IssuesListMilestonesDirection
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -225,7 +226,7 @@ module OctridevGithub
   module IssuesListMilestonesSort
     DUE_ON = 'due_on'
     COMPLETENESS = 'completeness'
-    VALUES = ['due_on', 'completeness'].freeze
+    VALUES = %w[due_on completeness].freeze
     def self.from_value(value)
       value
     end
@@ -235,7 +236,7 @@ module OctridevGithub
     OPEN = 'open'
     CLOSED = 'closed'
     ALL = 'all'
-    VALUES = ['open', 'closed', 'all'].freeze
+    VALUES = %w[open closed all].freeze
     def self.from_value(value)
       value
     end
@@ -245,7 +246,7 @@ module OctridevGithub
     CREATED = 'created'
     UPDATED = 'updated'
     COMMENTS = 'comments'
-    VALUES = ['created', 'updated', 'comments'].freeze
+    VALUES = %w[created updated comments].freeze
     def self.from_value(value)
       value
     end
@@ -255,7 +256,7 @@ module OctridevGithub
     OPEN = 'open'
     CLOSED = 'closed'
     ALL = 'all'
-    VALUES = ['open', 'closed', 'all'].freeze
+    VALUES = %w[open closed all].freeze
     def self.from_value(value)
       value
     end
@@ -267,7 +268,7 @@ module OctridevGithub
     ADD_FIELD = 'add_field'
     ADD_ASSIGNEE = 'add_assignee'
     CLOSE_ISSUE = 'close_issue'
-    VALUES = ['set_type', 'add_label', 'add_field', 'add_assignee', 'close_issue'].freeze
+    VALUES = %w[set_type add_label add_field add_assignee close_issue].freeze
     def self.from_value(value)
       value
     end
@@ -281,7 +282,7 @@ module OctridevGithub
     REPLACED = 'replaced'
     INVALIDATED = 'invalidated'
     ALL = 'all'
-    VALUES = ['pending', 'applied', 'approved', 'dismissed', 'replaced', 'invalidated', 'all'].freeze
+    VALUES = %w[pending applied approved dismissed replaced invalidated all].freeze
     def self.from_value(value)
       value
     end
@@ -333,7 +334,8 @@ module OctridevGithub
   module IssuesUpdateRequestAssigneesItem
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return IssuesUpdateRequestAssigneesItemObject.from_hash(hash)
+
+      IssuesUpdateRequestAssigneesItemObject.from_hash(hash)
     end
   end
 
@@ -341,7 +343,7 @@ module OctridevGithub
     LOW = 'low'
     MEDIUM = 'medium'
     HIGH = 'high'
-    VALUES = ['low', 'medium', 'high'].freeze
+    VALUES = %w[low medium high].freeze
     def self.from_value(value)
       value
     end
@@ -397,7 +399,8 @@ module OctridevGithub
   module IssuesUpdateRequestLabelsItem
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return IssuesUpdateRequestLabelsItemObject.from_hash(hash)
+
+      IssuesUpdateRequestLabelsItemObject.from_hash(hash)
     end
   end
 
@@ -405,7 +408,7 @@ module OctridevGithub
     LOW = 'low'
     MEDIUM = 'medium'
     HIGH = 'high'
-    VALUES = ['low', 'medium', 'high'].freeze
+    VALUES = %w[low medium high].freeze
     def self.from_value(value)
       value
     end
@@ -460,7 +463,8 @@ module OctridevGithub
   module IssuesUpdateRequestType
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return IssuesUpdateRequestTypeObject.from_hash(hash)
+
+      IssuesUpdateRequestTypeObject.from_hash(hash)
     end
   end
 
@@ -468,7 +472,7 @@ module OctridevGithub
     LOW = 'low'
     MEDIUM = 'medium'
     HIGH = 'high'
-    VALUES = ['low', 'medium', 'high'].freeze
+    VALUES = %w[low medium high].freeze
     def self.from_value(value)
       value
     end

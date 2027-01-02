@@ -8,6 +8,7 @@ module OctridevGithub
     module Codespaces
       class CodespacesListInOrganizationResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           codespaces: 'codespaces'
@@ -91,8 +92,7 @@ module OctridevGithub
           selected_usernames: 'selected_usernames'
         }.freeze
         REQUIRED_FIELDS = %i[selected_usernames].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The usernames of the organization members and
@@ -122,8 +122,7 @@ module OctridevGithub
           selected_usernames: 'selected_usernames'
         }.freeze
         REQUIRED_FIELDS = %i[selected_usernames].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The usernames of the organization members and
@@ -151,6 +150,7 @@ module OctridevGithub
 
       class CodespacesListOrgSecretsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           secrets: 'secrets'
@@ -241,6 +241,7 @@ module OctridevGithub
 
       class CodespacesListSelectedReposForOrgSecretResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           repositories: 'repositories'
@@ -283,8 +284,7 @@ module OctridevGithub
           selected_repository_ids: 'selected_repository_ids'
         }.freeze
         REQUIRED_FIELDS = %i[selected_repository_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] An array of repository ids that can access the
@@ -314,6 +314,7 @@ module OctridevGithub
 
       class CodespacesGetCodespacesForUserInOrgResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           codespaces: 'codespaces'
@@ -353,6 +354,7 @@ module OctridevGithub
 
       class CodespacesListInRepositoryForAuthenticatedUserResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           codespaces: 'codespaces'
@@ -465,8 +467,7 @@ module OctridevGithub
           display_name: 'display_name'
         }.freeze
         REQUIRED_FIELDS = %i[path].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :path, :name, :display_name
@@ -491,6 +492,7 @@ module OctridevGithub
 
       class CodespacesListDevcontainersInRepositoryForAuthenticatedUserResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           devcontainers: 'devcontainers'
@@ -532,6 +534,7 @@ module OctridevGithub
 
       class CodespacesRepoMachinesForAuthenticatedUserResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           machines: 'machines'

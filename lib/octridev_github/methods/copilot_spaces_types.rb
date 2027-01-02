@@ -8,6 +8,7 @@ module OctridevGithub
     module CopilotSpaces
       class CopilotSpacesListForOrgResponse
         include ::Enumerable
+
         FIELDS = {
           spaces: 'spaces'
         }.freeze
@@ -56,8 +57,7 @@ module OctridevGithub
           number: 'number'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] Repository ID for repository or file resources.
@@ -195,8 +195,7 @@ module OctridevGithub
           number: 'number'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] Repository ID for repository or file resources.
@@ -327,6 +326,7 @@ module OctridevGithub
 
       class CopilotSpacesListCollaboratorsForOrgResponse
         include ::Enumerable
+
         FIELDS = {
           collaborators: 'collaborators'
         }.freeze
@@ -446,6 +446,7 @@ module OctridevGithub
 
       class CopilotSpacesListResourcesForOrgResponse
         include ::Enumerable
+
         FIELDS = {
           resources: 'resources'
         }.freeze
@@ -526,8 +527,7 @@ module OctridevGithub
           metadata: 'metadata'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Hash] Updated resource-specific metadata.

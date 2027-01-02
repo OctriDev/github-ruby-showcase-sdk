@@ -9,8 +9,7 @@ module OctridevGithub
       from: 'from'
     }.freeze
     REQUIRED_FIELDS = %i[from].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The previous version of the body if the action was
@@ -40,8 +39,7 @@ module OctridevGithub
       from: 'from'
     }.freeze
     REQUIRED_FIELDS = %i[from].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The changes to the project if the action was `edited`.

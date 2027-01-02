@@ -68,8 +68,8 @@ module OctridevGithub
     BRANCH_CREATION = 'branch_creation'
     PR_MERGE = 'pr_merge'
     MERGE_QUEUE_MERGE = 'merge_queue_merge'
-    VALUES = [
-      'push', 'force_push', 'branch_deletion', 'branch_creation', 'pr_merge', 'merge_queue_merge'
+    VALUES = %w[
+      push force_push branch_deletion branch_creation pr_merge merge_queue_merge
     ].freeze
     def self.from_value(value)
       value
@@ -123,6 +123,7 @@ module OctridevGithub
   # Clone Traffic
   class CloneTraffic
     include ::Enumerable
+
     FIELDS = {
       count: 'count',
       uniques: 'uniques',
@@ -164,6 +165,7 @@ module OctridevGithub
   module CodeFrequencyStat
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| item }
     end
   end
@@ -179,8 +181,7 @@ module OctridevGithub
       path: 'path'
     }.freeze
     REQUIRED_FIELDS = %i[line column kind message path].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[suggestion].freeze
 
     # @return [Integer] The line number where this errors occurs.
@@ -222,6 +223,7 @@ module OctridevGithub
   # A list of errors found in a repo's CODEOWNERS file
   class CodeownersErrors
     include ::Enumerable
+
     FIELDS = {
       errors: 'errors'
     }.freeze
@@ -267,8 +269,7 @@ module OctridevGithub
       admin: 'admin'
     }.freeze
     REQUIRED_FIELDS = %i[pull push admin].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :pull, :triage, :push, :maintain, :admin
@@ -330,10 +331,29 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email name gravatar_id].freeze
 
-    attr_reader :login, :id, :email, :name, :node_id, :avatar_url, :gravatar_id, :url, :html_url,
-                :followers_url, :following_url, :gists_url, :starred_url, :subscriptions_url,
-                :organizations_url, :repos_url, :events_url, :received_events_url, :type, :site_admin,
-                :permissions, :role_name, :user_view_type
+    attr_reader :login,
+                :id,
+                :email,
+                :name,
+                :node_id,
+                :avatar_url,
+                :gravatar_id,
+                :url,
+                :html_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :starred_url,
+                :subscriptions_url,
+                :organizations_url,
+                :repos_url,
+                :events_url,
+                :received_events_url,
+                :type,
+                :site_admin,
+                :permissions,
+                :role_name,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -356,6 +376,7 @@ module OctridevGithub
   # Combined Commit Status
   class CombinedCommitStatus
     include ::Enumerable
+
     FIELDS = {
       state: 'state',
       statuses: 'statuses',
@@ -488,7 +509,11 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description documentation updated_at].freeze
 
-    attr_reader :health_percentage, :description, :documentation, :files, :updated_at,
+    attr_reader :health_percentage,
+                :description,
+                :documentation,
+                :files,
+                :updated_at,
                 :content_reports_enabled
 
     def initialize(**attributes)
@@ -518,8 +543,7 @@ module OctridevGithub
       node_id: 'node_id'
     }.freeze
     REQUIRED_FIELDS = %i[id slug integration_url node_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The unique identifier of the deployment protection rule
@@ -571,7 +595,15 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[added_by last_used].freeze
 
-    attr_reader :id, :key, :url, :title, :verified, :created_at, :read_only, :added_by, :last_used,
+    attr_reader :id,
+                :key,
+                :url,
+                :title,
+                :verified,
+                :created_at,
+                :read_only,
+                :added_by,
+                :last_used,
                 :enabled
 
     def initialize(**attributes)
@@ -599,8 +631,7 @@ module OctridevGithub
       html: 'html'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :self_, :git, :html

@@ -10,8 +10,7 @@ module OctridevGithub
       payload: 'payload'
     }.freeze
     REQUIRED_FIELDS = %i[payload].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A URL-encoded string of the ping JSON payload. The decoded

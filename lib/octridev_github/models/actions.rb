@@ -8,7 +8,7 @@ module OctridevGithub
     ALL = 'all'
     LOCAL_ONLY = 'local_only'
     SELECTED = 'selected'
-    VALUES = ['all', 'local_only', 'selected'].freeze
+    VALUES = %w[all local_only selected].freeze
     def self.from_value(value)
       value
     end
@@ -23,8 +23,7 @@ module OctridevGithub
       head_sha: 'head_sha'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :repository_id, :head_repository_id, :head_branch, :head_sha
@@ -76,7 +75,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[created_at expires_at updated_at digest workflow_run].freeze
 
-    attr_reader :id, :node_id, :url, :archive_download_url, :created_at, :expires_at, :updated_at,
+    attr_reader :id,
+                :node_id,
+                :url,
+                :archive_download_url,
+                :created_at,
+                :expires_at,
+                :updated_at,
                 :workflow_run
     # @return [String] The name of the artifact.
     attr_reader :name
@@ -161,7 +166,7 @@ module OctridevGithub
   module AuthenticationTokenRepositorySelection
     ALL = 'all'
     SELECTED = 'selected'
-    VALUES = ['all', 'selected'].freeze
+    VALUES = %w[all selected].freeze
     def self.from_value(value)
       value
     end
@@ -171,7 +176,7 @@ module OctridevGithub
     ALL = 'all'
     NONE = 'none'
     SELECTED = 'selected'
-    VALUES = ['all', 'none', 'selected'].freeze
+    VALUES = %w[all none selected].freeze
     def self.from_value(value)
       value
     end
@@ -279,7 +284,7 @@ module OctridevGithub
     APPROVED = 'approved'
     REJECTED = 'rejected'
     PENDING = 'pending'
-    VALUES = ['approved', 'rejected', 'pending'].freeze
+    VALUES = %w[approved rejected pending].freeze
     def self.from_value(value)
       value
     end
@@ -456,8 +461,8 @@ module OctridevGithub
     SKIPPED = 'skipped'
     TIMED_OUT = 'timed_out'
     ACTION_REQUIRED = 'action_required'
-    VALUES = [
-      'success', 'failure', 'neutral', 'cancelled', 'skipped', 'timed_out', 'action_required'
+    VALUES = %w[
+      success failure neutral cancelled skipped timed_out action_required
     ].freeze
     def self.from_value(value)
       value
@@ -471,7 +476,7 @@ module OctridevGithub
     WAITING = 'waiting'
     REQUESTED = 'requested'
     PENDING = 'pending'
-    VALUES = ['queued', 'in_progress', 'completed', 'waiting', 'requested', 'pending'].freeze
+    VALUES = %w[queued in_progress completed waiting requested pending].freeze
     def self.from_value(value)
       value
     end
@@ -481,7 +486,7 @@ module OctridevGithub
     QUEUED = 'queued'
     IN_PROGRESS = 'in_progress'
     COMPLETED = 'completed'
-    VALUES = ['queued', 'in_progress', 'completed'].freeze
+    VALUES = %w[queued in_progress completed].freeze
     def self.from_value(value)
       value
     end
@@ -490,6 +495,7 @@ module OctridevGithub
   # Actions OIDC subject customization for a repository
   class OidcCustomSubRepo
     include ::Enumerable
+
     FIELDS = {
       use_default: 'use_default',
       include_claim_keys: 'include_claim_keys',
@@ -497,8 +503,7 @@ module OctridevGithub
       sub_claim_prefix: 'sub_claim_prefix'
     }.freeze
     REQUIRED_FIELDS = %i[use_default].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether to use the default template or not. If `true`, the
@@ -546,8 +551,7 @@ module OctridevGithub
       length: 'length'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether public IP is enabled.
@@ -583,8 +587,7 @@ module OctridevGithub
       ref: 'ref'
     }.freeze
     REQUIRED_FIELDS = %i[path sha].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :path, :sha, :ref
@@ -650,7 +653,7 @@ module OctridevGithub
     ALL = 'all'
     SELECTED = 'selected'
     NONE = 'none'
-    VALUES = ['all', 'selected', 'none'].freeze
+    VALUES = %w[all selected none].freeze
     def self.from_value(value)
       value
     end

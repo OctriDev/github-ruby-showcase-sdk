@@ -15,8 +15,7 @@ module OctridevGithub
       created_at: 'created_at'
     }.freeze
     REQUIRED_FIELDS = %i[key_id key].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :url, :title, :created_at

@@ -9,8 +9,7 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :enabled
@@ -38,8 +37,7 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :enabled
@@ -67,8 +65,7 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :enabled
@@ -96,8 +93,7 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :enabled
@@ -125,8 +121,7 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :enabled
@@ -155,8 +150,7 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = %i[url enabled].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :url, :enabled
@@ -186,8 +180,7 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :enabled
@@ -217,8 +210,7 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :enabled
@@ -302,8 +294,15 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :url, :enabled, :required_linear_history, :allow_force_pushes, :allow_deletions,
-                :block_creations, :required_conversation_resolution, :name, :protection_url,
+    attr_reader :url,
+                :enabled,
+                :required_linear_history,
+                :allow_force_pushes,
+                :allow_deletions,
+                :block_creations,
+                :required_conversation_resolution,
+                :name,
+                :protection_url,
                 :required_signatures
     # @return [ProtectedBranchRequiredStatusCheck] Protected Branch Required
     #   Status Check
@@ -364,13 +363,28 @@ module OctridevGithub
       user_view_type: 'user_view_type'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :login, :id, :node_id, :avatar_url, :gravatar_id, :url, :html_url, :followers_url,
-                :following_url, :gists_url, :starred_url, :subscriptions_url, :organizations_url,
-                :repos_url, :events_url, :received_events_url, :type, :site_admin, :user_view_type
+    attr_reader :login,
+                :id,
+                :node_id,
+                :avatar_url,
+                :gravatar_id,
+                :url,
+                :html_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :starred_url,
+                :subscriptions_url,
+                :organizations_url,
+                :repos_url,
+                :events_url,
+                :received_events_url,
+                :type,
+                :site_admin,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -418,14 +432,33 @@ module OctridevGithub
       user_view_type: 'user_view_type'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :login, :id, :node_id, :url, :repos_url, :events_url, :hooks_url, :issues_url,
-                :members_url, :public_members_url, :avatar_url, :description, :gravatar_id, :html_url,
-                :followers_url, :following_url, :gists_url, :starred_url, :subscriptions_url,
-                :organizations_url, :received_events_url, :type, :site_admin, :user_view_type
+    attr_reader :login,
+                :id,
+                :node_id,
+                :url,
+                :repos_url,
+                :events_url,
+                :hooks_url,
+                :issues_url,
+                :members_url,
+                :public_members_url,
+                :avatar_url,
+                :description,
+                :gravatar_id,
+                :html_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :starred_url,
+                :subscriptions_url,
+                :organizations_url,
+                :received_events_url,
+                :type,
+                :site_admin,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -453,8 +486,7 @@ module OctridevGithub
       single_file: 'single_file'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :metadata, :contents, :issues, :single_file
@@ -504,8 +536,19 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :id, :slug, :node_id, :owner, :name, :client_id, :description, :external_url,
-                :html_url, :created_at, :updated_at, :permissions, :events
+    attr_reader :id,
+                :slug,
+                :node_id,
+                :owner,
+                :name,
+                :client_id,
+                :description,
+                :external_url,
+                :html_url,
+                :created_at,
+                :updated_at,
+                :permissions,
+                :events
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -576,8 +619,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[sha url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :sha, :url
@@ -641,8 +683,7 @@ module OctridevGithub
       self_: 'self'
     }.freeze
     REQUIRED_FIELDS = %i[html self_].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :html, :self_

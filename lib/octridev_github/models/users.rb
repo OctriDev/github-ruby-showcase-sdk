@@ -13,8 +13,7 @@ module OctridevGithub
       visibility: 'visibility'
     }.freeze
     REQUIRED_FIELDS = %i[email primary verified visibility].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[visibility].freeze
 
     attr_reader :email, :primary, :verified, :visibility
@@ -43,8 +42,7 @@ module OctridevGithub
       verified: 'verified'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :email, :verified
@@ -73,8 +71,7 @@ module OctridevGithub
       verified: 'verified'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :email, :verified
@@ -122,9 +119,20 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[expires_at raw_key].freeze
 
-    attr_reader :id, :primary_key_id, :key_id, :public_key, :emails, :subkeys, :can_sign,
-                :can_encrypt_comms, :can_encrypt_storage, :can_certify, :created_at, :expires_at,
-                :raw_key, :revoked
+    attr_reader :id,
+                :primary_key_id,
+                :key_id,
+                :public_key,
+                :emails,
+                :subkeys,
+                :can_sign,
+                :can_encrypt_comms,
+                :can_encrypt_storage,
+                :can_certify,
+                :created_at,
+                :expires_at,
+                :raw_key,
+                :revoked
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -179,9 +187,21 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[name primary_key_id expires_at raw_key].freeze
 
-    attr_reader :id, :name, :primary_key_id, :key_id, :public_key, :emails, :subkeys, :can_sign,
-                :can_encrypt_comms, :can_encrypt_storage, :can_certify, :created_at, :expires_at,
-                :revoked, :raw_key
+    attr_reader :id,
+                :name,
+                :primary_key_id,
+                :key_id,
+                :public_key,
+                :emails,
+                :subkeys,
+                :can_sign,
+                :can_encrypt_comms,
+                :can_encrypt_storage,
+                :can_certify,
+                :created_at,
+                :expires_at,
+                :revoked,
+                :raw_key
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -207,8 +227,7 @@ module OctridevGithub
       octicon: 'octicon'
     }.freeze
     REQUIRED_FIELDS = %i[message octicon].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :message, :octicon
@@ -234,6 +253,7 @@ module OctridevGithub
   # Hovercard
   class Hovercard
     include ::Enumerable
+
     FIELDS = {
       contexts: 'contexts'
     }.freeze
@@ -352,8 +372,7 @@ module OctridevGithub
       private_repos: 'private_repos'
     }.freeze
     REQUIRED_FIELDS = %i[collaborators name space private_repos].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :collaborators, :name, :space, :private_repos
@@ -381,6 +400,7 @@ module OctridevGithub
     include UsersGetAuthenticatedResponse
     include UsersGetByIdResponse
     include UsersGetByUsernameResponse
+
     FIELDS = {
       login: 'login',
       id: 'id',
@@ -444,13 +464,49 @@ module OctridevGithub
       gravatar_id name company blog location email notification_email hireable bio twitter_username
     ].freeze
 
-    attr_reader :login, :id, :user_view_type, :node_id, :avatar_url, :gravatar_id, :url, :html_url,
-                :followers_url, :following_url, :gists_url, :starred_url, :subscriptions_url,
-                :organizations_url, :repos_url, :events_url, :received_events_url, :type, :site_admin,
-                :name, :company, :blog, :location, :email, :notification_email, :hireable, :bio,
-                :twitter_username, :public_repos, :public_gists, :followers, :following, :created_at,
-                :updated_at, :private_gists, :total_private_repos, :owned_private_repos, :disk_usage,
-                :collaborators, :two_factor_authentication, :plan, :business_plus, :ldap_dn
+    attr_reader :login,
+                :id,
+                :user_view_type,
+                :node_id,
+                :avatar_url,
+                :gravatar_id,
+                :url,
+                :html_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :starred_url,
+                :subscriptions_url,
+                :organizations_url,
+                :repos_url,
+                :events_url,
+                :received_events_url,
+                :type,
+                :site_admin,
+                :name,
+                :company,
+                :blog,
+                :location,
+                :email,
+                :notification_email,
+                :hireable,
+                :bio,
+                :twitter_username,
+                :public_repos,
+                :public_gists,
+                :followers,
+                :following,
+                :created_at,
+                :updated_at,
+                :private_gists,
+                :total_private_repos,
+                :owned_private_repos,
+                :disk_usage,
+                :collaborators,
+                :two_factor_authentication,
+                :plan,
+                :business_plus,
+                :ldap_dn
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -477,8 +533,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[provider url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :provider, :url
@@ -538,6 +593,7 @@ module OctridevGithub
   module UsersGetAuthenticatedResponse
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'public' => PublicUser, 'private' => PrivateUser }
       type = mapping[hash['user_view_type']]
       return type.from_hash(hash) if type
@@ -551,6 +607,7 @@ module OctridevGithub
   module UsersGetByIdResponse
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'public' => PublicUser, 'private' => PrivateUser }
       type = mapping[hash['user_view_type']]
       return type.from_hash(hash) if type
@@ -564,6 +621,7 @@ module OctridevGithub
   module UsersGetByUsernameResponse
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'public' => PublicUser, 'private' => PrivateUser }
       type = mapping[hash['user_view_type']]
       return type.from_hash(hash) if type
@@ -579,7 +637,7 @@ module OctridevGithub
     REPOSITORY = 'repository'
     ISSUE = 'issue'
     PULL_REQUEST = 'pull_request'
-    VALUES = ['organization', 'repository', 'issue', 'pull_request'].freeze
+    VALUES = %w[organization repository issue pull_request].freeze
     def self.from_value(value)
       value
     end

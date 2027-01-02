@@ -7,7 +7,7 @@ module OctridevGithub
   module CampaignAlertType
     CODE_SCANNING = 'code_scanning'
     SECRET_SCANNING = 'secret_scanning'
-    VALUES = ['code_scanning', 'secret_scanning'].freeze
+    VALUES = %w[code_scanning secret_scanning].freeze
     def self.from_value(value)
       value
     end
@@ -22,8 +22,7 @@ module OctridevGithub
       title: 'title'
     }.freeze
     REQUIRED_FIELDS = %i[annotations_count annotations_url summary text title].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[summary text title].freeze
 
     attr_reader :annotations_count, :annotations_url, :summary, :text, :title
@@ -98,8 +97,16 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[app completed_at conclusion].freeze
 
-    attr_reader :completed_at, :conclusion, :details_url, :external_id, :html_url, :node_id, :output,
-                :pull_requests, :started_at, :url
+    attr_reader :completed_at,
+                :conclusion,
+                :details_url,
+                :external_id,
+                :html_url,
+                :node_id,
+                :output,
+                :pull_requests,
+                :started_at,
+                :url
     # @return [Integration] GitHub apps are a new way to extend GitHub. They can
     #   be installed directly on organizations and user accounts and granted access
     #   to specific repositories. They come with granular permissions and built-in
@@ -151,9 +158,9 @@ module OctridevGithub
     SKIPPED = 'skipped'
     TIMED_OUT = 'timed_out'
     ACTION_REQUIRED = 'action_required'
-    VALUES = [
-      'waiting', 'pending', 'startup_failure', 'stale', 'success', 'failure', 'neutral', 'cancelled',
-      'skipped', 'timed_out', 'action_required'
+    VALUES = %w[
+      waiting pending startup_failure stale success failure neutral cancelled
+      skipped timed_out action_required
     ].freeze
     def self.from_value(value)
       value
@@ -165,7 +172,7 @@ module OctridevGithub
     IN_PROGRESS = 'in_progress'
     COMPLETED = 'completed'
     PENDING = 'pending'
-    VALUES = ['queued', 'in_progress', 'completed', 'pending'].freeze
+    VALUES = %w[queued in_progress completed pending].freeze
     def self.from_value(value)
       value
     end
@@ -234,8 +241,7 @@ module OctridevGithub
       color: 'color'
     }.freeze
     REQUIRED_FIELDS = %i[id node_id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[color].freeze
 
     # @return [Integer] The unique identifier of the issue type.
@@ -388,12 +394,21 @@ module OctridevGithub
       login id node_id url repos_url events_url hooks_url issues_url members_url public_members_url
       avatar_url description
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[description].freeze
 
-    attr_reader :login, :id, :node_id, :url, :repos_url, :events_url, :hooks_url, :issues_url,
-                :members_url, :public_members_url, :avatar_url, :description
+    attr_reader :login,
+                :id,
+                :node_id,
+                :url,
+                :repos_url,
+                :events_url,
+                :hooks_url,
+                :issues_url,
+                :members_url,
+                :public_members_url,
+                :avatar_url,
+                :description
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -421,8 +436,7 @@ module OctridevGithub
       other: 'other'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :organization, :repository, :other
@@ -454,8 +468,7 @@ module OctridevGithub
       other: 'other'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :organization, :repository, :other
@@ -487,8 +500,7 @@ module OctridevGithub
       other: 'other'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :organization, :repository, :other
@@ -520,8 +532,7 @@ module OctridevGithub
       private: 'private'
     }.freeze
     REQUIRED_FIELDS = %i[full_name id name node_id private].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :full_name, :node_id
@@ -663,7 +674,7 @@ module OctridevGithub
     NONE = 'none'
     ALL = 'all'
     SUBSET = 'subset'
-    VALUES = ['none', 'all', 'subset'].freeze
+    VALUES = %w[none all subset].freeze
     def self.from_value(value)
       value
     end

@@ -51,7 +51,7 @@ module OctridevGithub
   module DeploymentBranchPolicyType
     BRANCH = 'branch'
     TAG = 'tag'
-    VALUES = ['branch', 'tag'].freeze
+    VALUES = %w[branch tag].freeze
     def self.from_value(value)
       value
     end
@@ -62,8 +62,7 @@ module OctridevGithub
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name pattern that branches must match in order to
@@ -135,7 +134,7 @@ module OctridevGithub
   module DeploymentBranchPolicyNamePatternWithTypeType
     BRANCH = 'branch'
     TAG = 'tag'
-    VALUES = ['branch', 'tag'].freeze
+    VALUES = %w[branch tag].freeze
     def self.from_value(value)
       value
     end
@@ -149,8 +148,7 @@ module OctridevGithub
       custom_branch_policies: 'custom_branch_policies'
     }.freeze
     REQUIRED_FIELDS = %i[protected_branches custom_branch_policies].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether only branches with branch protection rules can
@@ -312,7 +310,7 @@ module OctridevGithub
     SUCCESS = 'success'
     QUEUED = 'queued'
     IN_PROGRESS = 'in_progress'
-    VALUES = ['error', 'failure', 'inactive', 'pending', 'success', 'queued', 'in_progress'].freeze
+    VALUES = %w[error failure inactive pending success queued in_progress].freeze
     def self.from_value(value)
       value
     end

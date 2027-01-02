@@ -7,7 +7,7 @@ module OctridevGithub
   module AppsListAccountsForPlanSort
     CREATED = 'created'
     UPDATED = 'updated'
-    VALUES = ['created', 'updated'].freeze
+    VALUES = %w[created updated].freeze
     def self.from_value(value)
       value
     end
@@ -16,7 +16,7 @@ module OctridevGithub
   module AppsListWebhookDeliveriesStatus
     SUCCESS = 'success'
     FAILURE = 'failure'
-    VALUES = ['success', 'failure'].freeze
+    VALUES = %w[success failure].freeze
     def self.from_value(value)
       value
     end

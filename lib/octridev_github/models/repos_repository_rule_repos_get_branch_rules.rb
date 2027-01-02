@@ -8,6 +8,7 @@ module OctridevGithub
   class RepositoryRuleCommitterEmailPattern
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -48,7 +49,7 @@ module OctridevGithub
     ENDS_WITH = 'ends_with'
     CONTAINS = 'contains'
     REGEX = 'regex'
-    VALUES = ['starts_with', 'ends_with', 'contains', 'regex'].freeze
+    VALUES = %w[starts_with ends_with contains regex].freeze
     def self.from_value(value)
       value
     end
@@ -74,8 +75,7 @@ module OctridevGithub
       review_on_push: 'review_on_push'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Copilot automatically reviews draft pull requests before
@@ -108,6 +108,7 @@ module OctridevGithub
   class RepositoryRuleCopilotCodeReview
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -161,6 +162,7 @@ module OctridevGithub
   class RepositoryRuleCreation
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type'
     }.freeze
@@ -206,6 +208,7 @@ module OctridevGithub
   class RepositoryRuleDeletion
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type'
     }.freeze

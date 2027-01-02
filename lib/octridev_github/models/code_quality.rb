@@ -69,7 +69,7 @@ module OctridevGithub
   module CodeQualityFindingState
     OPEN = 'open'
     DISMISSED = 'dismissed'
-    VALUES = ['open', 'dismissed'].freeze
+    VALUES = %w[open dismissed].freeze
     def self.from_value(value)
       value
     end
@@ -85,8 +85,7 @@ module OctridevGithub
       end_column: 'end_column'
     }.freeze
     REQUIRED_FIELDS = %i[path].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The file path where the finding was detected.
@@ -125,8 +124,7 @@ module OctridevGithub
       markdown: 'markdown'
     }.freeze
     REQUIRED_FIELDS = %i[text markdown].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The message text of the code quality finding.
@@ -213,7 +211,7 @@ module OctridevGithub
     NONE = 'none'
     MAINTAINABILITY = 'maintainability'
     RELIABILITY = 'reliability'
-    VALUES = ['none', 'maintainability', 'reliability'].freeze
+    VALUES = %w[none maintainability reliability].freeze
     def self.from_value(value)
       value
     end
@@ -224,7 +222,7 @@ module OctridevGithub
     WARNING = 'warning'
     NOTE = 'note'
     NONE = 'none'
-    VALUES = ['error', 'warning', 'note', 'none'].freeze
+    VALUES = %w[error warning note none].freeze
     def self.from_value(value)
       value
     end
@@ -233,7 +231,7 @@ module OctridevGithub
   module CodeQualityListFindingsForRepoState
     OPEN = 'open'
     DISMISSED = 'dismissed'
-    VALUES = ['open', 'dismissed'].freeze
+    VALUES = %w[open dismissed].freeze
     def self.from_value(value)
       value
     end
@@ -242,6 +240,7 @@ module OctridevGithub
   # Configuration for code quality setup.
   class CodeQualitySetup
     include ::Enumerable
+
     FIELDS = {
       state: 'state',
       languages: 'languages',
@@ -315,7 +314,7 @@ module OctridevGithub
   module CodeQualitySetupAiFindingsOption
     DISABLED = 'disabled'
     ON_PUSH = 'on_push'
-    VALUES = ['disabled', 'on_push'].freeze
+    VALUES = %w[disabled on_push].freeze
     def self.from_value(value)
       value
     end
@@ -329,7 +328,7 @@ module OctridevGithub
     PYTHON = 'python'
     RUBY = 'ruby'
     RUST = 'rust'
-    VALUES = ['csharp', 'go', 'java-kotlin', 'javascript-typescript', 'python', 'ruby', 'rust'].freeze
+    VALUES = %w[csharp go java-kotlin javascript-typescript python ruby rust].freeze
     def self.from_value(value)
       value
     end
@@ -338,7 +337,7 @@ module OctridevGithub
   module CodeQualitySetupRunnerType
     STANDARD = 'standard'
     LABELED = 'labeled'
-    VALUES = ['standard', 'labeled'].freeze
+    VALUES = %w[standard labeled].freeze
     def self.from_value(value)
       value
     end
@@ -355,7 +354,7 @@ module OctridevGithub
   module CodeQualitySetupState
     CONFIGURED = 'configured'
     NOT_CONFIGURED = 'not-configured'
-    VALUES = ['configured', 'not-configured'].freeze
+    VALUES = %w[configured not-configured].freeze
     def self.from_value(value)
       value
     end
@@ -423,7 +422,7 @@ module OctridevGithub
   module CodeQualitySetupUpdateAiFindingsOption
     DISABLED = 'disabled'
     ON_PUSH = 'on_push'
-    VALUES = ['disabled', 'on_push'].freeze
+    VALUES = %w[disabled on_push].freeze
     def self.from_value(value)
       value
     end
@@ -436,7 +435,7 @@ module OctridevGithub
     JAVASCRIPT_TYPESCRIPT = 'javascript-typescript'
     PYTHON = 'python'
     RUBY = 'ruby'
-    VALUES = ['csharp', 'go', 'java-kotlin', 'javascript-typescript', 'python', 'ruby'].freeze
+    VALUES = %w[csharp go java-kotlin javascript-typescript python ruby].freeze
     def self.from_value(value)
       value
     end
@@ -445,7 +444,7 @@ module OctridevGithub
   module CodeQualitySetupUpdateRunnerType
     STANDARD = 'standard'
     LABELED = 'labeled'
-    VALUES = ['standard', 'labeled'].freeze
+    VALUES = %w[standard labeled].freeze
     def self.from_value(value)
       value
     end
@@ -454,7 +453,7 @@ module OctridevGithub
   module CodeQualitySetupUpdateState
     CONFIGURED = 'configured'
     NOT_CONFIGURED = 'not-configured'
-    VALUES = ['configured', 'not-configured'].freeze
+    VALUES = %w[configured not-configured].freeze
     def self.from_value(value)
       value
     end
@@ -469,8 +468,7 @@ module OctridevGithub
       run_url: 'run_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] ID of the corresponding run.

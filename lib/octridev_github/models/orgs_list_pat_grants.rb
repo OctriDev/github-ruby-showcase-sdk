@@ -95,7 +95,7 @@ module OctridevGithub
     NONE = 'none'
     ALL = 'all'
     SUBSET = 'subset'
-    VALUES = ['none', 'all', 'subset'].freeze
+    VALUES = %w[none all subset].freeze
     def self.from_value(value)
       value
     end
@@ -109,8 +109,7 @@ module OctridevGithub
       other: 'other'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :organization, :repository, :other
@@ -226,7 +225,7 @@ module OctridevGithub
     NONE = 'none'
     ALL = 'all'
     SUBSET = 'subset'
-    VALUES = ['none', 'all', 'subset'].freeze
+    VALUES = %w[none all subset].freeze
     def self.from_value(value)
       value
     end
@@ -307,7 +306,7 @@ module OctridevGithub
     WRITE = 'write'
     MAINTAIN = 'maintain'
     ADMIN = 'admin'
-    VALUES = ['read', 'triage', 'write', 'maintain', 'admin'].freeze
+    VALUES = %w[read triage write maintain admin].freeze
     def self.from_value(value)
       value
     end
@@ -317,7 +316,7 @@ module OctridevGithub
     ORGANIZATION = 'Organization'
     ENTERPRISE = 'Enterprise'
     PREDEFINED = 'Predefined'
-    VALUES = ['Organization', 'Enterprise', 'Predefined'].freeze
+    VALUES = %w[Organization Enterprise Predefined].freeze
     def self.from_value(value)
       value
     end
@@ -434,7 +433,7 @@ module OctridevGithub
     RED = 'red'
     PINK = 'pink'
     PURPLE = 'purple'
-    VALUES = ['gray', 'blue', 'green', 'yellow', 'orange', 'red', 'pink', 'purple'].freeze
+    VALUES = %w[gray blue green yellow orange red pink purple].freeze
     def self.from_value(value)
       value
     end
@@ -443,7 +442,7 @@ module OctridevGithub
   module OrganizationUpdateIssueFieldVisibility
     ORGANIZATION_MEMBERS_ONLY = 'organization_members_only'
     ALL = 'all'
-    VALUES = ['organization_members_only', 'all'].freeze
+    VALUES = %w[organization_members_only all].freeze
     def self.from_value(value)
       value
     end
@@ -502,7 +501,7 @@ module OctridevGithub
     RED = 'red'
     PINK = 'pink'
     PURPLE = 'purple'
-    VALUES = ['gray', 'blue', 'green', 'yellow', 'orange', 'red', 'pink', 'purple'].freeze
+    VALUES = %w[gray blue green yellow orange red pink purple].freeze
     def self.from_value(value)
       value
     end
@@ -516,8 +515,7 @@ module OctridevGithub
       secret: 'secret'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :url, :insecure_ssl, :content_type, :secret
@@ -565,8 +563,17 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :id, :url, :ping_url, :deliveries_url, :name, :events, :active, :config, :updated_at,
-                :created_at, :type
+    attr_reader :id,
+                :url,
+                :ping_url,
+                :deliveries_url,
+                :name,
+                :events,
+                :active,
+                :config,
+                :updated_at,
+                :created_at,
+                :type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -591,8 +598,7 @@ module OctridevGithub
       can_create_repository: 'can_create_repository'
     }.freeze
     REQUIRED_FIELDS = %i[can_create_repository].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :can_create_repository

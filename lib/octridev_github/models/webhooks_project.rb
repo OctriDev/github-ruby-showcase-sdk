@@ -37,10 +37,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -92,8 +110,16 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[body creator].freeze
 
-    attr_reader :columns_url, :created_at, :creator, :html_url, :id, :node_id, :number, :owner_url,
-                :updated_at, :url
+    attr_reader :columns_url,
+                :created_at,
+                :creator,
+                :html_url,
+                :id,
+                :node_id,
+                :number,
+                :owner_url,
+                :updated_at,
+                :url
     # @return [String] Body of the project
     attr_reader :body
     # @return [String] Name of the project
@@ -124,7 +150,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -133,7 +159,7 @@ module OctridevGithub
   module WebhooksProjectState
     OPEN = 'open'
     CLOSED = 'closed'
-    VALUES = ['open', 'closed'].freeze
+    VALUES = %w[open closed].freeze
     def self.from_value(value)
       value
     end
@@ -172,10 +198,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -223,8 +267,17 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[after_id creator note].freeze
 
-    attr_reader :after_id, :column_id, :column_url, :content_url, :created_at, :creator, :node_id,
-                :note, :project_url, :updated_at, :url
+    attr_reader :after_id,
+                :column_id,
+                :column_url,
+                :content_url,
+                :created_at,
+                :creator,
+                :node_id,
+                :note,
+                :project_url,
+                :updated_at,
+                :url
     # @return [Boolean] Whether or not the card is archived
     attr_reader :archived
     # @return [Integer] The project card's ID
@@ -252,7 +305,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end

@@ -10,8 +10,8 @@ module OctridevGithub
     FINE_GRAINED_PAT = 'fine_grained_pat'
     OAUTH_APP = 'oauth_app'
     GITHUB_APP_USER_TO_SERVER = 'github_app_user_to_server'
-    VALUES = [
-      'installation', 'classic_pat', 'fine_grained_pat', 'oauth_app', 'github_app_user_to_server'
+    VALUES = %w[
+      installation classic_pat fine_grained_pat oauth_app github_app_user_to_server
     ].freeze
     def self.from_value(value)
       value
@@ -25,9 +25,9 @@ module OctridevGithub
     HTTP_METHOD = 'http_method'
     API_ROUTE = 'api_route'
     TOTAL_REQUEST_COUNT = 'total_request_count'
-    VALUES = [
-      'last_rate_limited_timestamp', 'last_request_timestamp', 'rate_limited_request_count',
-      'http_method', 'api_route', 'total_request_count'
+    VALUES = %w[
+      last_rate_limited_timestamp last_request_timestamp rate_limited_request_count
+      http_method api_route total_request_count
     ].freeze
     def self.from_value(value)
       value
@@ -40,9 +40,9 @@ module OctridevGithub
     RATE_LIMITED_REQUEST_COUNT = 'rate_limited_request_count'
     SUBJECT_NAME = 'subject_name'
     TOTAL_REQUEST_COUNT = 'total_request_count'
-    VALUES = [
-      'last_rate_limited_timestamp', 'last_request_timestamp', 'rate_limited_request_count',
-      'subject_name', 'total_request_count'
+    VALUES = %w[
+      last_rate_limited_timestamp last_request_timestamp rate_limited_request_count
+      subject_name total_request_count
     ].freeze
     def self.from_value(value)
       value
@@ -59,8 +59,7 @@ module OctridevGithub
       last_request_timestamp: 'last_request_timestamp'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[last_rate_limited_timestamp].freeze
 
     attr_reader :last_rate_limited_timestamp, :last_request_timestamp
@@ -96,6 +95,7 @@ module OctridevGithub
   module ApiInsightsRouteStats
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| ::OctridevGithub::ApiInsightsRouteStatsItem.from_hash(item) }
     end
   end
@@ -111,12 +111,16 @@ module OctridevGithub
       last_request_timestamp: 'last_request_timestamp'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[last_rate_limited_timestamp].freeze
 
-    attr_reader :subject_type, :subject_name, :subject_id, :total_request_count,
-                :rate_limited_request_count, :last_rate_limited_timestamp, :last_request_timestamp
+    attr_reader :subject_type,
+                :subject_name,
+                :subject_id,
+                :total_request_count,
+                :rate_limited_request_count,
+                :last_rate_limited_timestamp,
+                :last_request_timestamp
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -139,6 +143,7 @@ module OctridevGithub
   module ApiInsightsSubjectStats
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| ::OctridevGithub::ApiInsightsSubjectStatsItem.from_hash(item) }
     end
   end
@@ -150,8 +155,7 @@ module OctridevGithub
       rate_limited_request_count: 'rate_limited_request_count'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The total number of requests within the queried time
@@ -186,8 +190,7 @@ module OctridevGithub
       rate_limited_request_count: 'rate_limited_request_count'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :timestamp, :total_request_count, :rate_limited_request_count
@@ -213,6 +216,7 @@ module OctridevGithub
   module ApiInsightsTimeStats
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| ::OctridevGithub::ApiInsightsTimeStatsItem.from_hash(item) }
     end
   end
@@ -230,12 +234,17 @@ module OctridevGithub
       last_request_timestamp: 'last_request_timestamp'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[integration_id oauth_application_id last_rate_limited_timestamp].freeze
 
-    attr_reader :actor_type, :actor_name, :actor_id, :integration_id, :oauth_application_id,
-                :total_request_count, :rate_limited_request_count, :last_rate_limited_timestamp,
+    attr_reader :actor_type,
+                :actor_name,
+                :actor_id,
+                :integration_id,
+                :oauth_application_id,
+                :total_request_count,
+                :rate_limited_request_count,
+                :last_rate_limited_timestamp,
                 :last_request_timestamp
 
     def initialize(**attributes)
@@ -259,6 +268,7 @@ module OctridevGithub
   module ApiInsightsUserStats
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| ::OctridevGithub::ApiInsightsUserStatsItem.from_hash(item) }
     end
   end
@@ -286,8 +296,15 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[attestation_id].freeze
 
-    attr_reader :id, :digest, :logical_environment, :physical_environment, :cluster, :deployment_name,
-                :tags, :created_at, :updated_at
+    attr_reader :id,
+                :digest,
+                :logical_environment,
+                :physical_environment,
+                :cluster,
+                :deployment_name,
+                :tags,
+                :created_at,
+                :updated_at
     # @return [Array_of_ArtifactDeploymentRecordRuntimeRisksItem] A list of
     #   runtime risks associated with the deployment.
     attr_reader :runtime_risks
@@ -318,7 +335,7 @@ module OctridevGithub
     INTERNET_EXPOSED = 'internet-exposed'
     LATERAL_MOVEMENT = 'lateral-movement'
     SENSITIVE_DATA = 'sensitive-data'
-    VALUES = ['critical-resource', 'internet-exposed', 'lateral-movement', 'sensitive-data'].freeze
+    VALUES = %w[critical-resource internet-exposed lateral-movement sensitive-data].freeze
     def self.from_value(value)
       value
     end
@@ -398,7 +415,7 @@ module OctridevGithub
   module CustomPropertySourceType
     ORGANIZATION = 'organization'
     ENTERPRISE = 'enterprise'
-    VALUES = ['organization', 'enterprise'].freeze
+    VALUES = %w[organization enterprise].freeze
     def self.from_value(value)
       value
     end
@@ -410,7 +427,7 @@ module OctridevGithub
     MULTI_SELECT = 'multi_select'
     TRUE_FALSE = 'true_false'
     URL = 'url'
-    VALUES = ['string', 'single_select', 'multi_select', 'true_false', 'url'].freeze
+    VALUES = %w[string single_select multi_select true_false url].freeze
     def self.from_value(value)
       value
     end
@@ -419,7 +436,7 @@ module OctridevGithub
   module CustomPropertyValuesEditableBy
     ORG_ACTORS = 'org_actors'
     ORG_AND_REPO_ACTORS = 'org_and_repo_actors'
-    VALUES = ['org_actors', 'org_and_repo_actors'].freeze
+    VALUES = %w[org_actors org_and_repo_actors].freeze
     def self.from_value(value)
       value
     end
@@ -490,7 +507,7 @@ module OctridevGithub
     MULTI_SELECT = 'multi_select'
     TRUE_FALSE = 'true_false'
     URL = 'url'
-    VALUES = ['string', 'single_select', 'multi_select', 'true_false', 'url'].freeze
+    VALUES = %w[string single_select multi_select true_false url].freeze
     def self.from_value(value)
       value
     end
@@ -499,7 +516,7 @@ module OctridevGithub
   module CustomPropertySetPayloadValuesEditableBy
     ORG_ACTORS = 'org_actors'
     ORG_AND_REPO_ACTORS = 'org_and_repo_actors'
-    VALUES = ['org_actors', 'org_and_repo_actors'].freeze
+    VALUES = %w[org_actors org_and_repo_actors].freeze
     def self.from_value(value)
       value
     end
@@ -511,8 +528,7 @@ module OctridevGithub
       property_name: 'property_name'
     }.freeze
     REQUIRED_FIELDS = %i[property_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the external property
@@ -581,7 +597,7 @@ module OctridevGithub
     ALL = 'all'
     NONE = 'none'
     SELECTED = 'selected'
-    VALUES = ['all', 'none', 'selected'].freeze
+    VALUES = %w[all none selected].freeze
     def self.from_value(value)
       value
     end

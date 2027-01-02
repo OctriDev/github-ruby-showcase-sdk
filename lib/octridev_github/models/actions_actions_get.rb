@@ -8,7 +8,7 @@ module OctridevGithub
     CREATED_AT = 'created_at'
     LAST_ACCESSED_AT = 'last_accessed_at'
     SIZE_IN_BYTES = 'size_in_bytes'
-    VALUES = ['created_at', 'last_accessed_at', 'size_in_bytes'].freeze
+    VALUES = %w[created_at last_accessed_at size_in_bytes].freeze
     def self.from_value(value)
       value
     end
@@ -59,6 +59,7 @@ module OctridevGithub
     def self.from_hash(hash)
       return hash if hash.is_a?(::Integer)
       return hash if hash.is_a?(::String)
+
       raise SdkValidationError.new(
         'ActionsGetWorkflowWorkflowId',
         'variant',

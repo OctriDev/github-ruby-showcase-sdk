@@ -96,7 +96,7 @@ module OctridevGithub
     MERGED = 'merged'
     INVALIDATED = 'invalidated'
     DEQUEUED = 'dequeued'
-    VALUES = ['merged', 'invalidated', 'dequeued'].freeze
+    VALUES = %w[merged invalidated dequeued].freeze
     def self.from_value(value)
       value
     end

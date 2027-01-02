@@ -148,6 +148,7 @@ module OctridevGithub
   module CodeScanningAlertAssignees
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| item }
     end
   end
@@ -157,7 +158,7 @@ module OctridevGithub
     GENERATED = 'generated'
     TEST = 'test'
     LIBRARY = 'library'
-    VALUES = ['source', 'generated', 'test', 'library'].freeze
+    VALUES = %w[source generated test library].freeze
     def self.from_value(value)
       value
     end
@@ -198,8 +199,7 @@ module OctridevGithub
       markdown: 'markdown'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :text
@@ -320,8 +320,7 @@ module OctridevGithub
       text: 'text'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :text
@@ -436,7 +435,7 @@ module OctridevGithub
   module CodeScanningAlertInstanceState
     OPEN = 'open'
     FIXED = 'fixed'
-    VALUES = ['open', 'fixed'].freeze
+    VALUES = %w[open fixed].freeze
     def self.from_value(value)
       value
     end
@@ -587,8 +586,7 @@ module OctridevGithub
       end_column: 'end_column'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :path, :start_line, :end_line, :start_column, :end_column
@@ -679,7 +677,7 @@ module OctridevGithub
     MEDIUM = 'medium'
     HIGH = 'high'
     CRITICAL = 'critical'
-    VALUES = ['low', 'medium', 'high', 'critical'].freeze
+    VALUES = %w[low medium high critical].freeze
     def self.from_value(value)
       value
     end

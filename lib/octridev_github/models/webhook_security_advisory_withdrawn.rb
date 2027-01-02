@@ -10,8 +10,7 @@ module OctridevGithub
       vector_string: 'vector_string'
     }.freeze
     REQUIRED_FIELDS = %i[score vector_string].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[vector_string].freeze
 
     attr_reader :score, :vector_string
@@ -40,8 +39,7 @@ module OctridevGithub
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[cwe_id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :cwe_id, :name
@@ -70,8 +68,7 @@ module OctridevGithub
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[type value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :type, :value
@@ -99,8 +96,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :url
@@ -128,8 +124,7 @@ module OctridevGithub
       identifier: 'identifier'
     }.freeze
     REQUIRED_FIELDS = %i[identifier].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :identifier
@@ -158,8 +153,7 @@ module OctridevGithub
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[ecosystem name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :ecosystem, :name
@@ -270,8 +264,19 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[cvss_severities].freeze
 
-    attr_reader :cvss, :cvss_severities, :cwes, :description, :ghsa_id, :identifiers, :published_at,
-                :references, :severity, :summary, :updated_at, :vulnerabilities, :withdrawn_at
+    attr_reader :cvss,
+                :cvss_severities,
+                :cwes,
+                :description,
+                :ghsa_id,
+                :identifiers,
+                :published_at,
+                :references,
+                :severity,
+                :summary,
+                :updated_at,
+                :vulnerabilities,
+                :withdrawn_at
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)

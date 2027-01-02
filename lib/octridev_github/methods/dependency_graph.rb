@@ -11,8 +11,7 @@ module OctridevGithub
           sbom_url: 'sbom_url'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] URL to poll for the SBOM export result.
@@ -44,8 +43,7 @@ module OctridevGithub
           message: 'message'
         }.freeze
         REQUIRED_FIELDS = %i[id created_at result message].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] ID of the created snapshot.

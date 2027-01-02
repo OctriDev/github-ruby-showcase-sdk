@@ -8,7 +8,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -18,7 +18,7 @@ module OctridevGithub
     PUBLIC = 'public'
     PRIVATE = 'private'
     INTERNAL = 'internal'
-    VALUES = ['public', 'private', 'internal'].freeze
+    VALUES = %w[public private internal].freeze
     def self.from_value(value)
       value
     end

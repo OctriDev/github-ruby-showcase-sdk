@@ -26,7 +26,15 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :badge_url, :created_at, :html_url, :id, :name, :node_id, :path, :state, :updated_at,
+    attr_reader :badge_url,
+                :created_at,
+                :html_url,
+                :id,
+                :name,
+                :node_id,
+                :path,
+                :state,
+                :updated_at,
                 :url
 
     def initialize(**attributes)
@@ -59,8 +67,7 @@ module OctridevGithub
       updated_at: 'updated_at'
     }.freeze
     REQUIRED_FIELDS = %i[conclusion created_at environment html_url id name status updated_at].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[conclusion name].freeze
 
     attr_reader :conclusion, :created_at, :environment, :html_url, :id, :name, :status, :updated_at

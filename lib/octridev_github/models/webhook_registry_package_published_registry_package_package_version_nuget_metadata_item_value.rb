@@ -12,8 +12,7 @@ module OctridevGithub
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :url, :branch, :commit, :type
@@ -41,7 +40,8 @@ module OctridevGithub
       return hash if [true, false].include?(hash)
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Integer)
-      return WebhookRegistryPackagePublishedRegistryPackagePackageVersionNugetMetadataItemValueObject.from_hash(hash)
+
+      WebhookRegistryPackagePublishedRegistryPackagePackageVersionNugetMetadataItemValueObject.from_hash(hash)
     end
   end
 end

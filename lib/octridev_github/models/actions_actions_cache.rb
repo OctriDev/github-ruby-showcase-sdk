@@ -44,6 +44,7 @@ module OctridevGithub
   # Repository actions caches
   class ActionsCacheList
     include ::Enumerable
+
     FIELDS = {
       total_count: 'total_count',
       actions_caches: 'actions_caches'
@@ -90,8 +91,7 @@ module OctridevGithub
       max_cache_retention_days: 'max_cache_retention_days'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] For repositories & organizations in an enterprise, the
@@ -122,8 +122,7 @@ module OctridevGithub
       max_cache_retention_days: 'max_cache_retention_days'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] For repositories in this organization, the maximum
@@ -154,8 +153,7 @@ module OctridevGithub
       max_cache_retention_days: 'max_cache_retention_days'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The maximum number of days to keep caches in this
@@ -186,8 +184,7 @@ module OctridevGithub
       max_cache_size_gb: 'max_cache_size_gb'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] For repositories & organizations in an enterprise, the
@@ -218,8 +215,7 @@ module OctridevGithub
       max_cache_size_gb: 'max_cache_size_gb'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] For repositories in the organization, the maximum size
@@ -250,8 +246,7 @@ module OctridevGithub
       max_cache_size_gb: 'max_cache_size_gb'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The maximum total cache size for this repository, in
@@ -284,8 +279,7 @@ module OctridevGithub
       active_caches_count: 'active_caches_count'
     }.freeze
     REQUIRED_FIELDS = %i[full_name active_caches_size_in_bytes active_caches_count].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The repository owner and name for the cache usage being
@@ -321,8 +315,7 @@ module OctridevGithub
       total_active_caches_size_in_bytes: 'total_active_caches_size_in_bytes'
     }.freeze
     REQUIRED_FIELDS = %i[total_active_caches_count total_active_caches_size_in_bytes].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The count of active caches across all repositories of an

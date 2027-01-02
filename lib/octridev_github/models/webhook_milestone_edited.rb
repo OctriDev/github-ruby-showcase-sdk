@@ -9,8 +9,7 @@ module OctridevGithub
       from: 'from'
     }.freeze
     REQUIRED_FIELDS = %i[from].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The previous version of the description if the action was
@@ -40,8 +39,7 @@ module OctridevGithub
       from: 'from'
     }.freeze
     REQUIRED_FIELDS = %i[from].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The previous version of the due date if the action was
@@ -71,8 +69,7 @@ module OctridevGithub
       from: 'from'
     }.freeze
     REQUIRED_FIELDS = %i[from].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The previous version of the title if the action was

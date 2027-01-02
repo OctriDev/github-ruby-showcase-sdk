@@ -8,7 +8,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -17,7 +17,7 @@ module OctridevGithub
   module WebhookPullRequestReviewDismissedPullRequestMilestoneState
     OPEN = 'open'
     CLOSED = 'closed'
-    VALUES = ['open', 'closed'].freeze
+    VALUES = %w[open closed].freeze
     def self.from_value(value)
       value
     end
@@ -27,7 +27,7 @@ module OctridevGithub
     OPEN = 'open'
     CLOSED = 'closed'
     SECRET = 'secret'
-    VALUES = ['open', 'closed', 'secret'].freeze
+    VALUES = %w[open closed secret].freeze
     def self.from_value(value)
       value
     end
@@ -37,7 +37,7 @@ module OctridevGithub
     OPEN = 'open'
     CLOSED = 'closed'
     SECRET = 'secret'
-    VALUES = ['open', 'closed', 'secret'].freeze
+    VALUES = %w[open closed secret].freeze
     def self.from_value(value)
       value
     end
@@ -46,7 +46,7 @@ module OctridevGithub
   module WebhookPullRequestReviewDismissedPullRequestState
     OPEN = 'open'
     CLOSED = 'closed'
-    VALUES = ['open', 'closed'].freeze
+    VALUES = %w[open closed].freeze
     def self.from_value(value)
       value
     end
@@ -57,7 +57,7 @@ module OctridevGithub
     USER = 'User'
     ORGANIZATION = 'Organization'
     MANNEQUIN = 'Mannequin'
-    VALUES = ['Bot', 'User', 'Organization', 'Mannequin'].freeze
+    VALUES = %w[Bot User Organization Mannequin].freeze
     def self.from_value(value)
       value
     end
@@ -72,9 +72,9 @@ module OctridevGithub
     MEMBER = 'MEMBER'
     NONE = 'NONE'
     OWNER = 'OWNER'
-    VALUES = [
-      'COLLABORATOR', 'CONTRIBUTOR', 'FIRST_TIMER', 'FIRST_TIME_CONTRIBUTOR', 'MANNEQUIN', 'MEMBER',
-      'NONE', 'OWNER'
+    VALUES = %w[
+      COLLABORATOR CONTRIBUTOR FIRST_TIMER FIRST_TIME_CONTRIBUTOR MANNEQUIN MEMBER
+      NONE OWNER
     ].freeze
     def self.from_value(value)
       value
@@ -85,7 +85,7 @@ module OctridevGithub
     DISMISSED = 'dismissed'
     APPROVED = 'approved'
     CHANGES_REQUESTED = 'changes_requested'
-    VALUES = ['dismissed', 'approved', 'changes_requested'].freeze
+    VALUES = %w[dismissed approved changes_requested].freeze
     def self.from_value(value)
       value
     end
@@ -96,7 +96,7 @@ module OctridevGithub
     USER = 'User'
     ORGANIZATION = 'Organization'
     MANNEQUIN = 'Mannequin'
-    VALUES = ['Bot', 'User', 'Organization', 'Mannequin'].freeze
+    VALUES = %w[Bot User Organization Mannequin].freeze
     def self.from_value(value)
       value
     end

@@ -89,9 +89,26 @@ module OctridevGithub
       workflow_name
     ].freeze
 
-    attr_reader :check_run_url, :completed_at, :conclusion, :head_sha, :html_url, :id, :labels, :name,
-                :node_id, :run_attempt, :run_id, :run_url, :runner_group_id, :runner_group_name,
-                :runner_id, :runner_name, :started_at, :status, :steps, :url
+    attr_reader :check_run_url,
+                :completed_at,
+                :conclusion,
+                :head_sha,
+                :html_url,
+                :id,
+                :labels,
+                :name,
+                :node_id,
+                :run_attempt,
+                :run_id,
+                :run_url,
+                :runner_group_id,
+                :runner_group_name,
+                :runner_id,
+                :runner_name,
+                :started_at,
+                :status,
+                :steps,
+                :url
     # @return [String] The time that the job created.
     attr_reader :created_at
     # @return [String] The name of the current branch.
@@ -214,7 +231,7 @@ module OctridevGithub
     IN_PROGRESS = 'in_progress'
     COMPLETED = 'completed'
     WAITING = 'waiting'
-    VALUES = ['queued', 'in_progress', 'completed', 'waiting'].freeze
+    VALUES = %w[queued in_progress completed waiting].freeze
     def self.from_value(value)
       value
     end
@@ -225,7 +242,7 @@ module OctridevGithub
     SKIPPED = 'skipped'
     SUCCESS = 'success'
     CANCELLED = 'cancelled'
-    VALUES = ['failure', 'skipped', 'success', 'cancelled'].freeze
+    VALUES = %w[failure skipped success cancelled].freeze
     def self.from_value(value)
       value
     end
@@ -237,7 +254,7 @@ module OctridevGithub
     QUEUED = 'queued'
     PENDING = 'pending'
     WAITING = 'waiting'
-    VALUES = ['completed', 'in_progress', 'queued', 'pending', 'waiting'].freeze
+    VALUES = %w[completed in_progress queued pending waiting].freeze
     def self.from_value(value)
       value
     end

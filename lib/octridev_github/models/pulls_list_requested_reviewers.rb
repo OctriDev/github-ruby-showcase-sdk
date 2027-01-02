@@ -74,7 +74,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[user commit_id].freeze
 
-    attr_reader :node_id, :state, :html_url, :pull_request_url, :links, :submitted_at, :body_html,
+    attr_reader :node_id,
+                :state,
+                :html_url,
+                :pull_request_url,
+                :links,
+                :submitted_at,
+                :body_html,
                 :body_text
     # @return [Integer] Unique identifier of the review
     attr_reader :id
@@ -150,8 +156,7 @@ module OctridevGithub
       ref: 'ref'
     }.freeze
     REQUIRED_FIELDS = %i[ref].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :ref
@@ -180,8 +185,7 @@ module OctridevGithub
       sha: 'sha'
     }.freeze
     REQUIRED_FIELDS = %i[ref sha].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :ref, :sha
@@ -293,7 +297,7 @@ module OctridevGithub
   module PullRequestStackMinimalPullRequestsItemState
     OPEN = 'open'
     CLOSED = 'closed'
-    VALUES = ['open', 'closed'].freeze
+    VALUES = %w[open closed].freeze
     def self.from_value(value)
       value
     end
@@ -334,7 +338,16 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[merged_at user].freeze
 
-    attr_reader :id, :number, :url, :head, :base, :node_id, :title, :state, :merged_at, :draft,
+    attr_reader :id,
+                :number,
+                :url,
+                :head,
+                :base,
+                :node_id,
+                :title,
+                :state,
+                :merged_at,
+                :draft,
                 :html_url
     # @return [NullableSimpleUser] A GitHub user.
     attr_reader :user
@@ -360,7 +373,7 @@ module OctridevGithub
   module PullRequestStackPullRequestState
     OPEN = 'open'
     CLOSED = 'closed'
-    VALUES = ['open', 'closed'].freeze
+    VALUES = %w[open closed].freeze
     def self.from_value(value)
       value
     end
@@ -376,8 +389,7 @@ module OctridevGithub
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[code].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[value].freeze
 
     attr_reader :resource, :field, :message, :code, :index, :value
@@ -445,8 +457,7 @@ module OctridevGithub
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[code].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[value].freeze
 
     attr_reader :resource, :field, :message, :code, :index, :value
@@ -509,7 +520,7 @@ module OctridevGithub
   module PullsListDirection
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -518,7 +529,7 @@ module OctridevGithub
   module PullsListReviewCommentsDirection
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -527,7 +538,7 @@ module OctridevGithub
   module PullsListReviewCommentsForRepoDirection
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -537,7 +548,7 @@ module OctridevGithub
     CREATED = 'created'
     UPDATED = 'updated'
     CREATED_AT = 'created_at'
-    VALUES = ['created', 'updated', 'created_at'].freeze
+    VALUES = %w[created updated created_at].freeze
     def self.from_value(value)
       value
     end
@@ -548,7 +559,7 @@ module OctridevGithub
     UPDATED = 'updated'
     POPULARITY = 'popularity'
     LONG_RUNNING = 'long-running'
-    VALUES = ['created', 'updated', 'popularity', 'long-running'].freeze
+    VALUES = %w[created updated popularity long-running].freeze
     def self.from_value(value)
       value
     end
@@ -558,7 +569,7 @@ module OctridevGithub
     OPEN = 'open'
     CLOSED = 'closed'
     ALL = 'all'
-    VALUES = ['open', 'closed', 'all'].freeze
+    VALUES = %w[open closed all].freeze
     def self.from_value(value)
       value
     end
@@ -570,8 +581,7 @@ module OctridevGithub
       documentation_url: 'documentation_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :message, :documentation_url
@@ -600,8 +610,7 @@ module OctridevGithub
       documentation_url: 'documentation_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :message, :documentation_url

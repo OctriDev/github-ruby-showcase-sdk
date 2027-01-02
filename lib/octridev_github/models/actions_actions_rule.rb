@@ -12,6 +12,7 @@ module OctridevGithub
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -71,9 +72,9 @@ module OctridevGithub
     INTEGRATION_INSTALLATION = 'IntegrationInstallation'
     APP = 'App'
     REPOSITORY_ROLE = 'RepositoryRole'
-    VALUES = [
-      'User', 'Bot', 'Team', 'BusinessTeam', 'EnterpriseTeam', 'IntegrationInstallation', 'App',
-      'RepositoryRole'
+    VALUES = %w[
+      User Bot Team BusinessTeam EnterpriseTeam IntegrationInstallation App
+      RepositoryRole
     ].freeze
     def self.from_value(value)
       value
@@ -120,6 +121,7 @@ module OctridevGithub
   # Choose specific GitHub events that will trigger Actions workflows.
   class ActionsRuleRestrictActionEvents
     include ActionsRule
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -192,14 +194,14 @@ module OctridevGithub
     WORKFLOW_CALL = 'workflow_call'
     WORKFLOW_DISPATCH = 'workflow_dispatch'
     WORKFLOW_RUN = 'workflow_run'
-    VALUES = [
-      'branch_protection_rule', 'check_run', 'check_suite', 'create', 'delete', 'deployment',
-      'deployment_status', 'discussion', 'discussion_comment', 'fork', 'gollum', 'image_version',
-      'issue_comment', 'issues', 'label', 'merge_group', 'milestone', 'page_build', 'project',
-      'project_card', 'project_column', 'public', 'pull_request', 'pull_request_review',
-      'pull_request_review_comment', 'pull_request_target', 'push', 'registry_package', 'release',
-      'repository_dispatch', 'schedule', 'status', 'watch', 'workflow_call', 'workflow_dispatch',
-      'workflow_run'
+    VALUES = %w[
+      branch_protection_rule check_run check_suite create delete deployment
+      deployment_status discussion discussion_comment fork gollum image_version
+      issue_comment issues label merge_group milestone page_build project
+      project_card project_column public pull_request pull_request_review
+      pull_request_review_comment pull_request_target push registry_package release
+      repository_dispatch schedule status watch workflow_call workflow_dispatch
+      workflow_run
     ].freeze
     def self.from_value(value)
       value
@@ -257,6 +259,7 @@ module OctridevGithub
   # Choose specific actors that are authorized to trigger Actions workflows.
   class ActionsRuleRestrictActionsActors
     include ActionsRule
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'

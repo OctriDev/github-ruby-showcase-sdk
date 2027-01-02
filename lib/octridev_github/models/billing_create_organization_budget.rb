@@ -115,9 +115,9 @@ module OctridevGithub
     MULTI_USER_CUSTOMER = 'multi_user_customer'
     MULTI_USER_COST_CENTER = 'multi_user_cost_center'
     USER = 'user'
-    VALUES = [
-      'enterprise', 'organization', 'repository', 'cost_center', 'multi_user_customer',
-      'multi_user_cost_center', 'user'
+    VALUES = %w[
+      enterprise organization repository cost_center multi_user_customer
+      multi_user_cost_center user
     ].freeze
     def self.from_value(value)
       value
@@ -138,8 +138,7 @@ module OctridevGithub
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[message id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A message indicating the result of the deletion operation
@@ -174,8 +173,7 @@ module OctridevGithub
       consumed_amount: 'consumed_amount'
     }.freeze
     REQUIRED_FIELDS = %i[id budget_amount consumed_amount].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The unique identifier of the effective budget.
@@ -206,6 +204,7 @@ module OctridevGithub
 
   class GetAllBudgets
     include ::Enumerable
+
     FIELDS = {
       budgets: 'budgets',
       user: 'user',
@@ -274,8 +273,7 @@ module OctridevGithub
       alert_recipients: 'alert_recipients'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether alerts are enabled for this budget. Present but
@@ -385,9 +383,9 @@ module OctridevGithub
     MULTI_USER_CUSTOMER = 'multi_user_customer'
     MULTI_USER_COST_CENTER = 'multi_user_cost_center'
     USER = 'user'
-    VALUES = [
-      'enterprise', 'organization', 'repository', 'cost_center', 'multi_user_customer',
-      'multi_user_cost_center', 'user'
+    VALUES = %w[
+      enterprise organization repository cost_center multi_user_customer
+      multi_user_cost_center user
     ].freeze
     def self.from_value(value)
       value
@@ -416,8 +414,7 @@ module OctridevGithub
       alert_recipients: 'alert_recipients'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether alerts are enabled for this budget. Ignored for
@@ -564,9 +561,9 @@ module OctridevGithub
     MULTI_USER_CUSTOMER = 'multi_user_customer'
     MULTI_USER_COST_CENTER = 'multi_user_cost_center'
     USER = 'user'
-    VALUES = [
-      'enterprise', 'organization', 'repository', 'cost_center', 'multi_user_customer',
-      'multi_user_cost_center', 'user'
+    VALUES = %w[
+      enterprise organization repository cost_center multi_user_customer
+      multi_user_cost_center user
     ].freeze
     def self.from_value(value)
       value

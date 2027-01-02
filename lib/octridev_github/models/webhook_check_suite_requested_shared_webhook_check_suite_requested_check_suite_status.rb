@@ -9,7 +9,7 @@ module OctridevGithub
     IN_PROGRESS = 'in_progress'
     COMPLETED = 'completed'
     QUEUED = 'queued'
-    VALUES = ['requested', 'in_progress', 'completed', 'queued'].freeze
+    VALUES = %w[requested in_progress completed queued].freeze
     def self.from_value(value)
       value
     end

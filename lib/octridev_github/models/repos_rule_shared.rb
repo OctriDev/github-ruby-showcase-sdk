@@ -11,8 +11,7 @@ module OctridevGithub
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[id name].freeze
 
     # @return [String] The type of rule source.
@@ -183,7 +182,7 @@ module OctridevGithub
     PASS = 'pass'
     FAIL = 'fail'
     BYPASS = 'bypass'
-    VALUES = ['pass', 'fail', 'bypass'].freeze
+    VALUES = %w[pass fail bypass].freeze
     def self.from_value(value)
       value
     end
@@ -193,7 +192,7 @@ module OctridevGithub
     PASS = 'pass'
     FAIL = 'fail'
     BYPASS = 'bypass'
-    VALUES = ['pass', 'fail', 'bypass'].freeze
+    VALUES = %w[pass fail bypass].freeze
     def self.from_value(value)
       value
     end
@@ -212,7 +211,7 @@ module OctridevGithub
   module RuleSuiteRuleEvaluationsItemResult
     PASS = 'pass'
     FAIL = 'fail'
-    VALUES = ['pass', 'fail'].freeze
+    VALUES = %w[pass fail].freeze
     def self.from_value(value)
       value
     end
@@ -226,8 +225,7 @@ module OctridevGithub
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The unique identifier of the user.
@@ -263,8 +261,7 @@ module OctridevGithub
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The unique identifier of the user.
@@ -341,8 +338,7 @@ module OctridevGithub
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The unique identifier of the user.
@@ -492,6 +488,7 @@ module OctridevGithub
   # Metadata for a pull request rule evaluation result.
   class RuleSuitePullRequest
     include RuleSuiteRuleEvaluationsItemMetadata
+
     FIELDS = {
       pull_request: 'pull_request',
       rule_type: 'rule_type'
@@ -552,8 +549,7 @@ module OctridevGithub
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The unique identifier of the GitHub App.
@@ -630,6 +626,7 @@ module OctridevGithub
   # Metadata for a required status checks rule evaluation result.
   class RuleSuiteRequiredStatusChecks
     include RuleSuiteRuleEvaluationsItemMetadata
+
     FIELDS = {
       checks: 'checks',
       rule_type: 'rule_type'

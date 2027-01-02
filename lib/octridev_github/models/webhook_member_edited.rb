@@ -9,8 +9,7 @@ module OctridevGithub
       from: 'from'
     }.freeze
     REQUIRED_FIELDS = %i[from].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The previous permissions of the collaborator if the action
@@ -41,8 +40,7 @@ module OctridevGithub
       to: 'to'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[from to].freeze
 
     attr_reader :from, :to

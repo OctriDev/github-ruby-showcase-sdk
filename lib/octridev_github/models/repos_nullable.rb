@@ -13,8 +13,7 @@ module OctridevGithub
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = %i[url key name html_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[html_url].freeze
 
     attr_reader :url, :key, :name, :html_url
@@ -46,8 +45,7 @@ module OctridevGithub
       admin: 'admin'
     }.freeze
     REQUIRED_FIELDS = %i[pull push admin].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :pull, :triage, :push, :maintain, :admin
@@ -109,10 +107,29 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email name gravatar_id].freeze
 
-    attr_reader :login, :id, :email, :name, :node_id, :avatar_url, :gravatar_id, :url, :html_url,
-                :followers_url, :following_url, :gists_url, :starred_url, :subscriptions_url,
-                :organizations_url, :repos_url, :events_url, :received_events_url, :type, :site_admin,
-                :permissions, :role_name, :user_view_type
+    attr_reader :login,
+                :id,
+                :email,
+                :name,
+                :node_id,
+                :avatar_url,
+                :gravatar_id,
+                :url,
+                :html_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :starred_url,
+                :subscriptions_url,
+                :organizations_url,
+                :repos_url,
+                :events_url,
+                :received_events_url,
+                :type,
+                :site_admin,
+                :permissions,
+                :role_name,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -138,8 +155,7 @@ module OctridevGithub
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = %i[url html_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :url, :html_url

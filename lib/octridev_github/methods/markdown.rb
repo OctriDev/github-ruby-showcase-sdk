@@ -51,7 +51,7 @@ module OctridevGithub
       module MarkdownRenderMode
         MARKDOWN = 'markdown'
         GFM = 'gfm'
-        VALUES = ['markdown', 'gfm'].freeze
+        VALUES = %w[markdown gfm].freeze
         def self.from_value(value)
           value
         end

@@ -12,8 +12,7 @@ module OctridevGithub
       sha256_ed25519: 'SHA256_ED25519'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :sha256_rsa, :sha256_dsa, :sha256_ecdsa, :sha256_ed25519
@@ -42,8 +41,7 @@ module OctridevGithub
       wildcard_domains: 'wildcard_domains'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :full_domains, :wildcard_domains
@@ -72,8 +70,7 @@ module OctridevGithub
       services: 'services'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :trust_domain, :services
@@ -118,7 +115,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :website, :codespaces, :copilot, :packages, :storage, :actions, :actions_inbound,
+    attr_reader :website,
+                :codespaces,
+                :copilot,
+                :packages,
+                :storage,
+                :actions,
+                :actions_inbound,
                 :artifact_attestations
 
     def initialize(**attributes)
@@ -172,9 +175,24 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :verifiable_password_authentication, :ssh_key_fingerprints, :ssh_keys, :hooks,
-                :github_enterprise_importer, :web, :api, :git, :packages, :pages, :importer, :actions,
-                :actions_macos, :codespaces, :dependabot, :copilot, :commit_signing_keys, :domains
+    attr_reader :verifiable_password_authentication,
+                :ssh_key_fingerprints,
+                :ssh_keys,
+                :hooks,
+                :github_enterprise_importer,
+                :web,
+                :api,
+                :git,
+                :packages,
+                :pages,
+                :importer,
+                :actions,
+                :actions_macos,
+                :codespaces,
+                :dependabot,
+                :copilot,
+                :commit_signing_keys,
+                :domains
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -238,18 +256,42 @@ module OctridevGithub
       rate_limit_url repository_url repository_search_url current_user_repositories_url starred_url
       starred_gists_url user_url user_organizations_url user_repositories_url user_search_url
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :current_user_url, :current_user_authorizations_html_url, :authorizations_url,
-                :code_search_url, :commit_search_url, :emails_url, :emojis_url, :events_url,
-                :feeds_url, :followers_url, :following_url, :gists_url, :hub_url, :issue_search_url,
-                :issues_url, :keys_url, :label_search_url, :notifications_url, :organization_url,
-                :organization_repositories_url, :organization_teams_url, :public_gists_url,
-                :rate_limit_url, :repository_url, :repository_search_url,
-                :current_user_repositories_url, :starred_url, :starred_gists_url, :topic_search_url,
-                :user_url, :user_organizations_url, :user_repositories_url, :user_search_url
+    attr_reader :current_user_url,
+                :current_user_authorizations_html_url,
+                :authorizations_url,
+                :code_search_url,
+                :commit_search_url,
+                :emails_url,
+                :emojis_url,
+                :events_url,
+                :feeds_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :hub_url,
+                :issue_search_url,
+                :issues_url,
+                :keys_url,
+                :label_search_url,
+                :notifications_url,
+                :organization_url,
+                :organization_repositories_url,
+                :organization_teams_url,
+                :public_gists_url,
+                :rate_limit_url,
+                :repository_url,
+                :repository_search_url,
+                :current_user_repositories_url,
+                :starred_url,
+                :starred_gists_url,
+                :topic_search_url,
+                :user_url,
+                :user_organizations_url,
+                :user_repositories_url,
+                :user_search_url
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)

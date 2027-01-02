@@ -35,6 +35,7 @@ module OctridevGithub
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -95,6 +96,7 @@ module OctridevGithub
   class RepositoryRuleBranchNamePattern
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -135,7 +137,7 @@ module OctridevGithub
     ENDS_WITH = 'ends_with'
     CONTAINS = 'contains'
     REGEX = 'regex'
-    VALUES = ['starts_with', 'ends_with', 'contains', 'regex'].freeze
+    VALUES = %w[starts_with ends_with contains regex].freeze
     def self.from_value(value)
       value
     end
@@ -161,8 +163,7 @@ module OctridevGithub
       minimum_coverage: 'minimum_coverage'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] The maximum percentage points that line coverage may drop
@@ -197,6 +198,7 @@ module OctridevGithub
   # associated with a coverage upload a required status check.
   class RepositoryRuleCodeCoverage
     include RepositoryRule
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -286,6 +288,7 @@ module OctridevGithub
   # pull request before the changes can be merged.
   class RepositoryRuleCodeQuality
     include RepositoryRule
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -326,7 +329,7 @@ module OctridevGithub
     WARNINGS = 'warnings'
     NOTES = 'notes'
     ALL = 'all'
-    VALUES = ['errors', 'warnings', 'notes', 'all'].freeze
+    VALUES = %w[errors warnings notes all].freeze
     def self.from_value(value)
       value
     end
@@ -386,6 +389,7 @@ module OctridevGithub
   class RepositoryRuleCodeScanning
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -482,6 +486,7 @@ module OctridevGithub
   class RepositoryRuleCommitAuthorEmailPattern
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -522,7 +527,7 @@ module OctridevGithub
     ENDS_WITH = 'ends_with'
     CONTAINS = 'contains'
     REGEX = 'regex'
-    VALUES = ['starts_with', 'ends_with', 'contains', 'regex'].freeze
+    VALUES = %w[starts_with ends_with contains regex].freeze
     def self.from_value(value)
       value
     end
@@ -589,6 +594,7 @@ module OctridevGithub
   class RepositoryRuleCommitMessagePattern
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -629,7 +635,7 @@ module OctridevGithub
     ENDS_WITH = 'ends_with'
     CONTAINS = 'contains'
     REGEX = 'regex'
-    VALUES = ['starts_with', 'ends_with', 'contains', 'regex'].freeze
+    VALUES = %w[starts_with ends_with contains regex].freeze
     def self.from_value(value)
       value
     end

@@ -142,8 +142,7 @@ module OctridevGithub
       confirm_delete_url: 'confirm_delete_url'
     }.freeze
     REQUIRED_FIELDS = %i[next_analysis_url confirm_delete_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[next_analysis_url confirm_delete_url].freeze
 
     # @return [String] Next deletable analysis in chain, without last analysis

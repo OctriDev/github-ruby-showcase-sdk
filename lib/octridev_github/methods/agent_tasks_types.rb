@@ -12,8 +12,7 @@ module OctridevGithub
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The unique identifier of the user
@@ -43,8 +42,7 @@ module OctridevGithub
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The unique identifier of the user
@@ -74,8 +72,7 @@ module OctridevGithub
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The unique identifier of the user
@@ -105,8 +102,7 @@ module OctridevGithub
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The unique identifier of the repository
@@ -185,8 +181,7 @@ module OctridevGithub
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The custom agent's filename without the extension - for
@@ -330,6 +325,7 @@ module OctridevGithub
 
       class AgentTasksListTasksForRepoResponse
         include ::Enumerable
+
         FIELDS = {
           tasks: 'tasks',
           total_active_count: 'total_active_count',
@@ -385,8 +381,7 @@ module OctridevGithub
           head_ref: 'head_ref'
         }.freeze
         REQUIRED_FIELDS = %i[prompt].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The user's prompt for the agent
@@ -435,8 +430,7 @@ module OctridevGithub
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The unique identifier of the user
@@ -466,8 +460,7 @@ module OctridevGithub
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The unique identifier of the user
@@ -497,8 +490,7 @@ module OctridevGithub
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The unique identifier of the user
@@ -528,8 +520,7 @@ module OctridevGithub
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The unique identifier of the repository

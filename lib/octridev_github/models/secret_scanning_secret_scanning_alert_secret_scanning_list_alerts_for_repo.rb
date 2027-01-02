@@ -204,7 +204,7 @@ module OctridevGithub
     ACTIVE = 'active'
     INACTIVE = 'inactive'
     UNKNOWN = 'unknown'
-    VALUES = ['active', 'inactive', 'unknown'].freeze
+    VALUES = %w[active inactive unknown].freeze
     def self.from_value(value)
       value
     end
@@ -222,8 +222,7 @@ module OctridevGithub
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[key value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The metadata key.
@@ -252,6 +251,7 @@ module OctridevGithub
   module SecretScanningAlertMetadata
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| ::OctridevGithub::SecretScanningAlertMetadataItem.from_hash(item) }
     end
   end
@@ -261,7 +261,7 @@ module OctridevGithub
     WONT_FIX = 'wont_fix'
     REVOKED = 'revoked'
     USED_IN_TESTS = 'used_in_tests'
-    VALUES = ['false_positive', 'wont_fix', 'revoked', 'used_in_tests'].freeze
+    VALUES = %w[false_positive wont_fix revoked used_in_tests].freeze
     def self.from_value(value)
       value
     end
@@ -280,8 +280,8 @@ module OctridevGithub
     USED_IN_TESTS = 'used_in_tests'
     PATTERN_DELETED = 'pattern_deleted'
     PATTERN_EDITED = 'pattern_edited'
-    VALUES = [
-      'false_positive', 'wont_fix', 'revoked', 'used_in_tests', 'pattern_deleted', 'pattern_edited'
+    VALUES = %w[
+      false_positive wont_fix revoked used_in_tests pattern_deleted pattern_edited
     ].freeze
     def self.from_value(value)
       value
@@ -291,7 +291,7 @@ module OctridevGithub
   module SecretScanningAlertState
     OPEN = 'open'
     RESOLVED = 'resolved'
-    VALUES = ['open', 'resolved'].freeze
+    VALUES = %w[open resolved].freeze
     def self.from_value(value)
       value
     end
@@ -484,7 +484,7 @@ module OctridevGithub
   module SecretScanningAlertWebhookSecretCategory
     DEFAULT = 'default'
     GENERIC = 'generic'
-    VALUES = ['default', 'generic'].freeze
+    VALUES = %w[default generic].freeze
     def self.from_value(value)
       value
     end
@@ -494,7 +494,7 @@ module OctridevGithub
     ACTIVE = 'active'
     INACTIVE = 'inactive'
     UNKNOWN = 'unknown'
-    VALUES = ['active', 'inactive', 'unknown'].freeze
+    VALUES = %w[active inactive unknown].freeze
     def self.from_value(value)
       value
     end

@@ -55,7 +55,7 @@ module OctridevGithub
     GITHUB = 'github'
     PARTNER = 'partner'
     CUSTOM = 'custom'
-    VALUES = ['github', 'partner', 'custom'].freeze
+    VALUES = %w[github partner custom].freeze
     def self.from_value(value)
       value
     end
@@ -68,8 +68,7 @@ module OctridevGithub
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = %i[name email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the commit's author
@@ -102,8 +101,7 @@ module OctridevGithub
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = %i[name email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the commit's committer

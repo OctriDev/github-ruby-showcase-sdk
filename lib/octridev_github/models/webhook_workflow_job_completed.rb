@@ -44,9 +44,26 @@ module OctridevGithub
       runner_group_id runner_group_name runner_id runner_name head_branch workflow_name
     ].freeze
 
-    attr_reader :check_run_url, :completed_at, :conclusion, :head_sha, :html_url, :id, :labels, :name,
-                :node_id, :run_attempt, :run_id, :run_url, :runner_group_id, :runner_group_name,
-                :runner_id, :runner_name, :started_at, :status, :steps, :url
+    attr_reader :check_run_url,
+                :completed_at,
+                :conclusion,
+                :head_sha,
+                :html_url,
+                :id,
+                :labels,
+                :name,
+                :node_id,
+                :run_attempt,
+                :run_id,
+                :run_url,
+                :runner_group_id,
+                :runner_group_name,
+                :runner_id,
+                :runner_name,
+                :started_at,
+                :status,
+                :steps,
+                :url
     # @return [String] The time that the job created.
     attr_reader :created_at
     # @return [String] The name of the current branch.
@@ -172,8 +189,8 @@ module OctridevGithub
     ACTION_REQUIRED = 'action_required'
     NEUTRAL = 'neutral'
     TIMED_OUT = 'timed_out'
-    VALUES = [
-      'success', 'failure', 'skipped', 'cancelled', 'action_required', 'neutral', 'timed_out'
+    VALUES = %w[
+      success failure skipped cancelled action_required neutral timed_out
     ].freeze
     def self.from_value(value)
       value

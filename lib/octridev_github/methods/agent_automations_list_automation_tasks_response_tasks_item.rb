@@ -126,6 +126,7 @@ module OctridevGithub
       # A page of tasks created by an automation.
       class AgentAutomationsListAutomationTasksResponse
         include ::Enumerable
+
         FIELDS = {
           tasks: 'tasks'
         }.freeze

@@ -143,9 +143,10 @@ module OctridevGithub
             is_bypassed: is_bypassed
           ).merge(
             query_of_secret_scanning_list_alerts_for_repo_from_included_metadata(
-            included_metadata: included_metadata,
-            owner_email_hash: owner_email_hash
-          )),
+              included_metadata: included_metadata,
+              owner_email_hash: owner_email_hash
+            )
+          ),
           return_type: [::OctridevGithub::SecretScanningAlert],
           decoder: :json,
           operation_id: 'secret_scanning_list_alerts_for_repo',
@@ -293,6 +294,7 @@ module OctridevGithub
             )
             items = page || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -356,6 +358,7 @@ module OctridevGithub
             )
             items = page || []
             break if items.empty?
+
             y << SecretScanningListAlertsForRepoPage.new(data: page, items: items, has_more: true)
             page_number += 1
           end

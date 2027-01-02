@@ -308,8 +308,7 @@ module OctridevGithub
           status: 'status'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Can be `enabled` or `disabled`.
@@ -340,8 +339,7 @@ module OctridevGithub
           status: 'status'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Can be `enabled` or `disabled`.
@@ -372,8 +370,7 @@ module OctridevGithub
           status: 'status'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Can be `enabled` or `disabled`.
@@ -405,8 +402,7 @@ module OctridevGithub
           status: 'status'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Can be `enabled` or `disabled`.
@@ -438,8 +434,7 @@ module OctridevGithub
           status: 'status'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Can be `enabled` or `disabled`.
@@ -471,8 +466,7 @@ module OctridevGithub
           status: 'status'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Can be `enabled` or `disabled`.
@@ -503,8 +497,7 @@ module OctridevGithub
           status: 'status'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Can be `enabled` or `disabled`.
@@ -535,8 +528,7 @@ module OctridevGithub
           status: 'status'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Can be `enabled` or `disabled`.

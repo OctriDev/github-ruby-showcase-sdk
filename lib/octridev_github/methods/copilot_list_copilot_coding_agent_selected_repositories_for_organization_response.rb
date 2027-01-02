@@ -8,6 +8,7 @@ module OctridevGithub
     module Copilot
       class CopilotListCopilotCodingAgentSelectedRepositoriesForOrganizationResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           repositories: 'repositories'
@@ -50,8 +51,7 @@ module OctridevGithub
           selected_repository_ids: 'selected_repository_ids'
         }.freeze
         REQUIRED_FIELDS = %i[selected_repository_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] List of repository IDs to enable for Copilot
@@ -81,8 +81,7 @@ module OctridevGithub
           message: 'message'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :message
@@ -116,8 +115,7 @@ module OctridevGithub
         REQUIRED_FIELDS = %i[
           codeql copilot_code_review secret_scanning dependency_vulnerability_checks
         ].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether the CodeQL tool is enabled for the Copilot cloud
@@ -153,6 +151,7 @@ module OctridevGithub
 
       class CopilotGetCopilotCloudAgentConfigurationResponse
         include ::Enumerable
+
         FIELDS = {
           mcp_configuration: 'mcp_configuration',
           enabled_tools: 'enabled_tools',
@@ -231,7 +230,7 @@ module OctridevGithub
         ALL = 'all'
         SELECTED = 'selected'
         NONE = 'none'
-        VALUES = ['all', 'selected', 'none'].freeze
+        VALUES = %w[all selected none].freeze
         def self.from_value(value)
           value
         end
@@ -242,9 +241,9 @@ module OctridevGithub
         DISABLED_FOR_ALL_ORGS = 'disabled_for_all_orgs'
         ENABLED_FOR_SELECTED_ORGS = 'enabled_for_selected_orgs'
         CONFIGURED_BY_ORG_ADMINS = 'configured_by_org_admins'
-        VALUES = [
-          'enabled_for_all_orgs', 'disabled_for_all_orgs', 'enabled_for_selected_orgs',
-          'configured_by_org_admins'
+        VALUES = %w[
+          enabled_for_all_orgs disabled_for_all_orgs enabled_for_selected_orgs
+          configured_by_org_admins
         ].freeze
         def self.from_value(value)
           value
@@ -255,7 +254,7 @@ module OctridevGithub
         ALL = 'all'
         SELECTED = 'selected'
         NONE = 'none'
-        VALUES = ['all', 'selected', 'none'].freeze
+        VALUES = %w[all selected none].freeze
         def self.from_value(value)
           value
         end

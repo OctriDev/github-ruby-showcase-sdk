@@ -198,8 +198,7 @@ module OctridevGithub
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[id node_id type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :node_id, :type

@@ -56,7 +56,7 @@ module OctridevGithub
         MERGE = 'merge'
         SQUASH = 'squash'
         REBASE = 'rebase'
-        VALUES = ['merge', 'squash', 'rebase'].freeze
+        VALUES = %w[merge squash rebase].freeze
         def self.from_value(value)
           value
         end
@@ -74,7 +74,7 @@ module OctridevGithub
         LEFT = 'LEFT'
         RIGHT = 'RIGHT'
         SIDE = 'side'
-        VALUES = ['LEFT', 'RIGHT', 'side'].freeze
+        VALUES = %w[LEFT RIGHT side].freeze
         def self.from_value(value)
           value
         end
@@ -84,7 +84,7 @@ module OctridevGithub
         DEFAULT = 'default'
         DIRECT_MERGE = 'direct_merge'
         MERGE_QUEUE = 'merge_queue'
-        VALUES = ['default', 'direct_merge', 'merge_queue'].freeze
+        VALUES = %w[default direct_merge merge_queue].freeze
         def self.from_value(value)
           value
         end
@@ -93,7 +93,7 @@ module OctridevGithub
       module PullsCreateReviewCommentSide
         LEFT = 'LEFT'
         RIGHT = 'RIGHT'
-        VALUES = ['LEFT', 'RIGHT'].freeze
+        VALUES = %w[LEFT RIGHT].freeze
         def self.from_value(value)
           value
         end
@@ -102,7 +102,7 @@ module OctridevGithub
       module PullsUpdateState
         OPEN = 'open'
         CLOSED = 'closed'
-        VALUES = ['open', 'closed'].freeze
+        VALUES = %w[open closed].freeze
         def self.from_value(value)
           value
         end
@@ -112,7 +112,7 @@ module OctridevGithub
         MERGE = 'merge'
         SQUASH = 'squash'
         REBASE = 'rebase'
-        VALUES = ['merge', 'squash', 'rebase'].freeze
+        VALUES = %w[merge squash rebase].freeze
         def self.from_value(value)
           value
         end
@@ -121,7 +121,7 @@ module OctridevGithub
       module PullsCreateReviewCommentSubjectType
         LINE = 'line'
         FILE = 'file'
-        VALUES = ['line', 'file'].freeze
+        VALUES = %w[line file].freeze
         def self.from_value(value)
           value
         end
@@ -131,7 +131,7 @@ module OctridevGithub
         APPROVE = 'APPROVE'
         REQUEST_CHANGES = 'REQUEST_CHANGES'
         COMMENT = 'COMMENT'
-        VALUES = ['APPROVE', 'REQUEST_CHANGES', 'COMMENT'].freeze
+        VALUES = %w[APPROVE REQUEST_CHANGES COMMENT].freeze
         def self.from_value(value)
           value
         end
@@ -141,7 +141,7 @@ module OctridevGithub
         APPROVE = 'APPROVE'
         REQUEST_CHANGES = 'REQUEST_CHANGES'
         COMMENT = 'COMMENT'
-        VALUES = ['APPROVE', 'REQUEST_CHANGES', 'COMMENT'].freeze
+        VALUES = %w[APPROVE REQUEST_CHANGES COMMENT].freeze
         def self.from_value(value)
           value
         end

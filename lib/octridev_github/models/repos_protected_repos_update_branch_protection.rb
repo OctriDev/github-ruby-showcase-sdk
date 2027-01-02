@@ -108,8 +108,11 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :url, :dismiss_stale_reviews, :require_code_owner_reviews,
-                :required_approving_review_count, :dismissal_restrictions,
+    attr_reader :url,
+                :dismiss_stale_reviews,
+                :require_code_owner_reviews,
+                :required_approving_review_count,
+                :dismissal_restrictions,
                 :bypass_pull_request_allowances
     # @return [Boolean] Whether the most recent push must be approved by someone
     #   other than the person who pushed it.
@@ -139,8 +142,7 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = %i[url enabled].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :url, :enabled
@@ -169,8 +171,7 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = %i[url enabled].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :url, :enabled
@@ -198,8 +199,7 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = %i[enabled].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :enabled
@@ -227,8 +227,7 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = %i[enabled].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :enabled
@@ -256,8 +255,7 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = %i[enabled].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :enabled
@@ -285,8 +283,7 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :enabled
@@ -314,8 +311,7 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = %i[enabled].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :enabled
@@ -345,8 +341,7 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :enabled
@@ -376,8 +371,7 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :enabled
@@ -458,9 +452,15 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :url, :required_pull_request_reviews, :required_signatures, :enforce_admins,
-                :required_linear_history, :allow_force_pushes, :allow_deletions,
-                :required_conversation_resolution, :block_creations
+    attr_reader :url,
+                :required_pull_request_reviews,
+                :required_signatures,
+                :enforce_admins,
+                :required_linear_history,
+                :allow_force_pushes,
+                :allow_deletions,
+                :required_conversation_resolution,
+                :block_creations
     # @return [StatusCheckPolicy] Status Check Policy
     attr_reader :required_status_checks
     # @return [BranchRestrictionPolicy] Branch Restriction Policy
@@ -498,8 +498,7 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = %i[url enabled].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :url, :enabled
@@ -644,7 +643,10 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :url, :dismissal_restrictions, :dismiss_stale_reviews, :require_code_owner_reviews,
+    attr_reader :url,
+                :dismissal_restrictions,
+                :dismiss_stale_reviews,
+                :require_code_owner_reviews,
                 :required_approving_review_count
     # @return [ProtectedBranchPullRequestReviewBypassPullRequestAllowances] Allow
     #   specific users, teams, or apps to bypass pull request requirements.

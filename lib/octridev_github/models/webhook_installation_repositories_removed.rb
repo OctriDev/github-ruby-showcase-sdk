@@ -13,8 +13,7 @@ module OctridevGithub
       private: 'private'
     }.freeze
     REQUIRED_FIELDS = %i[full_name id name node_id private].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :full_name, :node_id

@@ -48,8 +48,7 @@ module OctridevGithub
           values: 'values'
         }.freeze
         REQUIRED_FIELDS = %i[property_name values].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the custom property to filter by.
@@ -125,8 +124,7 @@ module OctridevGithub
           values: 'values'
         }.freeze
         REQUIRED_FIELDS = %i[property_name values].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the custom property to filter by.
@@ -198,6 +196,7 @@ module OctridevGithub
 
       class CopilotListCopilotSeatsResponse
         include ::Enumerable
+
         FIELDS = {
           total_seats: 'total_seats',
           seats: 'seats'
@@ -243,8 +242,7 @@ module OctridevGithub
           selected_teams: 'selected_teams'
         }.freeze
         REQUIRED_FIELDS = %i[selected_teams].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] List of team names within the organization to
@@ -275,8 +273,7 @@ module OctridevGithub
           seats_created: 'seats_created'
         }.freeze
         REQUIRED_FIELDS = %i[seats_created].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :seats_created
@@ -304,8 +301,7 @@ module OctridevGithub
           selected_teams: 'selected_teams'
         }.freeze
         REQUIRED_FIELDS = %i[selected_teams].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The names of teams from which to revoke access to
@@ -337,8 +333,7 @@ module OctridevGithub
           seats_cancelled: 'seats_cancelled'
         }.freeze
         REQUIRED_FIELDS = %i[seats_cancelled].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :seats_cancelled
@@ -366,8 +361,7 @@ module OctridevGithub
           selected_usernames: 'selected_usernames'
         }.freeze
         REQUIRED_FIELDS = %i[selected_usernames].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The usernames of the organization members to be
@@ -398,8 +392,7 @@ module OctridevGithub
           seats_created: 'seats_created'
         }.freeze
         REQUIRED_FIELDS = %i[seats_created].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :seats_created
@@ -427,8 +420,7 @@ module OctridevGithub
           selected_usernames: 'selected_usernames'
         }.freeze
         REQUIRED_FIELDS = %i[selected_usernames].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The usernames of the organization members for
@@ -460,8 +452,7 @@ module OctridevGithub
           seats_cancelled: 'seats_cancelled'
         }.freeze
         REQUIRED_FIELDS = %i[seats_cancelled].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :seats_cancelled

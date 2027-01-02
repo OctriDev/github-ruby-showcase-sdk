@@ -9,8 +9,7 @@ module OctridevGithub
       from: 'from'
     }.freeze
     REQUIRED_FIELDS = %i[from].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[from].freeze
 
     attr_reader :from
@@ -38,8 +37,7 @@ module OctridevGithub
       from: 'from'
     }.freeze
     REQUIRED_FIELDS = %i[from].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :from
@@ -67,8 +65,7 @@ module OctridevGithub
       from: 'from'
     }.freeze
     REQUIRED_FIELDS = %i[from].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[from].freeze
 
     attr_reader :from
@@ -96,8 +93,7 @@ module OctridevGithub
       from: 'from'
     }.freeze
     REQUIRED_FIELDS = %i[from].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[from].freeze
 
     attr_reader :from
@@ -189,8 +185,7 @@ module OctridevGithub
       from: 'from'
     }.freeze
     REQUIRED_FIELDS = %i[from].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[from].freeze
 
     attr_reader :from
@@ -250,8 +245,7 @@ module OctridevGithub
       from: 'from'
     }.freeze
     REQUIRED_FIELDS = %i[from].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[from].freeze
 
     attr_reader :from
@@ -279,8 +273,7 @@ module OctridevGithub
       from: 'from'
     }.freeze
     REQUIRED_FIELDS = %i[from].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :from
@@ -388,11 +381,17 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :admin_enforced, :authorized_actor_names, :authorized_actors_only,
-                :authorized_dismissal_actors_only, :linear_history_requirement_enforcement_level,
-                :lock_branch_enforcement_level, :lock_allows_fork_sync,
-                :pull_request_reviews_enforcement_level, :require_last_push_approval,
-                :required_status_checks, :required_status_checks_enforcement_level
+    attr_reader :admin_enforced,
+                :authorized_actor_names,
+                :authorized_actors_only,
+                :authorized_dismissal_actors_only,
+                :linear_history_requirement_enforcement_level,
+                :lock_branch_enforcement_level,
+                :lock_allows_fork_sync,
+                :pull_request_reviews_enforcement_level,
+                :require_last_push_approval,
+                :required_status_checks,
+                :required_status_checks_enforcement_level
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -513,7 +512,7 @@ module OctridevGithub
     OFF = 'off'
     NON_ADMINS = 'non_admins'
     EVERYONE = 'everyone'
-    VALUES = ['off', 'non_admins', 'everyone'].freeze
+    VALUES = %w[off non_admins everyone].freeze
     def self.from_value(value)
       value
     end
@@ -523,7 +522,7 @@ module OctridevGithub
     OFF = 'off'
     NON_ADMINS = 'non_admins'
     EVERYONE = 'everyone'
-    VALUES = ['off', 'non_admins', 'everyone'].freeze
+    VALUES = %w[off non_admins everyone].freeze
     def self.from_value(value)
       value
     end
@@ -533,7 +532,7 @@ module OctridevGithub
     OFF = 'off'
     NON_ADMINS = 'non_admins'
     EVERYONE = 'everyone'
-    VALUES = ['off', 'non_admins', 'everyone'].freeze
+    VALUES = %w[off non_admins everyone].freeze
     def self.from_value(value)
       value
     end
@@ -543,7 +542,7 @@ module OctridevGithub
     OFF = 'off'
     NON_ADMINS = 'non_admins'
     EVERYONE = 'everyone'
-    VALUES = ['off', 'non_admins', 'everyone'].freeze
+    VALUES = %w[off non_admins everyone].freeze
     def self.from_value(value)
       value
     end

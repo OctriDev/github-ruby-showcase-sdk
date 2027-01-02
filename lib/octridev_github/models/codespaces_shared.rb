@@ -14,8 +14,7 @@ module OctridevGithub
       ref: 'ref'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of commits the local repository is ahead of the
@@ -55,8 +54,7 @@ module OctridevGithub
       allowed_port_privacy_settings: 'allowed_port_privacy_settings'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[allowed_port_privacy_settings].freeze
 
     # @return [Array_of_String] The privacy settings a user can select from when
@@ -250,7 +248,7 @@ module OctridevGithub
     SOUTH_EAST_ASIA = 'SouthEastAsia'
     WEST_EUROPE = 'WestEurope'
     WEST_US2 = 'WestUs2'
-    VALUES = ['EastUs', 'SouthEastAsia', 'WestEurope', 'WestUs2'].freeze
+    VALUES = %w[EastUs SouthEastAsia WestEurope WestUs2].freeze
     def self.from_value(value)
       value
     end
@@ -274,10 +272,10 @@ module OctridevGithub
     EXPORTING = 'Exporting'
     UPDATING = 'Updating'
     REBUILDING = 'Rebuilding'
-    VALUES = [
-      'Unknown', 'Created', 'Queued', 'Provisioning', 'Available', 'Awaiting', 'Unavailable',
-      'Deleted', 'Moved', 'Shutdown', 'Archived', 'Starting', 'ShuttingDown', 'Failed', 'Exporting',
-      'Updating', 'Rebuilding'
+    VALUES = %w[
+      Unknown Created Queued Provisioning Available Awaiting Unavailable
+      Deleted Moved Shutdown Archived Starting ShuttingDown Failed Exporting
+      Updating Rebuilding
     ].freeze
     def self.from_value(value)
       value
@@ -400,7 +398,7 @@ module OctridevGithub
     NONE = 'none'
     READY = 'ready'
     IN_PROGRESS = 'in_progress'
-    VALUES = ['none', 'ready', 'in_progress'].freeze
+    VALUES = %w[none ready in_progress].freeze
     def self.from_value(value)
       value
     end
@@ -462,7 +460,7 @@ module OctridevGithub
     ALL = 'all'
     PRIVATE = 'private'
     SELECTED = 'selected'
-    VALUES = ['all', 'private', 'selected'].freeze
+    VALUES = %w[all private selected].freeze
     def self.from_value(value)
       value
     end
@@ -474,8 +472,7 @@ module OctridevGithub
       accepted: 'accepted'
     }.freeze
     REQUIRED_FIELDS = %i[accepted].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether the user has accepted the permissions defined by
@@ -511,8 +508,7 @@ module OctridevGithub
       created_at: 'created_at'
     }.freeze
     REQUIRED_FIELDS = %i[key_id key].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :url, :title, :created_at
@@ -595,7 +591,7 @@ module OctridevGithub
     ALL = 'all'
     PRIVATE = 'private'
     SELECTED = 'selected'
-    VALUES = ['all', 'private', 'selected'].freeze
+    VALUES = %w[all private selected].freeze
     def self.from_value(value)
       value
     end
@@ -608,8 +604,7 @@ module OctridevGithub
       key: 'key'
     }.freeze
     REQUIRED_FIELDS = %i[key_id key].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The identifier for the key.
@@ -645,8 +640,7 @@ module OctridevGithub
       ref: 'ref'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of commits the local repository is ahead of the

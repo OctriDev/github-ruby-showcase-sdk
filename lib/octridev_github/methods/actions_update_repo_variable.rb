@@ -12,8 +12,7 @@ module OctridevGithub
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the variable.
@@ -41,6 +40,7 @@ module OctridevGithub
 
       class ActionsListRepoWorkflowsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           workflows: 'workflows'
@@ -85,8 +85,7 @@ module OctridevGithub
           return_run_details: 'return_run_details'
         }.freeze
         REQUIRED_FIELDS = %i[ref].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The git reference for the workflow. The reference can be a
@@ -120,6 +119,7 @@ module OctridevGithub
 
       class ActionsListWorkflowRunsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           workflow_runs: 'workflow_runs'
@@ -159,6 +159,7 @@ module OctridevGithub
 
       class ActionsListEnvironmentSecretsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           secrets: 'secrets'
@@ -202,8 +203,7 @@ module OctridevGithub
           key_id: 'key_id'
         }.freeze
         REQUIRED_FIELDS = %i[encrypted_value key_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Value for your secret, encrypted with LibSodium using the
@@ -232,6 +232,7 @@ module OctridevGithub
 
       class ActionsListEnvironmentVariablesResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           variables: 'variables'
@@ -275,8 +276,7 @@ module OctridevGithub
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[name value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the variable.
@@ -308,8 +308,7 @@ module OctridevGithub
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the variable.
@@ -339,7 +338,7 @@ module OctridevGithub
         ALL = 'all'
         PRIVATE = 'private'
         SELECTED = 'selected'
-        VALUES = ['all', 'private', 'selected'].freeze
+        VALUES = %w[all private selected].freeze
         def self.from_value(value)
           value
         end
@@ -349,7 +348,7 @@ module OctridevGithub
         ALL = 'all'
         PRIVATE = 'private'
         SELECTED = 'selected'
-        VALUES = ['all', 'private', 'selected'].freeze
+        VALUES = %w[all private selected].freeze
         def self.from_value(value)
           value
         end
@@ -358,7 +357,7 @@ module OctridevGithub
       module ActionsReviewPendingDeploymentsForRunState
         APPROVED = 'approved'
         REJECTED = 'rejected'
-        VALUES = ['approved', 'rejected'].freeze
+        VALUES = %w[approved rejected].freeze
         def self.from_value(value)
           value
         end
@@ -368,7 +367,7 @@ module OctridevGithub
         SELECTED = 'selected'
         ALL = 'all'
         PRIVATE = 'private'
-        VALUES = ['selected', 'all', 'private'].freeze
+        VALUES = %w[selected all private].freeze
         def self.from_value(value)
           value
         end
@@ -378,7 +377,7 @@ module OctridevGithub
         GITHUB = 'github'
         PARTNER = 'partner'
         CUSTOM = 'custom'
-        VALUES = ['github', 'partner', 'custom'].freeze
+        VALUES = %w[github partner custom].freeze
         def self.from_value(value)
           value
         end
@@ -388,7 +387,7 @@ module OctridevGithub
         GITHUB = 'github'
         PARTNER = 'partner'
         CUSTOM = 'custom'
-        VALUES = ['github', 'partner', 'custom'].freeze
+        VALUES = %w[github partner custom].freeze
         def self.from_value(value)
           value
         end
@@ -398,7 +397,7 @@ module OctridevGithub
         ALL = 'all'
         SELECTED = 'selected'
         NONE = 'none'
-        VALUES = ['all', 'selected', 'none'].freeze
+        VALUES = %w[all selected none].freeze
         def self.from_value(value)
           value
         end
@@ -408,7 +407,7 @@ module OctridevGithub
         ALL = 'all'
         PRIVATE = 'private'
         SELECTED = 'selected'
-        VALUES = ['all', 'private', 'selected'].freeze
+        VALUES = %w[all private selected].freeze
         def self.from_value(value)
           value
         end
@@ -418,7 +417,7 @@ module OctridevGithub
         SELECTED = 'selected'
         ALL = 'all'
         PRIVATE = 'private'
-        VALUES = ['selected', 'all', 'private'].freeze
+        VALUES = %w[selected all private].freeze
         def self.from_value(value)
           value
         end

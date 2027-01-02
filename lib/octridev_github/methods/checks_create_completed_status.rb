@@ -29,9 +29,9 @@ module OctridevGithub
         SKIPPED = 'skipped'
         STALE = 'stale'
         TIMED_OUT = 'timed_out'
-        VALUES = [
-          'action_required', 'cancelled', 'failure', 'neutral', 'success', 'skipped', 'stale',
-          'timed_out'
+        VALUES = %w[
+          action_required cancelled failure neutral success skipped stale
+          timed_out
         ].freeze
         def self.from_value(value)
           value

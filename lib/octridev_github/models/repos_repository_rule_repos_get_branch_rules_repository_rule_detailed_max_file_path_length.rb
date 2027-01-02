@@ -185,6 +185,7 @@ module OctridevGithub
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -201,8 +202,7 @@ module OctridevGithub
       restricted_file_extensions: 'restricted_file_extensions'
     }.freeze
     REQUIRED_FIELDS = %i[restricted_file_extensions].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] The file extensions that are restricted from being
@@ -232,6 +232,7 @@ module OctridevGithub
   class RepositoryRuleFileExtensionRestriction
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -286,8 +287,7 @@ module OctridevGithub
       restricted_file_paths: 'restricted_file_paths'
     }.freeze
     REQUIRED_FIELDS = %i[restricted_file_paths].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] The file paths that are restricted from being
@@ -318,6 +318,7 @@ module OctridevGithub
   class RepositoryRuleFilePathRestriction
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -371,6 +372,7 @@ module OctridevGithub
   # license policy.
   class RepositoryRuleLicenseComplianceScanning
     include RepositoryRule
+
     FIELDS = {
       type: 'type'
     }.freeze
@@ -421,8 +423,7 @@ module OctridevGithub
       max_file_path_length: 'max_file_path_length'
     }.freeze
     REQUIRED_FIELDS = %i[max_file_path_length].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The maximum amount of characters allowed in file paths.
@@ -451,6 +452,7 @@ module OctridevGithub
   class RepositoryRuleMaxFilePathLength
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -505,8 +507,7 @@ module OctridevGithub
       max_file_size: 'max_file_size'
     }.freeze
     REQUIRED_FIELDS = %i[max_file_size].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The maximum file size allowed in megabytes. This limit
@@ -536,6 +537,7 @@ module OctridevGithub
   class RepositoryRuleMaxFileSize
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -658,6 +660,7 @@ module OctridevGithub
   # Merges must be performed via a merge queue.
   class RepositoryRuleMergeQueue
     include RepositoryRule
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -696,7 +699,7 @@ module OctridevGithub
   module RepositoryRuleMergeQueueParametersGroupingStrategy
     ALLGREEN = 'ALLGREEN'
     HEADGREEN = 'HEADGREEN'
-    VALUES = ['ALLGREEN', 'HEADGREEN'].freeze
+    VALUES = %w[ALLGREEN HEADGREEN].freeze
     def self.from_value(value)
       value
     end

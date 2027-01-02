@@ -110,7 +110,14 @@ module OctridevGithub
       performed_via_github_app
     ].freeze
 
-    attr_reader :id, :node_id, :url, :event, :commit_id, :commit_url, :created_at, :dismissed_review,
+    attr_reader :id,
+                :node_id,
+                :url,
+                :event,
+                :commit_id,
+                :commit_url,
+                :created_at,
+                :dismissed_review,
                 :lock_reason
     # @return [NullableSimpleUser] A GitHub user.
     attr_reader :actor
@@ -194,8 +201,7 @@ module OctridevGithub
       dismissal_commit_id: 'dismissal_commit_id'
     }.freeze
     REQUIRED_FIELDS = %i[state review_id dismissal_message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[dismissal_message dismissal_commit_id].freeze
 
     attr_reader :state, :review_id, :dismissal_message, :dismissal_commit_id
@@ -219,36 +225,34 @@ module OctridevGithub
   end
 
   module IssueEventForIssue
-    VARIANTS = (
-      [
-        -> { LabeledIssueEvent },
-        -> { UnlabeledIssueEvent },
-        -> { AssignedIssueEvent },
-        -> { UnassignedIssueEvent },
-        -> { MilestonedIssueEvent },
-        -> { DemilestonedIssueEvent },
-        -> { RenamedIssueEvent },
-        -> { ReviewRequestedIssueEvent },
-        -> { ReviewRequestRemovedIssueEvent },
-        -> { ReviewDismissedIssueEvent },
-        -> { LockedIssueEvent },
-        -> { AddedToProjectIssueEvent },
-        -> { MovedColumnInProjectIssueEvent },
-        -> { RemovedFromProjectIssueEvent },
-        -> { ConvertedNoteToIssueIssueEvent },
-        -> { IssueTypeAddedIssueEvent },
-        -> { IssueTypeRemovedIssueEvent },
-        -> { IssueTypeChangedIssueEvent },
-        -> { SubIssueAddedIssueEvent },
-        -> { SubIssueRemovedIssueEvent },
-        -> { ParentIssueAddedIssueEvent },
-        -> { ParentIssueRemovedIssueEvent },
-        -> { BlockedByAddedIssueEvent },
-        -> { BlockedByRemovedIssueEvent },
-        -> { BlockingAddedIssueEvent },
-        -> { BlockingRemovedIssueEvent }
-      ]
-    ).freeze
+    VARIANTS = [
+      -> { LabeledIssueEvent },
+      -> { UnlabeledIssueEvent },
+      -> { AssignedIssueEvent },
+      -> { UnassignedIssueEvent },
+      -> { MilestonedIssueEvent },
+      -> { DemilestonedIssueEvent },
+      -> { RenamedIssueEvent },
+      -> { ReviewRequestedIssueEvent },
+      -> { ReviewRequestRemovedIssueEvent },
+      -> { ReviewDismissedIssueEvent },
+      -> { LockedIssueEvent },
+      -> { AddedToProjectIssueEvent },
+      -> { MovedColumnInProjectIssueEvent },
+      -> { RemovedFromProjectIssueEvent },
+      -> { ConvertedNoteToIssueIssueEvent },
+      -> { IssueTypeAddedIssueEvent },
+      -> { IssueTypeRemovedIssueEvent },
+      -> { IssueTypeChangedIssueEvent },
+      -> { SubIssueAddedIssueEvent },
+      -> { SubIssueRemovedIssueEvent },
+      -> { ParentIssueAddedIssueEvent },
+      -> { ParentIssueRemovedIssueEvent },
+      -> { BlockedByAddedIssueEvent },
+      -> { BlockedByRemovedIssueEvent },
+      -> { BlockingAddedIssueEvent },
+      -> { BlockingRemovedIssueEvent }
+    ].freeze
 
     def self.from_hash(hash)
       SdkModel.closest(VARIANTS.map(&:call), hash)
@@ -262,8 +266,7 @@ module OctridevGithub
       color: 'color'
     }.freeze
     REQUIRED_FIELDS = %i[name color].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[name color].freeze
 
     attr_reader :name, :color
@@ -292,8 +295,7 @@ module OctridevGithub
       title: 'title'
     }.freeze
     REQUIRED_FIELDS = %i[title].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :title
@@ -327,8 +329,7 @@ module OctridevGithub
       previous_column_name: 'previous_column_name'
     }.freeze
     REQUIRED_FIELDS = %i[url id project_url project_id column_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :url, :id, :project_url, :project_id, :column_name, :previous_column_name
@@ -358,8 +359,7 @@ module OctridevGithub
       to: 'to'
     }.freeze
     REQUIRED_FIELDS = %i[from to].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :from, :to
@@ -479,7 +479,7 @@ module OctridevGithub
     ADD_FIELD = 'add_field'
     ADD_ASSIGNEE = 'add_assignee'
     CLOSE_ISSUE = 'close_issue'
-    VALUES = ['set_type', 'add_label', 'add_field', 'add_assignee', 'close_issue'].freeze
+    VALUES = %w[set_type add_label add_field add_assignee close_issue].freeze
     def self.from_value(value)
       value
     end
@@ -489,7 +489,7 @@ module OctridevGithub
     LOW = 'LOW'
     MEDIUM = 'MEDIUM'
     HIGH = 'HIGH'
-    VALUES = ['LOW', 'MEDIUM', 'HIGH'].freeze
+    VALUES = %w[LOW MEDIUM HIGH].freeze
     def self.from_value(value)
       value
     end
@@ -502,7 +502,7 @@ module OctridevGithub
     DISMISSED = 'dismissed'
     REPLACED = 'replaced'
     INVALIDATED = 'invalidated'
-    VALUES = ['pending', 'applied', 'approved', 'dismissed', 'replaced', 'invalidated'].freeze
+    VALUES = %w[pending applied approved dismissed replaced invalidated].freeze
     def self.from_value(value)
       value
     end
@@ -512,6 +512,7 @@ module OctridevGithub
   class IssueTypeAddedIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -584,6 +585,7 @@ module OctridevGithub
   class IssueTypeChangedIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',

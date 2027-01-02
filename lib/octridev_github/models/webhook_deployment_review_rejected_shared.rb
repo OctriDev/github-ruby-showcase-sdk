@@ -16,8 +16,7 @@ module OctridevGithub
       updated_at: 'updated_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[conclusion name].freeze
 
     attr_reader :conclusion, :created_at, :environment, :html_url, :id, :name, :status, :updated_at
@@ -73,10 +72,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -119,13 +136,28 @@ module OctridevGithub
       user_view_type: 'user_view_type'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :avatar_url, :events_url, :followers_url, :following_url, :gists_url, :gravatar_id,
-                :html_url, :id, :login, :node_id, :organizations_url, :received_events_url, :repos_url,
-                :site_admin, :starred_url, :subscriptions_url, :type, :url, :user_view_type
+    attr_reader :avatar_url,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -202,14 +234,52 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description].freeze
 
-    attr_reader :archive_url, :assignees_url, :blobs_url, :branches_url, :collaborators_url,
-                :comments_url, :commits_url, :compare_url, :contents_url, :contributors_url,
-                :deployments_url, :description, :downloads_url, :events_url, :fork, :forks_url,
-                :full_name, :git_commits_url, :git_refs_url, :git_tags_url, :hooks_url, :html_url, :id,
-                :issue_comment_url, :issue_events_url, :issues_url, :keys_url, :labels_url,
-                :languages_url, :merges_url, :milestones_url, :name, :node_id, :notifications_url,
-                :owner, :private, :pulls_url, :releases_url, :stargazers_url, :statuses_url,
-                :subscribers_url, :subscription_url, :tags_url, :teams_url, :trees_url, :url
+    attr_reader :archive_url,
+                :assignees_url,
+                :blobs_url,
+                :branches_url,
+                :collaborators_url,
+                :comments_url,
+                :commits_url,
+                :compare_url,
+                :contents_url,
+                :contributors_url,
+                :deployments_url,
+                :description,
+                :downloads_url,
+                :events_url,
+                :fork,
+                :forks_url,
+                :full_name,
+                :git_commits_url,
+                :git_refs_url,
+                :git_tags_url,
+                :hooks_url,
+                :html_url,
+                :id,
+                :issue_comment_url,
+                :issue_events_url,
+                :issues_url,
+                :keys_url,
+                :labels_url,
+                :languages_url,
+                :merges_url,
+                :milestones_url,
+                :name,
+                :node_id,
+                :notifications_url,
+                :owner,
+                :private,
+                :pulls_url,
+                :releases_url,
+                :stargazers_url,
+                :statuses_url,
+                :subscribers_url,
+                :subscription_url,
+                :tags_url,
+                :teams_url,
+                :trees_url,
+                :url
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -236,8 +306,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id name url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name, :url
@@ -301,8 +370,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id name url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name, :url
@@ -405,8 +473,7 @@ module OctridevGithub
       sha: 'sha'
     }.freeze
     REQUIRED_FIELDS = %i[path sha].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :path, :ref, :sha
@@ -452,13 +519,28 @@ module OctridevGithub
       user_view_type: 'user_view_type'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :avatar_url, :events_url, :followers_url, :following_url, :gists_url, :gravatar_id,
-                :html_url, :id, :login, :node_id, :organizations_url, :received_events_url, :repos_url,
-                :site_admin, :starred_url, :subscriptions_url, :type, :url, :user_view_type
+    attr_reader :avatar_url,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -535,14 +617,52 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description].freeze
 
-    attr_reader :archive_url, :assignees_url, :blobs_url, :branches_url, :collaborators_url,
-                :comments_url, :commits_url, :compare_url, :contents_url, :contributors_url,
-                :deployments_url, :description, :downloads_url, :events_url, :fork, :forks_url,
-                :full_name, :git_commits_url, :git_refs_url, :git_tags_url, :hooks_url, :html_url, :id,
-                :issue_comment_url, :issue_events_url, :issues_url, :keys_url, :labels_url,
-                :languages_url, :merges_url, :milestones_url, :name, :node_id, :notifications_url,
-                :owner, :private, :pulls_url, :releases_url, :stargazers_url, :statuses_url,
-                :subscribers_url, :subscription_url, :tags_url, :teams_url, :trees_url, :url
+    attr_reader :archive_url,
+                :assignees_url,
+                :blobs_url,
+                :branches_url,
+                :collaborators_url,
+                :comments_url,
+                :commits_url,
+                :compare_url,
+                :contents_url,
+                :contributors_url,
+                :deployments_url,
+                :description,
+                :downloads_url,
+                :events_url,
+                :fork,
+                :forks_url,
+                :full_name,
+                :git_commits_url,
+                :git_refs_url,
+                :git_tags_url,
+                :hooks_url,
+                :html_url,
+                :id,
+                :issue_comment_url,
+                :issue_events_url,
+                :issues_url,
+                :keys_url,
+                :labels_url,
+                :languages_url,
+                :merges_url,
+                :milestones_url,
+                :name,
+                :node_id,
+                :notifications_url,
+                :owner,
+                :private,
+                :pulls_url,
+                :releases_url,
+                :stargazers_url,
+                :statuses_url,
+                :subscribers_url,
+                :subscription_url,
+                :tags_url,
+                :teams_url,
+                :trees_url,
+                :url
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -595,10 +715,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)

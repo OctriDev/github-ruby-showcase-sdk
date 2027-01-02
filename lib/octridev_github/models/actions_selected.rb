@@ -6,14 +6,14 @@
 module OctridevGithub
   class SelectedActions
     include ::Enumerable
+
     FIELDS = {
       github_owned_allowed: 'github_owned_allowed',
       verified_allowed: 'verified_allowed',
       patterns_allowed: 'patterns_allowed'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether GitHub-owned actions are allowed. For example,

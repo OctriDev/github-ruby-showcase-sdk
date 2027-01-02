@@ -7,6 +7,7 @@ module OctridevGithub
   # Pull Request Simple
   class PullRequestSimple
     include ProjectsV2ItemSimpleContent
+
     FIELDS = {
       url: 'url',
       id: 'id',
@@ -102,11 +103,36 @@ module OctridevGithub
       stack
     ].freeze
 
-    attr_reader :url, :id, :node_id, :html_url, :diff_url, :patch_url, :issue_url, :commits_url,
-                :review_comments_url, :review_comment_url, :comments_url, :statuses_url, :number,
-                :state, :locked, :title, :body, :labels, :active_lock_reason, :created_at, :updated_at,
-                :closed_at, :merged_at, :merge_commit_sha, :assignees, :requested_reviewers,
-                :requested_teams, :head, :base, :links
+    attr_reader :url,
+                :id,
+                :node_id,
+                :html_url,
+                :diff_url,
+                :patch_url,
+                :issue_url,
+                :commits_url,
+                :review_comments_url,
+                :review_comment_url,
+                :comments_url,
+                :statuses_url,
+                :number,
+                :state,
+                :locked,
+                :title,
+                :body,
+                :labels,
+                :active_lock_reason,
+                :created_at,
+                :updated_at,
+                :closed_at,
+                :merged_at,
+                :merge_commit_sha,
+                :assignees,
+                :requested_reviewers,
+                :requested_teams,
+                :head,
+                :base,
+                :links
     # @return [NullableSimpleUser] A GitHub user.
     attr_reader :user
     # @return [NullableMilestone] A collection of related issues and pull
@@ -149,8 +175,7 @@ module OctridevGithub
       sha: 'sha'
     }.freeze
     REQUIRED_FIELDS = %i[ref sha].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The base ref of the stack this pull request belongs to.

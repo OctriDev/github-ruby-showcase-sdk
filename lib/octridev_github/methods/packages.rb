@@ -108,6 +108,7 @@ module OctridevGithub
             )
             items = page || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -137,6 +138,7 @@ module OctridevGithub
             )
             items = page || []
             break if items.empty?
+
             y << PackagesListPackagesForOrganizationPage.new(data: page, items: items, has_more: true)
             page_number += 1
           end
@@ -319,6 +321,7 @@ module OctridevGithub
             )
             items = page || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -346,6 +349,7 @@ module OctridevGithub
             )
             items = page || []
             break if items.empty?
+
             y << PackagesListPackagesForAuthenticatedUserPage.new(data: page, items: items, has_more: true)
             page_number += 1
           end
@@ -528,6 +532,7 @@ module OctridevGithub
             )
             items = page || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -557,6 +562,7 @@ module OctridevGithub
             )
             items = page || []
             break if items.empty?
+
             y << PackagesListPackagesForUserPage.new(data: page, items: items, has_more: true)
             page_number += 1
           end

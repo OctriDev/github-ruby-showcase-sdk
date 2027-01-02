@@ -10,8 +10,7 @@ module OctridevGithub
       app_id: 'app_id'
     }.freeze
     REQUIRED_FIELDS = %i[context app_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[app_id].freeze
 
     attr_reader :context, :app_id

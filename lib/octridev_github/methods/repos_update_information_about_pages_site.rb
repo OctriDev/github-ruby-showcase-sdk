@@ -67,8 +67,7 @@ module OctridevGithub
           oidc_token: 'oidc_token'
         }.freeze
         REQUIRED_FIELDS = %i[pages_build_version oidc_token].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Float] The ID of an artifact that contains the .zip or .tar of
@@ -111,8 +110,7 @@ module OctridevGithub
           enabled: 'enabled'
         }.freeze
         REQUIRED_FIELDS = %i[enabled].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether or not private vulnerability reporting is enabled
@@ -249,8 +247,7 @@ module OctridevGithub
           state: 'state'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :state
@@ -286,8 +283,7 @@ module OctridevGithub
           configuration_file_path: 'configuration_file_path'
         }.freeze
         REQUIRED_FIELDS = %i[tag_name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The tag name for the release. This can be an existing tag

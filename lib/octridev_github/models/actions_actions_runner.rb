@@ -42,6 +42,7 @@ module OctridevGithub
 
   class ActionsRunnerLabels
     include ::Enumerable
+
     FIELDS = {
       total_count: 'total_count',
       labels: 'labels'

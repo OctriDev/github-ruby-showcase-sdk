@@ -11,8 +11,7 @@ module OctridevGithub
           names: 'names'
         }.freeze
         REQUIRED_FIELDS = %i[names].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] An array of topics to add to the repository. Pass
@@ -46,8 +45,7 @@ module OctridevGithub
           team_ids: 'team_ids'
         }.freeze
         REQUIRED_FIELDS = %i[new_owner].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The username or organization name the repository will be
@@ -86,8 +84,7 @@ module OctridevGithub
           private: 'private'
         }.freeze
         REQUIRED_FIELDS = %i[name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The organization or person who will own the new repository.
@@ -257,7 +254,7 @@ module OctridevGithub
         PR_BODY = 'PR_BODY'
         PR_TITLE = 'PR_TITLE'
         BLANK = 'BLANK'
-        VALUES = ['PR_BODY', 'PR_TITLE', 'BLANK'].freeze
+        VALUES = %w[PR_BODY PR_TITLE BLANK].freeze
         def self.from_value(value)
           value
         end
@@ -267,7 +264,7 @@ module OctridevGithub
         PR_BODY = 'PR_BODY'
         PR_TITLE = 'PR_TITLE'
         BLANK = 'BLANK'
-        VALUES = ['PR_BODY', 'PR_TITLE', 'BLANK'].freeze
+        VALUES = %w[PR_BODY PR_TITLE BLANK].freeze
         def self.from_value(value)
           value
         end
@@ -277,7 +274,7 @@ module OctridevGithub
         BRANCH = 'branch'
         TAG = 'tag'
         PUSH = 'push'
-        VALUES = ['branch', 'tag', 'push'].freeze
+        VALUES = %w[branch tag push].freeze
         def self.from_value(value)
           value
         end
@@ -286,7 +283,7 @@ module OctridevGithub
       module ReposUpdateMergeCommitTitle
         PR_TITLE = 'PR_TITLE'
         MERGE_MESSAGE = 'MERGE_MESSAGE'
-        VALUES = ['PR_TITLE', 'MERGE_MESSAGE'].freeze
+        VALUES = %w[PR_TITLE MERGE_MESSAGE].freeze
         def self.from_value(value)
           value
         end
@@ -295,7 +292,7 @@ module OctridevGithub
       module ReposCreateInOrgSquashMergeCommitTitle
         PR_TITLE = 'PR_TITLE'
         COMMIT_OR_PR_TITLE = 'COMMIT_OR_PR_TITLE'
-        VALUES = ['PR_TITLE', 'COMMIT_OR_PR_TITLE'].freeze
+        VALUES = %w[PR_TITLE COMMIT_OR_PR_TITLE].freeze
         def self.from_value(value)
           value
         end
@@ -304,7 +301,7 @@ module OctridevGithub
       module ReposCreateInOrgMergeCommitTitle
         PR_TITLE = 'PR_TITLE'
         MERGE_MESSAGE = 'MERGE_MESSAGE'
-        VALUES = ['PR_TITLE', 'MERGE_MESSAGE'].freeze
+        VALUES = %w[PR_TITLE MERGE_MESSAGE].freeze
         def self.from_value(value)
           value
         end
@@ -314,7 +311,7 @@ module OctridevGithub
         PR_BODY = 'PR_BODY'
         COMMIT_MESSAGES = 'COMMIT_MESSAGES'
         BLANK = 'BLANK'
-        VALUES = ['PR_BODY', 'COMMIT_MESSAGES', 'BLANK'].freeze
+        VALUES = %w[PR_BODY COMMIT_MESSAGES BLANK].freeze
         def self.from_value(value)
           value
         end
@@ -324,7 +321,7 @@ module OctridevGithub
         BRANCH = 'branch'
         TAG = 'tag'
         PUSH = 'push'
-        VALUES = ['branch', 'tag', 'push'].freeze
+        VALUES = %w[branch tag push].freeze
         def self.from_value(value)
           value
         end
@@ -333,7 +330,7 @@ module OctridevGithub
       module ReposCreateInOrgVisibility
         PUBLIC = 'public'
         PRIVATE = 'private'
-        VALUES = ['public', 'private'].freeze
+        VALUES = %w[public private].freeze
         def self.from_value(value)
           value
         end
@@ -343,7 +340,7 @@ module OctridevGithub
         TRUE = 'true'
         FALSE = 'false'
         LEGACY = 'legacy'
-        VALUES = ['true', 'false', 'legacy'].freeze
+        VALUES = %w[true false legacy].freeze
         def self.from_value(value)
           value
         end
@@ -352,7 +349,7 @@ module OctridevGithub
       module ReposUpdateSecurityAndAnalysisSecretScanningDelegatedBypassOptionsReviewersItemReviewerType
         TEAM = 'TEAM'
         ROLE = 'ROLE'
-        VALUES = ['TEAM', 'ROLE'].freeze
+        VALUES = %w[TEAM ROLE].freeze
         def self.from_value(value)
           value
         end
@@ -361,7 +358,7 @@ module OctridevGithub
       module ReposUpdatePullRequestCreationPolicy
         ALL = 'all'
         COLLABORATORS_ONLY = 'collaborators_only'
-        VALUES = ['all', 'collaborators_only'].freeze
+        VALUES = %w[all collaborators_only].freeze
         def self.from_value(value)
           value
         end
@@ -371,7 +368,7 @@ module OctridevGithub
         PR_BODY = 'PR_BODY'
         PR_TITLE = 'PR_TITLE'
         BLANK = 'BLANK'
-        VALUES = ['PR_BODY', 'PR_TITLE', 'BLANK'].freeze
+        VALUES = %w[PR_BODY PR_TITLE BLANK].freeze
         def self.from_value(value)
           value
         end
@@ -380,7 +377,7 @@ module OctridevGithub
       module ReposUpdateSecurityAndAnalysisSecretScanningDelegatedBypassOptionsReviewersItemMode
         ALWAYS = 'ALWAYS'
         EXEMPT = 'EXEMPT'
-        VALUES = ['ALWAYS', 'EXEMPT'].freeze
+        VALUES = %w[ALWAYS EXEMPT].freeze
         def self.from_value(value)
           value
         end
@@ -389,7 +386,7 @@ module OctridevGithub
       module ReposCreateForAuthenticatedUserMergeCommitTitle
         PR_TITLE = 'PR_TITLE'
         MERGE_MESSAGE = 'MERGE_MESSAGE'
-        VALUES = ['PR_TITLE', 'MERGE_MESSAGE'].freeze
+        VALUES = %w[PR_TITLE MERGE_MESSAGE].freeze
         def self.from_value(value)
           value
         end
@@ -398,7 +395,7 @@ module OctridevGithub
       module ReposUpdateSquashMergeCommitTitle
         PR_TITLE = 'PR_TITLE'
         COMMIT_OR_PR_TITLE = 'COMMIT_OR_PR_TITLE'
-        VALUES = ['PR_TITLE', 'COMMIT_OR_PR_TITLE'].freeze
+        VALUES = %w[PR_TITLE COMMIT_OR_PR_TITLE].freeze
         def self.from_value(value)
           value
         end
@@ -409,7 +406,7 @@ module OctridevGithub
         TAG = 'tag'
         PUSH = 'push'
         REPOSITORY = 'repository'
-        VALUES = ['branch', 'tag', 'push', 'repository'].freeze
+        VALUES = %w[branch tag push repository].freeze
         def self.from_value(value)
           value
         end
@@ -429,7 +426,7 @@ module OctridevGithub
         FAILURE = 'failure'
         PENDING = 'pending'
         SUCCESS = 'success'
-        VALUES = ['error', 'failure', 'pending', 'success'].freeze
+        VALUES = %w[error failure pending success].freeze
         def self.from_value(value)
           value
         end
@@ -439,7 +436,7 @@ module OctridevGithub
         TRUE = 'true'
         FALSE = 'false'
         LEGACY = 'legacy'
-        VALUES = ['true', 'false', 'legacy'].freeze
+        VALUES = %w[true false legacy].freeze
         def self.from_value(value)
           value
         end
@@ -448,7 +445,7 @@ module OctridevGithub
       module ReposCreatePagesSiteBuildType
         LEGACY = 'legacy'
         WORKFLOW = 'workflow'
-        VALUES = ['legacy', 'workflow'].freeze
+        VALUES = %w[legacy workflow].freeze
         def self.from_value(value)
           value
         end
@@ -458,7 +455,7 @@ module OctridevGithub
         PR_BODY = 'PR_BODY'
         COMMIT_MESSAGES = 'COMMIT_MESSAGES'
         BLANK = 'BLANK'
-        VALUES = ['PR_BODY', 'COMMIT_MESSAGES', 'BLANK'].freeze
+        VALUES = %w[PR_BODY COMMIT_MESSAGES BLANK].freeze
         def self.from_value(value)
           value
         end
@@ -468,7 +465,7 @@ module OctridevGithub
         PR_BODY = 'PR_BODY'
         COMMIT_MESSAGES = 'COMMIT_MESSAGES'
         BLANK = 'BLANK'
-        VALUES = ['PR_BODY', 'COMMIT_MESSAGES', 'BLANK'].freeze
+        VALUES = %w[PR_BODY COMMIT_MESSAGES BLANK].freeze
         def self.from_value(value)
           value
         end
@@ -477,7 +474,7 @@ module OctridevGithub
       module ReposUpdateVisibility
         PUBLIC = 'public'
         PRIVATE = 'private'
-        VALUES = ['public', 'private'].freeze
+        VALUES = %w[public private].freeze
         def self.from_value(value)
           value
         end
@@ -489,7 +486,7 @@ module OctridevGithub
         MAINTAIN = 'maintain'
         TRIAGE = 'triage'
         ADMIN = 'admin'
-        VALUES = ['read', 'write', 'maintain', 'triage', 'admin'].freeze
+        VALUES = %w[read write maintain triage admin].freeze
         def self.from_value(value)
           value
         end
@@ -498,7 +495,7 @@ module OctridevGithub
       module ReposCreateForAuthenticatedUserSquashMergeCommitTitle
         PR_TITLE = 'PR_TITLE'
         COMMIT_OR_PR_TITLE = 'COMMIT_OR_PR_TITLE'
-        VALUES = ['PR_TITLE', 'COMMIT_OR_PR_TITLE'].freeze
+        VALUES = %w[PR_TITLE COMMIT_OR_PR_TITLE].freeze
         def self.from_value(value)
           value
         end
@@ -509,7 +506,7 @@ module OctridevGithub
         TAG = 'tag'
         PUSH = 'push'
         REPOSITORY = 'repository'
-        VALUES = ['branch', 'tag', 'push', 'repository'].freeze
+        VALUES = %w[branch tag push repository].freeze
         def self.from_value(value)
           value
         end
@@ -523,8 +520,8 @@ module OctridevGithub
         QUEUED = 'queued'
         PENDING = 'pending'
         SUCCESS = 'success'
-        VALUES = [
-          'error', 'failure', 'inactive', 'in_progress', 'queued', 'pending', 'success'
+        VALUES = %w[
+          error failure inactive in_progress queued pending success
         ].freeze
         def self.from_value(value)
           value
@@ -534,7 +531,7 @@ module OctridevGithub
       module ReposUpdateInformationAboutPagesSiteBuildType
         LEGACY = 'legacy'
         WORKFLOW = 'workflow'
-        VALUES = ['legacy', 'workflow'].freeze
+        VALUES = %w[legacy workflow].freeze
         def self.from_value(value)
           value
         end

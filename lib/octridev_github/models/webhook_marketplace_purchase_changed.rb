@@ -13,8 +13,7 @@ module OctridevGithub
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[id login node_id organization_billing_email type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[organization_billing_email].freeze
 
     attr_reader :id, :login, :node_id, :organization_billing_email, :type
@@ -60,8 +59,15 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[unit_name].freeze
 
-    attr_reader :bullets, :description, :has_free_trial, :id, :monthly_price_in_cents, :name,
-                :price_model, :unit_name, :yearly_price_in_cents
+    attr_reader :bullets,
+                :description,
+                :has_free_trial,
+                :id,
+                :monthly_price_in_cents,
+                :name,
+                :price_model,
+                :unit_name,
+                :yearly_price_in_cents
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -104,8 +110,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[free_trial_ends_on next_billing_date on_free_trial].freeze
 
-    attr_reader :account, :billing_cycle, :free_trial_ends_on, :next_billing_date, :on_free_trial,
-                :plan, :unit_count
+    attr_reader :account,
+                :billing_cycle,
+                :free_trial_ends_on,
+                :next_billing_date,
+                :on_free_trial,
+                :plan,
+                :unit_count
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -219,7 +230,7 @@ module OctridevGithub
     FREE = 'FREE'
     FLAT_RATE = 'FLAT_RATE'
     PER_UNIT = 'PER_UNIT'
-    VALUES = ['FREE', 'FLAT_RATE', 'PER_UNIT'].freeze
+    VALUES = %w[FREE FLAT_RATE PER_UNIT].freeze
     def self.from_value(value)
       value
     end

@@ -11,8 +11,7 @@ module OctridevGithub
           issue_id: 'issue_id'
         }.freeze
         REQUIRED_FIELDS = %i[issue_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The id of the issue to mark as related to the current
@@ -42,8 +41,7 @@ module OctridevGithub
           sub_issue_id: 'sub_issue_id'
         }.freeze
         REQUIRED_FIELDS = %i[sub_issue_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The id of the sub-issue to remove
@@ -73,8 +71,7 @@ module OctridevGithub
           replace_parent: 'replace_parent'
         }.freeze
         REQUIRED_FIELDS = %i[sub_issue_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The id of the sub-issue to add. The sub-issue must belong
@@ -109,8 +106,7 @@ module OctridevGithub
           before_id: 'before_id'
         }.freeze
         REQUIRED_FIELDS = %i[sub_issue_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The id of the sub-issue to reprioritize
@@ -147,8 +143,7 @@ module OctridevGithub
           description: 'description'
         }.freeze
         REQUIRED_FIELDS = %i[name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the label. Emoji can be added to label names,
@@ -189,8 +184,7 @@ module OctridevGithub
           archived: 'archived'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The new name of the label. Emoji can be added to label
@@ -320,7 +314,7 @@ module OctridevGithub
       module IssuesUpdateResponseSuggestionsIssueFieldValuesItemIgnoredReason
         ALREADY_APPLIED = 'already_applied'
         ISSUE_ALREADY_CLOSED = 'issue_already_closed'
-        VALUES = ['already_applied', 'issue_already_closed'].freeze
+        VALUES = %w[already_applied issue_already_closed].freeze
         def self.from_value(value)
           value
         end
@@ -330,7 +324,7 @@ module OctridevGithub
         LOW = 'low'
         MEDIUM = 'medium'
         HIGH = 'high'
-        VALUES = ['low', 'medium', 'high'].freeze
+        VALUES = %w[low medium high].freeze
         def self.from_value(value)
           value
         end
@@ -340,7 +334,7 @@ module OctridevGithub
         LOW = 'low'
         MEDIUM = 'medium'
         HIGH = 'high'
-        VALUES = ['low', 'medium', 'high'].freeze
+        VALUES = %w[low medium high].freeze
         def self.from_value(value)
           value
         end
@@ -349,7 +343,7 @@ module OctridevGithub
       module IssuesUpdateResponseSuggestionsAssigneesItemIgnoredReason
         ALREADY_APPLIED = 'already_applied'
         ISSUE_ALREADY_CLOSED = 'issue_already_closed'
-        VALUES = ['already_applied', 'issue_already_closed'].freeze
+        VALUES = %w[already_applied issue_already_closed].freeze
         def self.from_value(value)
           value
         end
@@ -359,7 +353,7 @@ module OctridevGithub
         LOW = 'low'
         MEDIUM = 'medium'
         HIGH = 'high'
-        VALUES = ['low', 'medium', 'high'].freeze
+        VALUES = %w[low medium high].freeze
         def self.from_value(value)
           value
         end
@@ -368,7 +362,7 @@ module OctridevGithub
       module IssuesUpdateMilestoneState
         OPEN = 'open'
         CLOSED = 'closed'
-        VALUES = ['open', 'closed'].freeze
+        VALUES = %w[open closed].freeze
         def self.from_value(value)
           value
         end
@@ -378,7 +372,7 @@ module OctridevGithub
         LOW = 'low'
         MEDIUM = 'medium'
         HIGH = 'high'
-        VALUES = ['low', 'medium', 'high'].freeze
+        VALUES = %w[low medium high].freeze
         def self.from_value(value)
           value
         end
@@ -399,7 +393,7 @@ module OctridevGithub
         LOW = 'low'
         MEDIUM = 'medium'
         HIGH = 'high'
-        VALUES = ['low', 'medium', 'high'].freeze
+        VALUES = %w[low medium high].freeze
         def self.from_value(value)
           value
         end
@@ -408,7 +402,7 @@ module OctridevGithub
       module IssuesUpdateResponseSuggestionsTypeItemIgnoredReason
         ALREADY_APPLIED = 'already_applied'
         ISSUE_ALREADY_CLOSED = 'issue_already_closed'
-        VALUES = ['already_applied', 'issue_already_closed'].freeze
+        VALUES = %w[already_applied issue_already_closed].freeze
         def self.from_value(value)
           value
         end
@@ -417,7 +411,7 @@ module OctridevGithub
       module IssuesUpdateResponseSuggestionsLabelsItemIgnoredReason
         ALREADY_APPLIED = 'already_applied'
         ISSUE_ALREADY_CLOSED = 'issue_already_closed'
-        VALUES = ['already_applied', 'issue_already_closed'].freeze
+        VALUES = %w[already_applied issue_already_closed].freeze
         def self.from_value(value)
           value
         end
@@ -427,7 +421,7 @@ module OctridevGithub
         LOW = 'low'
         MEDIUM = 'medium'
         HIGH = 'high'
-        VALUES = ['low', 'medium', 'high'].freeze
+        VALUES = %w[low medium high].freeze
         def self.from_value(value)
           value
         end
@@ -436,7 +430,7 @@ module OctridevGithub
       module IssuesCreateMilestoneState
         OPEN = 'open'
         CLOSED = 'closed'
-        VALUES = ['open', 'closed'].freeze
+        VALUES = %w[open closed].freeze
         def self.from_value(value)
           value
         end
@@ -445,7 +439,7 @@ module OctridevGithub
       module IssuesUpdateResponseSuggestionsStateItemIgnoredReason
         ALREADY_APPLIED = 'already_applied'
         ISSUE_ALREADY_CLOSED = 'issue_already_closed'
-        VALUES = ['already_applied', 'issue_already_closed'].freeze
+        VALUES = %w[already_applied issue_already_closed].freeze
         def self.from_value(value)
           value
         end
@@ -455,7 +449,7 @@ module OctridevGithub
         LOW = 'low'
         MEDIUM = 'medium'
         HIGH = 'high'
-        VALUES = ['low', 'medium', 'high'].freeze
+        VALUES = %w[low medium high].freeze
         def self.from_value(value)
           value
         end
@@ -464,7 +458,7 @@ module OctridevGithub
       module IssuesUpdateState
         OPEN = 'open'
         CLOSED = 'closed'
-        VALUES = ['open', 'closed'].freeze
+        VALUES = %w[open closed].freeze
         def self.from_value(value)
           value
         end
@@ -475,7 +469,7 @@ module OctridevGithub
         NOT_PLANNED = 'not_planned'
         DUPLICATE = 'duplicate'
         REOPENED = 'reopened'
-        VALUES = ['completed', 'not_planned', 'duplicate', 'reopened'].freeze
+        VALUES = %w[completed not_planned duplicate reopened].freeze
         def self.from_value(value)
           value
         end
@@ -485,7 +479,7 @@ module OctridevGithub
         LOW = 'low'
         MEDIUM = 'medium'
         HIGH = 'high'
-        VALUES = ['low', 'medium', 'high'].freeze
+        VALUES = %w[low medium high].freeze
         def self.from_value(value)
           value
         end

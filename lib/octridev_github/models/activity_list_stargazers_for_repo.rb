@@ -91,8 +91,7 @@ module OctridevGithub
       week: 'week'
     }.freeze
     REQUIRED_FIELDS = %i[days total week].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_Integer] The number of stars created on each day of the
@@ -166,8 +165,7 @@ module OctridevGithub
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[title url latest_comment_url type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :title, :url, :latest_comment_url, :type
@@ -277,12 +275,12 @@ module OctridevGithub
 
   class WatchEvent
     include EventPayload
+
     FIELDS = {
       action: 'action'
     }.freeze
     REQUIRED_FIELDS = %i[action].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :action

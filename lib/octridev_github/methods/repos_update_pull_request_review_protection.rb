@@ -72,8 +72,7 @@ module OctridevGithub
           app_id: 'app_id'
         }.freeze
         REQUIRED_FIELDS = %i[context].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the required check
@@ -153,8 +152,7 @@ module OctridevGithub
           apps: 'apps'
         }.freeze
         REQUIRED_FIELDS = %i[apps].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The GitHub Apps that have push access to this
@@ -185,8 +183,7 @@ module OctridevGithub
           apps: 'apps'
         }.freeze
         REQUIRED_FIELDS = %i[apps].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The GitHub Apps that have push access to this
@@ -217,8 +214,7 @@ module OctridevGithub
           apps: 'apps'
         }.freeze
         REQUIRED_FIELDS = %i[apps].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The GitHub Apps that have push access to this
@@ -249,8 +245,7 @@ module OctridevGithub
           users: 'users'
         }.freeze
         REQUIRED_FIELDS = %i[users].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The username for users
@@ -279,8 +274,7 @@ module OctridevGithub
           users: 'users'
         }.freeze
         REQUIRED_FIELDS = %i[users].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The username for users
@@ -309,8 +303,7 @@ module OctridevGithub
           users: 'users'
         }.freeze
         REQUIRED_FIELDS = %i[users].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The username for users
@@ -339,8 +332,7 @@ module OctridevGithub
           new_name: 'new_name'
         }.freeze
         REQUIRED_FIELDS = %i[new_name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The new name of the branch.
@@ -369,8 +361,7 @@ module OctridevGithub
           permission: 'permission'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The permission to grant the collaborator. **Only valid on
@@ -403,8 +394,7 @@ module OctridevGithub
           body: 'body'
         }.freeze
         REQUIRED_FIELDS = %i[body].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The contents of the comment
@@ -436,8 +426,7 @@ module OctridevGithub
           line: 'line'
         }.freeze
         REQUIRED_FIELDS = %i[body].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The contents of the comment.
@@ -476,8 +465,7 @@ module OctridevGithub
           date: 'date'
         }.freeze
         REQUIRED_FIELDS = %i[name email].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :date
@@ -515,8 +503,7 @@ module OctridevGithub
           date: 'date'
         }.freeze
         REQUIRED_FIELDS = %i[name email].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :date

@@ -11,8 +11,7 @@ module OctridevGithub
       day: 'day'
     }.freeze
     REQUIRED_FIELDS = %i[year].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The year for the usage report.
@@ -58,8 +57,7 @@ module OctridevGithub
       product sku model unit_type price_per_unit gross_quantity gross_amount discount_quantity
       discount_amount net_quantity net_amount
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Product name.
@@ -105,6 +103,7 @@ module OctridevGithub
 
   class BillingAiCreditUsageReportOrg
     include ::Enumerable
+
     FIELDS = {
       time_period: 'timePeriod',
       organization: 'organization',
@@ -164,8 +163,7 @@ module OctridevGithub
       day: 'day'
     }.freeze
     REQUIRED_FIELDS = %i[year].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The year for the usage report.
@@ -211,8 +209,7 @@ module OctridevGithub
       product sku model unit_type price_per_unit gross_quantity gross_amount discount_quantity
       discount_amount net_quantity net_amount
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Product name.
@@ -258,6 +255,7 @@ module OctridevGithub
 
   class BillingAiCreditUsageReportUser
     include ::Enumerable
+
     FIELDS = {
       time_period: 'timePeriod',
       user: 'user',
@@ -314,8 +312,8 @@ module OctridevGithub
     COST_CENTER = 'cost_center'
     MULTI_USER_CUSTOMER = 'multi_user_customer'
     USER = 'user'
-    VALUES = [
-      'enterprise', 'organization', 'repository', 'cost_center', 'multi_user_customer', 'user'
+    VALUES = %w[
+      enterprise organization repository cost_center multi_user_customer user
     ].freeze
     def self.from_value(value)
       value
@@ -329,8 +327,7 @@ module OctridevGithub
       day: 'day'
     }.freeze
     REQUIRED_FIELDS = %i[year].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The year for the usage report.
@@ -376,8 +373,7 @@ module OctridevGithub
       product sku model unit_type price_per_unit gross_quantity gross_amount discount_quantity
       discount_amount net_quantity net_amount
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Product name.
@@ -423,6 +419,7 @@ module OctridevGithub
 
   class BillingPremiumRequestUsageReportOrg
     include ::Enumerable
+
     FIELDS = {
       time_period: 'timePeriod',
       organization: 'organization',
@@ -482,8 +479,7 @@ module OctridevGithub
       day: 'day'
     }.freeze
     REQUIRED_FIELDS = %i[year].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The year for the usage report.
@@ -529,8 +525,7 @@ module OctridevGithub
       product sku model unit_type price_per_unit gross_quantity gross_amount discount_quantity
       discount_amount net_quantity net_amount
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Product name.
@@ -576,6 +571,7 @@ module OctridevGithub
 
   class BillingPremiumRequestUsageReportUser
     include ::Enumerable
+
     FIELDS = {
       time_period: 'timePeriod',
       user: 'user',
@@ -643,8 +639,7 @@ module OctridevGithub
       date product sku quantity unit_type price_per_unit gross_amount discount_amount net_amount
       organization_name
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Date of the usage line item.

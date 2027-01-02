@@ -13,8 +13,7 @@ module OctridevGithub
       admin: 'admin'
     }.freeze
     REQUIRED_FIELDS = %i[pull triage push maintain admin].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :pull, :triage, :push, :maintain, :admin
@@ -42,6 +41,7 @@ module OctridevGithub
   class Team
     include CopilotSeatDetailsAssigningTeam
     include PendingDeploymentReviewersItemReviewer
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -82,8 +82,19 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description parent].freeze
 
-    attr_reader :id, :node_id, :name, :slug, :description, :privacy, :notification_setting,
-                :permission, :permissions, :url, :html_url, :members_url, :repositories_url
+    attr_reader :id,
+                :node_id,
+                :name,
+                :slug,
+                :description,
+                :privacy,
+                :notification_setting,
+                :permission,
+                :permissions,
+                :url,
+                :html_url,
+                :members_url,
+                :repositories_url
     # @return [TeamType] The ownership type of the team
     attr_reader :type
     # @return [TeamAccessSource] How the team's access to the repository was
@@ -122,7 +133,7 @@ module OctridevGithub
     DIRECT = 'direct'
     ORGANIZATION = 'organization'
     ENTERPRISE = 'enterprise'
-    VALUES = ['direct', 'organization', 'enterprise'].freeze
+    VALUES = %w[direct organization enterprise].freeze
     def self.from_value(value)
       value
     end
@@ -131,7 +142,7 @@ module OctridevGithub
   module TeamType
     ENTERPRISE = 'enterprise'
     ORGANIZATION = 'organization'
-    VALUES = ['enterprise', 'organization'].freeze
+    VALUES = %w[enterprise organization].freeze
     def self.from_value(value)
       value
     end
@@ -216,7 +227,7 @@ module OctridevGithub
   module TeamSimpleType
     ENTERPRISE = 'enterprise'
     ORGANIZATION = 'organization'
-    VALUES = ['enterprise', 'organization'].freeze
+    VALUES = %w[enterprise organization].freeze
     def self.from_value(value)
       value
     end

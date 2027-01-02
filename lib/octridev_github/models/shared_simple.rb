@@ -217,6 +217,7 @@ module OctridevGithub
     include CommitAuthor
     include CommitCommitter
     include InstallationAccount
+
     FIELDS = {
       name: 'name',
       email: 'email',
@@ -246,14 +247,31 @@ module OctridevGithub
       starred_url subscriptions_url organizations_url repos_url events_url received_events_url type
       site_admin
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[name email gravatar_id].freeze
 
-    attr_reader :name, :email, :login, :id, :node_id, :avatar_url, :gravatar_id, :url, :html_url,
-                :followers_url, :following_url, :gists_url, :starred_url, :subscriptions_url,
-                :organizations_url, :repos_url, :events_url, :received_events_url, :type, :site_admin,
-                :starred_at, :user_view_type
+    attr_reader :name,
+                :email,
+                :login,
+                :id,
+                :node_id,
+                :avatar_url,
+                :gravatar_id,
+                :url,
+                :html_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :starred_url,
+                :subscriptions_url,
+                :organizations_url,
+                :repos_url,
+                :events_url,
+                :received_events_url,
+                :type,
+                :site_admin,
+                :starred_at,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)

@@ -71,9 +71,25 @@ module OctridevGithub
       pull_request_review_id position user start_side start_line original_start_line
     ].freeze
 
-    attr_reader :url, :pull_request_review_id, :id, :node_id, :diff_hunk, :path, :position,
-                :original_position, :commit_id, :original_commit_id, :in_reply_to_id, :body,
-                :created_at, :updated_at, :html_url, :pull_request_url, :links, :body_text, :body_html,
+    attr_reader :url,
+                :pull_request_review_id,
+                :id,
+                :node_id,
+                :diff_hunk,
+                :path,
+                :position,
+                :original_position,
+                :commit_id,
+                :original_commit_id,
+                :in_reply_to_id,
+                :body,
+                :created_at,
+                :updated_at,
+                :html_url,
+                :pull_request_url,
+                :links,
+                :body_text,
+                :body_html,
                 :reactions
     # @return [NullableSimpleUser] A GitHub user.
     attr_reader :user
@@ -122,7 +138,7 @@ module OctridevGithub
   module ReviewCommentSide
     LEFT = 'LEFT'
     RIGHT = 'RIGHT'
-    VALUES = ['LEFT', 'RIGHT'].freeze
+    VALUES = %w[LEFT RIGHT].freeze
     def self.from_value(value)
       value
     end
@@ -131,7 +147,7 @@ module OctridevGithub
   module ReviewCommentStartSide
     LEFT = 'LEFT'
     RIGHT = 'RIGHT'
-    VALUES = ['LEFT', 'RIGHT'].freeze
+    VALUES = %w[LEFT RIGHT].freeze
     def self.from_value(value)
       value
     end
@@ -140,7 +156,7 @@ module OctridevGithub
   module ReviewCommentSubjectType
     LINE = 'line'
     FILE = 'file'
-    VALUES = ['line', 'file'].freeze
+    VALUES = %w[line file].freeze
     def self.from_value(value)
       value
     end

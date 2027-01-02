@@ -37,10 +37,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -69,8 +87,7 @@ module OctridevGithub
       start_line: 'start_line'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :end_column, :end_line, :path, :start_column, :start_line
@@ -98,8 +115,7 @@ module OctridevGithub
       text: 'text'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :text
@@ -241,8 +257,7 @@ module OctridevGithub
       version: 'version'
     }.freeze
     REQUIRED_FIELDS = %i[name version].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[guid version].freeze
 
     attr_reader :guid
@@ -475,7 +490,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -496,7 +511,7 @@ module OctridevGithub
     OPEN = 'open'
     DISMISSED = 'dismissed'
     FIXED = 'fixed'
-    VALUES = ['open', 'dismissed', 'fixed'].freeze
+    VALUES = %w[open dismissed fixed].freeze
     def self.from_value(value)
       value
     end
@@ -507,7 +522,7 @@ module OctridevGithub
     NOTE = 'note'
     WARNING = 'warning'
     ERROR = 'error'
-    VALUES = ['none', 'note', 'warning', 'error'].freeze
+    VALUES = %w[none note warning error].freeze
     def self.from_value(value)
       value
     end

@@ -153,18 +153,71 @@ module OctridevGithub
       license description mirror_url homepage language pushed_at created_at updated_at
     ].freeze
 
-    attr_reader :node_id, :full_name, :forks, :permissions, :html_url, :description, :fork, :url,
-                :archive_url, :assignees_url, :blobs_url, :branches_url, :collaborators_url,
-                :comments_url, :commits_url, :compare_url, :contents_url, :contributors_url,
-                :deployments_url, :downloads_url, :events_url, :forks_url, :git_commits_url,
-                :git_refs_url, :git_tags_url, :git_url, :issue_comment_url, :issue_events_url,
-                :issues_url, :keys_url, :labels_url, :languages_url, :merges_url, :milestones_url,
-                :notifications_url, :pulls_url, :releases_url, :ssh_url, :stargazers_url,
-                :statuses_url, :subscribers_url, :subscription_url, :tags_url, :teams_url, :trees_url,
-                :clone_url, :mirror_url, :hooks_url, :svn_url, :homepage, :language, :forks_count,
-                :stargazers_count, :watchers_count, :open_issues_count, :topics, :has_pages,
-                :pushed_at, :created_at, :updated_at, :temp_clone_token, :open_issues, :watchers,
-                :master_branch, :starred_at
+    attr_reader :node_id,
+                :full_name,
+                :forks,
+                :permissions,
+                :html_url,
+                :description,
+                :fork,
+                :url,
+                :archive_url,
+                :assignees_url,
+                :blobs_url,
+                :branches_url,
+                :collaborators_url,
+                :comments_url,
+                :commits_url,
+                :compare_url,
+                :contents_url,
+                :contributors_url,
+                :deployments_url,
+                :downloads_url,
+                :events_url,
+                :forks_url,
+                :git_commits_url,
+                :git_refs_url,
+                :git_tags_url,
+                :git_url,
+                :issue_comment_url,
+                :issue_events_url,
+                :issues_url,
+                :keys_url,
+                :labels_url,
+                :languages_url,
+                :merges_url,
+                :milestones_url,
+                :notifications_url,
+                :pulls_url,
+                :releases_url,
+                :ssh_url,
+                :stargazers_url,
+                :statuses_url,
+                :subscribers_url,
+                :subscription_url,
+                :tags_url,
+                :teams_url,
+                :trees_url,
+                :clone_url,
+                :mirror_url,
+                :hooks_url,
+                :svn_url,
+                :homepage,
+                :language,
+                :forks_count,
+                :stargazers_count,
+                :watchers_count,
+                :open_issues_count,
+                :topics,
+                :has_pages,
+                :pushed_at,
+                :created_at,
+                :updated_at,
+                :temp_clone_token,
+                :open_issues,
+                :watchers,
+                :master_branch,
+                :starred_at
     # @return [Integer] Unique identifier of the repository
     attr_reader :id
     # @return [String] The name of the repository.
@@ -277,7 +330,7 @@ module OctridevGithub
     PR_BODY = 'PR_BODY'
     PR_TITLE = 'PR_TITLE'
     BLANK = 'BLANK'
-    VALUES = ['PR_BODY', 'PR_TITLE', 'BLANK'].freeze
+    VALUES = %w[PR_BODY PR_TITLE BLANK].freeze
     def self.from_value(value)
       value
     end
@@ -286,7 +339,7 @@ module OctridevGithub
   module NullableRepositoryMergeCommitTitle
     PR_TITLE = 'PR_TITLE'
     MERGE_MESSAGE = 'MERGE_MESSAGE'
-    VALUES = ['PR_TITLE', 'MERGE_MESSAGE'].freeze
+    VALUES = %w[PR_TITLE MERGE_MESSAGE].freeze
     def self.from_value(value)
       value
     end
@@ -295,7 +348,7 @@ module OctridevGithub
   module NullableRepositoryPullRequestCreationPolicy
     ALL = 'all'
     COLLABORATORS_ONLY = 'collaborators_only'
-    VALUES = ['all', 'collaborators_only'].freeze
+    VALUES = %w[all collaborators_only].freeze
     def self.from_value(value)
       value
     end
@@ -305,7 +358,7 @@ module OctridevGithub
     PR_BODY = 'PR_BODY'
     COMMIT_MESSAGES = 'COMMIT_MESSAGES'
     BLANK = 'BLANK'
-    VALUES = ['PR_BODY', 'COMMIT_MESSAGES', 'BLANK'].freeze
+    VALUES = %w[PR_BODY COMMIT_MESSAGES BLANK].freeze
     def self.from_value(value)
       value
     end
@@ -314,7 +367,7 @@ module OctridevGithub
   module NullableRepositorySquashMergeCommitTitle
     PR_TITLE = 'PR_TITLE'
     COMMIT_OR_PR_TITLE = 'COMMIT_OR_PR_TITLE'
-    VALUES = ['PR_TITLE', 'COMMIT_OR_PR_TITLE'].freeze
+    VALUES = %w[PR_TITLE COMMIT_OR_PR_TITLE].freeze
     def self.from_value(value)
       value
     end
@@ -351,14 +404,31 @@ module OctridevGithub
       starred_url subscriptions_url organizations_url repos_url events_url received_events_url type
       site_admin
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[name email gravatar_id].freeze
 
-    attr_reader :name, :email, :login, :id, :node_id, :avatar_url, :gravatar_id, :url, :html_url,
-                :followers_url, :following_url, :gists_url, :starred_url, :subscriptions_url,
-                :organizations_url, :repos_url, :events_url, :received_events_url, :type, :site_admin,
-                :starred_at, :user_view_type
+    attr_reader :name,
+                :email,
+                :login,
+                :id,
+                :node_id,
+                :avatar_url,
+                :gravatar_id,
+                :url,
+                :html_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :starred_url,
+                :subscriptions_url,
+                :organizations_url,
+                :repos_url,
+                :events_url,
+                :received_events_url,
+                :type,
+                :site_admin,
+                :starred_at,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -457,7 +527,7 @@ module OctridevGithub
   module NullableTeamSimpleType
     ENTERPRISE = 'enterprise'
     ORGANIZATION = 'organization'
-    VALUES = ['enterprise', 'organization'].freeze
+    VALUES = %w[enterprise organization].freeze
     def self.from_value(value)
       value
     end

@@ -129,7 +129,7 @@ module OctridevGithub
     REPOSITORY = 'repository'
     ORGANIZATION = 'organization'
     ENTERPRISE = 'enterprise'
-    VALUES = ['repository', 'organization', 'enterprise'].freeze
+    VALUES = %w[repository organization enterprise].freeze
     def self.from_value(value)
       value
     end
@@ -141,7 +141,7 @@ module OctridevGithub
     PULL_REQUESTS = 'pull-requests'
     DISCUSSIONS = 'discussions'
     WIKI = 'wiki'
-    VALUES = ['git', 'issues', 'pull-requests', 'discussions', 'wiki'].freeze
+    VALUES = %w[git issues pull-requests discussions wiki].freeze
     def self.from_value(value)
       value
     end
@@ -151,7 +151,7 @@ module OctridevGithub
     BACKFILL = 'backfill'
     CUSTOM_PATTERN_BACKFILL = 'custom-pattern-backfill'
     PATTERN_VERSION_BACKFILL = 'pattern-version-backfill'
-    VALUES = ['backfill', 'custom-pattern-backfill', 'pattern-version-backfill'].freeze
+    VALUES = %w[backfill custom-pattern-backfill pattern-version-backfill].freeze
     def self.from_value(value)
       value
     end

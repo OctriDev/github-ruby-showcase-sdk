@@ -11,8 +11,7 @@ module OctridevGithub
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :date, :name, :email
@@ -42,8 +41,7 @@ module OctridevGithub
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :date, :name, :email
@@ -72,8 +70,7 @@ module OctridevGithub
       sha: 'sha'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :url, :sha
@@ -103,8 +100,7 @@ module OctridevGithub
       sha: 'sha'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :url, :html_url, :sha
@@ -136,8 +132,7 @@ module OctridevGithub
       verified_at: 'verified_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[signature payload verified_at].freeze
 
     attr_reader :verified, :reason, :signature, :payload, :verified_at
@@ -193,7 +188,15 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :sha, :node_id, :url, :html_url, :author, :committer, :message, :tree, :parents,
+    attr_reader :sha,
+                :node_id,
+                :url,
+                :html_url,
+                :author,
+                :committer,
+                :message,
+                :tree,
+                :parents,
                 :verification
 
     def initialize(**attributes)
@@ -254,6 +257,7 @@ module OctridevGithub
   module Language
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.transform_values { |item| item }
     end
   end
@@ -297,7 +301,7 @@ module OctridevGithub
     MERGE = 'merge'
     FAST_FORWARD = 'fast-forward'
     NONE = 'none'
-    VALUES = ['merge', 'fast-forward', 'none'].freeze
+    VALUES = %w[merge fast-forward none].freeze
     def self.from_value(value)
       value
     end
@@ -309,8 +313,7 @@ module OctridevGithub
       owner: 'owner'
     }.freeze
     REQUIRED_FIELDS = %i[all owner].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :all, :owner
@@ -347,8 +350,7 @@ module OctridevGithub
       uniques: 'uniques'
     }.freeze
     REQUIRED_FIELDS = %i[referrer count uniques].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :referrer, :count, :uniques
@@ -377,8 +379,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[sha url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :sha, :url
@@ -466,8 +467,17 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description target_url required avatar_url].freeze
 
-    attr_reader :description, :id, :node_id, :state, :context, :target_url, :required, :avatar_url,
-                :url, :created_at, :updated_at
+    attr_reader :description,
+                :id,
+                :node_id,
+                :state,
+                :context,
+                :target_url,
+                :required,
+                :avatar_url,
+                :url,
+                :created_at,
+                :updated_at
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -493,8 +503,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[sha url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :sha, :url
@@ -557,12 +566,12 @@ module OctridevGithub
   # A topic aggregates entities that are related to a subject.
   class Topic
     include ::Enumerable
+
     FIELDS = {
       names: 'names'
     }.freeze
     REQUIRED_FIELDS = %i[names].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :names
@@ -625,6 +634,7 @@ module OctridevGithub
   # View Traffic
   class ViewTraffic
     include ::Enumerable
+
     FIELDS = {
       count: 'count',
       uniques: 'uniques',

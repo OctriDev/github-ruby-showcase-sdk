@@ -42,6 +42,7 @@ module OctridevGithub
   # your projects.
   class Issue
     include ProjectsV2ItemSimpleContent
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -149,10 +150,29 @@ module OctridevGithub
       performed_via_github_app parent_issue_url pinned_comment
     ].freeze
 
-    attr_reader :id, :node_id, :repository_url, :labels_url, :comments_url, :events_url, :html_url,
-                :assignees, :locked, :active_lock_reason, :comments, :pull_request, :closed_at,
-                :created_at, :updated_at, :draft, :body_html, :body_text, :timeline_url, :reactions,
-                :sub_issues_summary, :issue_dependencies_summary, :issue_field_values
+    attr_reader :id,
+                :node_id,
+                :repository_url,
+                :labels_url,
+                :comments_url,
+                :events_url,
+                :html_url,
+                :assignees,
+                :locked,
+                :active_lock_reason,
+                :comments,
+                :pull_request,
+                :closed_at,
+                :created_at,
+                :updated_at,
+                :draft,
+                :body_html,
+                :body_text,
+                :timeline_url,
+                :reactions,
+                :sub_issues_summary,
+                :issue_dependencies_summary,
+                :issue_field_values
     # @return [String] URL for the issue
     attr_reader :url
     # @return [Integer] Number uniquely identifying the issue within its
@@ -223,7 +243,7 @@ module OctridevGithub
     REOPENED = 'reopened'
     NOT_PLANNED = 'not_planned'
     DUPLICATE = 'duplicate'
-    VALUES = ['completed', 'reopened', 'not_planned', 'duplicate'].freeze
+    VALUES = %w[completed reopened not_planned duplicate].freeze
     def self.from_value(value)
       value
     end
@@ -274,7 +294,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[user performed_via_github_app pin minimized].freeze
 
-    attr_reader :node_id, :body_text, :body_html, :html_url, :created_at, :updated_at, :issue_url,
+    attr_reader :node_id,
+                :body_text,
+                :body_html,
+                :html_url,
+                :created_at,
+                :updated_at,
+                :issue_url,
                 :reactions
     # @return [Integer] Unique identifier of the issue comment
     attr_reader :id
@@ -325,8 +351,7 @@ module OctridevGithub
       total_blocking: 'total_blocking'
     }.freeze
     REQUIRED_FIELDS = %i[blocked_by blocking total_blocked_by total_blocking].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :blocked_by, :blocking, :total_blocked_by, :total_blocking
@@ -357,8 +382,7 @@ module OctridevGithub
       color: 'color'
     }.freeze
     REQUIRED_FIELDS = %i[id name color].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Unique identifier for the option.
@@ -393,8 +417,7 @@ module OctridevGithub
       color: 'color'
     }.freeze
     REQUIRED_FIELDS = %i[id name color].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Unique identifier for the option.
@@ -487,7 +510,7 @@ module OctridevGithub
     MULTI_SELECT = 'multi_select'
     NUMBER = 'number'
     DATE = 'date'
-    VALUES = ['text', 'single_select', 'multi_select', 'number', 'date'].freeze
+    VALUES = %w[text single_select multi_select number date].freeze
     def self.from_value(value)
       value
     end
@@ -538,7 +561,8 @@ module OctridevGithub
   module IssueLabelsItem
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return IssueLabelsItemObject.from_hash(hash)
+
+      IssueLabelsItemObject.from_hash(hash)
     end
   end
 
@@ -609,7 +633,7 @@ module OctridevGithub
     RED = 'red'
     PINK = 'pink'
     PURPLE = 'purple'
-    VALUES = ['gray', 'blue', 'green', 'yellow', 'orange', 'red', 'pink', 'purple'].freeze
+    VALUES = %w[gray blue green yellow orange red pink purple].freeze
     def self.from_value(value)
       value
     end

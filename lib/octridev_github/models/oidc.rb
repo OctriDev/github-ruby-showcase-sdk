@@ -46,7 +46,7 @@ module OctridevGithub
   module OidcCustomPropertyInclusionInclusionSource
     ORGANIZATION = 'organization'
     ENTERPRISE = 'enterprise'
-    VALUES = ['organization', 'enterprise'].freeze
+    VALUES = %w[organization enterprise].freeze
     def self.from_value(value)
       value
     end
@@ -58,8 +58,7 @@ module OctridevGithub
       custom_property_name: 'custom_property_name'
     }.freeze
     REQUIRED_FIELDS = %i[custom_property_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the custom property to include in the OIDC
@@ -87,13 +86,13 @@ module OctridevGithub
   # Actions OIDC Subject customization
   class OidcCustomSub
     include ::Enumerable
+
     FIELDS = {
       include_claim_keys: 'include_claim_keys',
       use_immutable_subject: 'use_immutable_subject'
     }.freeze
     REQUIRED_FIELDS = %i[include_claim_keys].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Array of unique strings. Each claim key can only

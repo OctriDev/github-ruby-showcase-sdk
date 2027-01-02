@@ -14,8 +14,7 @@ module OctridevGithub
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = %i[key name url html_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[html_url].freeze
 
     attr_reader :key, :name, :url, :body, :html_url
@@ -47,8 +46,7 @@ module OctridevGithub
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = %i[url key name html_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[html_url].freeze
 
     attr_reader :url, :key, :name, :html_url

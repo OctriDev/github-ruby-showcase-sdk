@@ -37,10 +37,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -180,13 +198,46 @@ module OctridevGithub
       merged_at merged_by milestone rebaseable stack user
     ].freeze
 
-    attr_reader :links, :active_lock_reason, :additions, :assignee, :assignees, :base, :body,
-                :changed_files, :closed_at, :comments, :comments_url, :commits, :commits_url,
-                :created_at, :deletions, :diff_url, :head, :html_url, :id, :issue_url, :labels,
-                :locked, :merge_commit_sha, :mergeable, :mergeable_state, :merged, :merged_at,
-                :merged_by, :node_id, :patch_url, :rebaseable, :requested_reviewers, :requested_teams,
-                :review_comment_url, :review_comments, :review_comments_url, :statuses_url,
-                :updated_at, :url, :user
+    attr_reader :links,
+                :active_lock_reason,
+                :additions,
+                :assignee,
+                :assignees,
+                :base,
+                :body,
+                :changed_files,
+                :closed_at,
+                :comments,
+                :comments_url,
+                :commits,
+                :commits_url,
+                :created_at,
+                :deletions,
+                :diff_url,
+                :head,
+                :html_url,
+                :id,
+                :issue_url,
+                :labels,
+                :locked,
+                :merge_commit_sha,
+                :mergeable,
+                :mergeable_state,
+                :merged,
+                :merged_at,
+                :merged_by,
+                :node_id,
+                :patch_url,
+                :rebaseable,
+                :requested_reviewers,
+                :requested_teams,
+                :review_comment_url,
+                :review_comments,
+                :review_comments_url,
+                :statuses_url,
+                :updated_at,
+                :url,
+                :user
     # @return [WebhooksPullRequest5AuthorAssociation] How the author is associated
     #   with the repository.
     attr_reader :author_association
@@ -246,7 +297,7 @@ module OctridevGithub
     USER = 'User'
     ORGANIZATION = 'Organization'
     MANNEQUIN = 'Mannequin'
-    VALUES = ['Bot', 'User', 'Organization', 'Mannequin'].freeze
+    VALUES = %w[Bot User Organization Mannequin].freeze
     def self.from_value(value)
       value
     end
@@ -257,7 +308,7 @@ module OctridevGithub
     USER = 'User'
     ORGANIZATION = 'Organization'
     MANNEQUIN = 'Mannequin'
-    VALUES = ['Bot', 'User', 'Organization', 'Mannequin'].freeze
+    VALUES = %w[Bot User Organization Mannequin].freeze
     def self.from_value(value)
       value
     end
@@ -272,9 +323,9 @@ module OctridevGithub
     MEMBER = 'MEMBER'
     NONE = 'NONE'
     OWNER = 'OWNER'
-    VALUES = [
-      'COLLABORATOR', 'CONTRIBUTOR', 'FIRST_TIMER', 'FIRST_TIME_CONTRIBUTOR', 'MANNEQUIN', 'MEMBER',
-      'NONE', 'OWNER'
+    VALUES = %w[
+      COLLABORATOR CONTRIBUTOR FIRST_TIMER FIRST_TIME_CONTRIBUTOR MANNEQUIN MEMBER
+      NONE OWNER
     ].freeze
     def self.from_value(value)
       value
@@ -285,7 +336,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -295,7 +346,7 @@ module OctridevGithub
     MERGE = 'merge'
     SQUASH = 'squash'
     REBASE = 'rebase'
-    VALUES = ['merge', 'squash', 'rebase'].freeze
+    VALUES = %w[merge squash rebase].freeze
     def self.from_value(value)
       value
     end
@@ -305,7 +356,7 @@ module OctridevGithub
     PR_BODY = 'PR_BODY'
     PR_TITLE = 'PR_TITLE'
     BLANK = 'BLANK'
-    VALUES = ['PR_BODY', 'PR_TITLE', 'BLANK'].freeze
+    VALUES = %w[PR_BODY PR_TITLE BLANK].freeze
     def self.from_value(value)
       value
     end
@@ -314,7 +365,7 @@ module OctridevGithub
   module WebhooksPullRequest5BaseRepoMergeCommitTitle
     PR_TITLE = 'PR_TITLE'
     MERGE_MESSAGE = 'MERGE_MESSAGE'
-    VALUES = ['PR_TITLE', 'MERGE_MESSAGE'].freeze
+    VALUES = %w[PR_TITLE MERGE_MESSAGE].freeze
     def self.from_value(value)
       value
     end
@@ -324,7 +375,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -333,7 +384,7 @@ module OctridevGithub
   module WebhooksPullRequest5BaseRepoPullRequestCreationPolicy
     ALL = 'all'
     COLLABORATORS_ONLY = 'collaborators_only'
-    VALUES = ['all', 'collaborators_only'].freeze
+    VALUES = %w[all collaborators_only].freeze
     def self.from_value(value)
       value
     end
@@ -343,7 +394,7 @@ module OctridevGithub
     PR_BODY = 'PR_BODY'
     COMMIT_MESSAGES = 'COMMIT_MESSAGES'
     BLANK = 'BLANK'
-    VALUES = ['PR_BODY', 'COMMIT_MESSAGES', 'BLANK'].freeze
+    VALUES = %w[PR_BODY COMMIT_MESSAGES BLANK].freeze
     def self.from_value(value)
       value
     end
@@ -352,7 +403,7 @@ module OctridevGithub
   module WebhooksPullRequest5BaseRepoSquashMergeCommitTitle
     PR_TITLE = 'PR_TITLE'
     COMMIT_OR_PR_TITLE = 'COMMIT_OR_PR_TITLE'
-    VALUES = ['PR_TITLE', 'COMMIT_OR_PR_TITLE'].freeze
+    VALUES = %w[PR_TITLE COMMIT_OR_PR_TITLE].freeze
     def self.from_value(value)
       value
     end
@@ -362,7 +413,7 @@ module OctridevGithub
     PUBLIC = 'public'
     PRIVATE = 'private'
     INTERNAL = 'internal'
-    VALUES = ['public', 'private', 'internal'].freeze
+    VALUES = %w[public private internal].freeze
     def self.from_value(value)
       value
     end
@@ -372,7 +423,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -382,7 +433,7 @@ module OctridevGithub
     PR_BODY = 'PR_BODY'
     PR_TITLE = 'PR_TITLE'
     BLANK = 'BLANK'
-    VALUES = ['PR_BODY', 'PR_TITLE', 'BLANK'].freeze
+    VALUES = %w[PR_BODY PR_TITLE BLANK].freeze
     def self.from_value(value)
       value
     end
@@ -391,7 +442,7 @@ module OctridevGithub
   module WebhooksPullRequest5HeadRepoMergeCommitTitle
     PR_TITLE = 'PR_TITLE'
     MERGE_MESSAGE = 'MERGE_MESSAGE'
-    VALUES = ['PR_TITLE', 'MERGE_MESSAGE'].freeze
+    VALUES = %w[PR_TITLE MERGE_MESSAGE].freeze
     def self.from_value(value)
       value
     end
@@ -401,7 +452,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -410,7 +461,7 @@ module OctridevGithub
   module WebhooksPullRequest5HeadRepoPullRequestCreationPolicy
     ALL = 'all'
     COLLABORATORS_ONLY = 'collaborators_only'
-    VALUES = ['all', 'collaborators_only'].freeze
+    VALUES = %w[all collaborators_only].freeze
     def self.from_value(value)
       value
     end
@@ -420,7 +471,7 @@ module OctridevGithub
     PR_BODY = 'PR_BODY'
     COMMIT_MESSAGES = 'COMMIT_MESSAGES'
     BLANK = 'BLANK'
-    VALUES = ['PR_BODY', 'COMMIT_MESSAGES', 'BLANK'].freeze
+    VALUES = %w[PR_BODY COMMIT_MESSAGES BLANK].freeze
     def self.from_value(value)
       value
     end
@@ -429,7 +480,7 @@ module OctridevGithub
   module WebhooksPullRequest5HeadRepoSquashMergeCommitTitle
     PR_TITLE = 'PR_TITLE'
     COMMIT_OR_PR_TITLE = 'COMMIT_OR_PR_TITLE'
-    VALUES = ['PR_TITLE', 'COMMIT_OR_PR_TITLE'].freeze
+    VALUES = %w[PR_TITLE COMMIT_OR_PR_TITLE].freeze
     def self.from_value(value)
       value
     end
@@ -439,7 +490,7 @@ module OctridevGithub
     PUBLIC = 'public'
     PRIVATE = 'private'
     INTERNAL = 'internal'
-    VALUES = ['public', 'private', 'internal'].freeze
+    VALUES = %w[public private internal].freeze
     def self.from_value(value)
       value
     end
@@ -449,7 +500,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -460,7 +511,7 @@ module OctridevGithub
     USER = 'User'
     ORGANIZATION = 'Organization'
     MANNEQUIN = 'Mannequin'
-    VALUES = ['Bot', 'User', 'Organization', 'Mannequin'].freeze
+    VALUES = %w[Bot User Organization Mannequin].freeze
     def self.from_value(value)
       value
     end
@@ -471,7 +522,7 @@ module OctridevGithub
     USER = 'User'
     ORGANIZATION = 'Organization'
     MANNEQUIN = 'Mannequin'
-    VALUES = ['Bot', 'User', 'Organization', 'Mannequin'].freeze
+    VALUES = %w[Bot User Organization Mannequin].freeze
     def self.from_value(value)
       value
     end
@@ -480,7 +531,7 @@ module OctridevGithub
   module WebhooksPullRequest5MilestoneState
     OPEN = 'open'
     CLOSED = 'closed'
-    VALUES = ['open', 'closed'].freeze
+    VALUES = %w[open closed].freeze
     def self.from_value(value)
       value
     end
@@ -490,7 +541,7 @@ module OctridevGithub
     OPEN = 'open'
     CLOSED = 'closed'
     SECRET = 'secret'
-    VALUES = ['open', 'closed', 'secret'].freeze
+    VALUES = %w[open closed secret].freeze
     def self.from_value(value)
       value
     end
@@ -500,7 +551,7 @@ module OctridevGithub
     OPEN = 'open'
     CLOSED = 'closed'
     SECRET = 'secret'
-    VALUES = ['open', 'closed', 'secret'].freeze
+    VALUES = %w[open closed secret].freeze
     def self.from_value(value)
       value
     end
@@ -509,7 +560,7 @@ module OctridevGithub
   module WebhooksPullRequest5State
     OPEN = 'open'
     CLOSED = 'closed'
-    VALUES = ['open', 'closed'].freeze
+    VALUES = %w[open closed].freeze
     def self.from_value(value)
       value
     end
@@ -520,7 +571,7 @@ module OctridevGithub
     USER = 'User'
     ORGANIZATION = 'Organization'
     MANNEQUIN = 'Mannequin'
-    VALUES = ['Bot', 'User', 'Organization', 'Mannequin'].freeze
+    VALUES = %w[Bot User Organization Mannequin].freeze
     def self.from_value(value)
       value
     end
@@ -558,9 +609,26 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
                 :url
 
     def initialize(**attributes)

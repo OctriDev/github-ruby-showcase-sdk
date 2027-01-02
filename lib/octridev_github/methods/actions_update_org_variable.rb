@@ -54,6 +54,7 @@ module OctridevGithub
 
       class ActionsListSelectedReposForOrgVariableResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           repositories: 'repositories'
@@ -96,8 +97,7 @@ module OctridevGithub
           selected_repository_ids: 'selected_repository_ids'
         }.freeze
         REQUIRED_FIELDS = %i[selected_repository_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] The IDs of the repositories that can access the
@@ -124,6 +124,7 @@ module OctridevGithub
 
       class ActionsListArtifactsForRepoResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           artifacts: 'artifacts'
@@ -167,8 +168,7 @@ module OctridevGithub
           enable_debugger: 'enable_debugger'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether to enable debug logging for the re-run.
@@ -202,8 +202,7 @@ module OctridevGithub
           use_immutable_subject: 'use_immutable_subject'
         }.freeze
         REQUIRED_FIELDS = %i[use_default].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether to use the default template or not. If `true`, the
@@ -237,6 +236,7 @@ module OctridevGithub
 
       class ActionsListRepoOrganizationSecretsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           secrets: 'secrets'
@@ -276,6 +276,7 @@ module OctridevGithub
 
       class ActionsListRepoOrganizationVariablesResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           variables: 'variables'
@@ -363,6 +364,7 @@ module OctridevGithub
 
       class ActionsGetRepoActionsPoliciesResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           policies: 'policies'
@@ -511,6 +513,7 @@ module OctridevGithub
 
       class ActionsListSelfHostedRunnersForRepoResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           runners: 'runners'

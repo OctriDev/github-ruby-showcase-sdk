@@ -45,17 +45,46 @@ module OctridevGithub
       user_view_type: 'user_view_type'
     }.freeze
     REQUIRED_FIELDS = %i[avatar_url html_url id node_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[archived_at description website_url].freeze
 
-    attr_reader :archived_at, :avatar_url, :created_at, :description, :events_url, :followers,
-                :followers_url, :following, :following_url, :gists_url, :gravatar_id,
-                :has_organization_projects, :has_repository_projects, :hooks_url, :html_url, :id,
-                :is_verified, :issues_url, :login, :members_url, :name, :node_id, :organizations_url,
-                :public_gists, :public_members_url, :public_repos, :received_events_url, :repos_url,
-                :site_admin, :slug, :starred_url, :subscriptions_url, :type, :updated_at, :url,
-                :website_url, :user_view_type
+    attr_reader :archived_at,
+                :avatar_url,
+                :created_at,
+                :description,
+                :events_url,
+                :followers,
+                :followers_url,
+                :following,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :has_organization_projects,
+                :has_repository_projects,
+                :hooks_url,
+                :html_url,
+                :id,
+                :is_verified,
+                :issues_url,
+                :login,
+                :members_url,
+                :name,
+                :node_id,
+                :organizations_url,
+                :public_gists,
+                :public_members_url,
+                :public_repos,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :slug,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :updated_at,
+                :url,
+                :website_url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -80,8 +109,7 @@ module OctridevGithub
       from: 'from'
     }.freeze
     REQUIRED_FIELDS = %i[from].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :from
@@ -109,8 +137,7 @@ module OctridevGithub
       from: 'from'
     }.freeze
     REQUIRED_FIELDS = %i[from].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :from

@@ -12,8 +12,7 @@ module OctridevGithub
           labeled_runners: 'labeled_runners'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether to use runners labeled with
@@ -242,8 +241,7 @@ module OctridevGithub
           labeled_runners: 'labeled_runners'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether to use runners labeled with

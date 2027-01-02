@@ -25,12 +25,22 @@ module OctridevGithub
       key name spdx_id url node_id html_url description implementation permissions conditions
       limitations body featured
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[spdx_id url].freeze
 
-    attr_reader :key, :name, :spdx_id, :url, :node_id, :html_url, :description, :implementation,
-                :permissions, :conditions, :limitations, :body, :featured
+    attr_reader :key,
+                :name,
+                :spdx_id,
+                :url,
+                :node_id,
+                :html_url,
+                :description,
+                :implementation,
+                :permissions,
+                :conditions,
+                :limitations,
+                :body,
+                :featured
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -57,8 +67,7 @@ module OctridevGithub
       self_: 'self'
     }.freeze
     REQUIRED_FIELDS = %i[git html self_].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[git html].freeze
 
     attr_reader :git, :html, :self_
@@ -111,8 +120,18 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[html_url git_url download_url license].freeze
 
-    attr_reader :name, :path, :sha, :size, :url, :html_url, :git_url, :download_url, :type, :content,
-                :encoding, :links
+    attr_reader :name,
+                :path,
+                :sha,
+                :size,
+                :url,
+                :html_url,
+                :git_url,
+                :download_url,
+                :type,
+                :content,
+                :encoding,
+                :links
     # @return [NullableLicenseSimple] License Simple
     attr_reader :license
 
@@ -145,8 +164,7 @@ module OctridevGithub
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = %i[key name url spdx_id node_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[url spdx_id].freeze
 
     attr_reader :key, :name, :url, :spdx_id, :node_id, :html_url

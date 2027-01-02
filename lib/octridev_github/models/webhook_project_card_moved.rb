@@ -9,8 +9,7 @@ module OctridevGithub
       from: 'from'
     }.freeze
     REQUIRED_FIELDS = %i[from].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :from
@@ -87,13 +86,27 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :avatar_url, :events_url, :followers_url, :following_url, :gists_url, :gravatar_id,
-                :html_url, :id, :login, :node_id, :organizations_url, :received_events_url, :repos_url,
-                :site_admin, :starred_url, :subscriptions_url, :type, :url
+    attr_reader :avatar_url,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -140,8 +153,19 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[after_id creator note].freeze
 
-    attr_reader :after_id, :archived, :column_id, :column_url, :content_url, :created_at, :creator,
-                :id, :node_id, :note, :project_url, :updated_at, :url
+    attr_reader :after_id,
+                :archived,
+                :column_id,
+                :column_url,
+                :content_url,
+                :created_at,
+                :creator,
+                :id,
+                :node_id,
+                :note,
+                :project_url,
+                :updated_at,
+                :url
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)

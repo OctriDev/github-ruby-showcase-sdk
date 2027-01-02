@@ -14,8 +14,7 @@ module OctridevGithub
       deployments: 'deployments'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :issues, :checks, :metadata, :contents, :deployments
@@ -73,7 +72,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description].freeze
 
-    attr_reader :node_id, :client_id, :owner, :description, :external_url, :html_url, :created_at,
+    attr_reader :node_id,
+                :client_id,
+                :owner,
+                :description,
+                :external_url,
+                :html_url,
+                :created_at,
                 :updated_at
     # @return [Integer] Unique identifier of the GitHub app
     attr_reader :id

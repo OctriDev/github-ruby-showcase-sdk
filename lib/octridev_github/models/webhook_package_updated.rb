@@ -37,10 +37,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -93,10 +111,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -121,8 +157,7 @@ module OctridevGithub
       tags: 'tags'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :tags
@@ -162,12 +197,20 @@ module OctridevGithub
     REQUIRED_FIELDS = %i[
       content_type created_at download_url id md5 name sha1 sha256 size state updated_at
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[md5 sha1].freeze
 
-    attr_reader :content_type, :created_at, :download_url, :id, :md5, :name, :sha1, :sha256, :size,
-                :state, :updated_at
+    attr_reader :content_type,
+                :created_at,
+                :download_url,
+                :id,
+                :md5,
+                :name,
+                :sha1,
+                :sha256,
+                :size,
+                :state,
+                :updated_at
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -220,10 +263,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -267,8 +328,17 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[author].freeze
 
-    attr_reader :author, :created_at, :draft, :html_url, :id, :name, :prerelease, :published_at,
-                :tag_name, :target_commitish, :url
+    attr_reader :author,
+                :created_at,
+                :draft,
+                :html_url,
+                :id,
+                :name,
+                :prerelease,
+                :published_at,
+                :tag_name,
+                :target_commitish,
+                :url
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -343,10 +413,31 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[author].freeze
 
-    attr_reader :author, :body, :body_html, :created_at, :description, :docker_metadata, :draft,
-                :html_url, :id, :installation_command, :manifest, :metadata, :name, :package_files,
-                :package_url, :prerelease, :release, :rubygems_metadata, :source_url, :summary,
-                :tag_name, :target_commitish, :target_oid, :updated_at, :version
+    attr_reader :author,
+                :body,
+                :body_html,
+                :created_at,
+                :description,
+                :docker_metadata,
+                :draft,
+                :html_url,
+                :id,
+                :installation_command,
+                :manifest,
+                :metadata,
+                :name,
+                :package_files,
+                :package_url,
+                :prerelease,
+                :release,
+                :rubygems_metadata,
+                :source_url,
+                :summary,
+                :tag_name,
+                :target_commitish,
+                :target_oid,
+                :updated_at,
+                :version
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -375,8 +466,7 @@ module OctridevGithub
       vendor: 'vendor'
     }.freeze
     REQUIRED_FIELDS = %i[about_url name type url vendor].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :about_url, :name, :type, :url, :vendor
@@ -432,8 +522,18 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description owner registry].freeze
 
-    attr_reader :created_at, :description, :ecosystem, :html_url, :id, :name, :namespace, :owner,
-                :package_type, :package_version, :registry, :updated_at
+    attr_reader :created_at,
+                :description,
+                :ecosystem,
+                :html_url,
+                :id,
+                :name,
+                :namespace,
+                :owner,
+                :package_type,
+                :package_version,
+                :registry,
+                :updated_at
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -544,7 +644,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -554,7 +654,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -564,7 +664,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end

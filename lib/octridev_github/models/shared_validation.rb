@@ -14,8 +14,7 @@ module OctridevGithub
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[code].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[value].freeze
 
     attr_reader :resource, :field, :message, :code, :index, :value
@@ -42,6 +41,7 @@ module OctridevGithub
   class ValidationError
     include OrgsUpdateUnprocessableEntityError
     include GitCreateBlobUnprocessableEntityError
+
     FIELDS = {
       message: 'message',
       documentation_url: 'documentation_url',
@@ -78,14 +78,14 @@ module OctridevGithub
   # Validation Error Simple
   class ValidationErrorSimple
     include OrgsUpdateUnprocessableEntityError
+
     FIELDS = {
       message: 'message',
       documentation_url: 'documentation_url',
       errors: 'errors'
     }.freeze
     REQUIRED_FIELDS = %i[message documentation_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :message, :documentation_url, :errors

@@ -84,12 +84,41 @@ module OctridevGithub
       actor conclusion head_commit previous_attempt_url referenced_workflows triggering_actor
     ].freeze
 
-    attr_reader :actor, :artifacts_url, :cancel_url, :check_suite_id, :check_suite_node_id,
-                :check_suite_url, :conclusion, :created_at, :event, :head_branch, :head_commit,
-                :head_repository, :head_sha, :html_url, :id, :jobs_url, :logs_url, :name, :node_id,
-                :path, :previous_attempt_url, :pull_requests, :referenced_workflows, :repository,
-                :rerun_url, :run_attempt, :run_number, :run_started_at, :status, :triggering_actor,
-                :updated_at, :url, :workflow_id, :workflow_url, :display_title
+    attr_reader :actor,
+                :artifacts_url,
+                :cancel_url,
+                :check_suite_id,
+                :check_suite_node_id,
+                :check_suite_url,
+                :conclusion,
+                :created_at,
+                :event,
+                :head_branch,
+                :head_commit,
+                :head_repository,
+                :head_sha,
+                :html_url,
+                :id,
+                :jobs_url,
+                :logs_url,
+                :name,
+                :node_id,
+                :path,
+                :previous_attempt_url,
+                :pull_requests,
+                :referenced_workflows,
+                :repository,
+                :rerun_url,
+                :run_attempt,
+                :run_number,
+                :run_started_at,
+                :status,
+                :triggering_actor,
+                :updated_at,
+                :url,
+                :workflow_id,
+                :workflow_url,
+                :display_title
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -163,8 +192,14 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[workflow_run].freeze
 
-    attr_reader :action, :approver, :comment, :reviewers, :since, :workflow_job_run,
-                :workflow_job_runs, :workflow_run
+    attr_reader :action,
+                :approver,
+                :comment,
+                :reviewers,
+                :since,
+                :workflow_job_run,
+                :workflow_job_runs,
+                :workflow_run
     # @return [EnterpriseWebhooks] An enterprise on GitHub. Webhook payloads
     #   contain the `enterprise` property when the webhook is configured on an
     #   enterprise account or an organization that's part of an enterprise account.
@@ -217,7 +252,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -231,8 +266,8 @@ module OctridevGithub
     TIMED_OUT = 'timed_out'
     ACTION_REQUIRED = 'action_required'
     STALE = 'stale'
-    VALUES = [
-      'success', 'failure', 'neutral', 'cancelled', 'timed_out', 'action_required', 'stale'
+    VALUES = %w[
+      success failure neutral cancelled timed_out action_required stale
     ].freeze
     def self.from_value(value)
       value
@@ -245,7 +280,7 @@ module OctridevGithub
     COMPLETED = 'completed'
     QUEUED = 'queued'
     WAITING = 'waiting'
-    VALUES = ['requested', 'in_progress', 'completed', 'queued', 'waiting'].freeze
+    VALUES = %w[requested in_progress completed queued waiting].freeze
     def self.from_value(value)
       value
     end
@@ -255,7 +290,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end

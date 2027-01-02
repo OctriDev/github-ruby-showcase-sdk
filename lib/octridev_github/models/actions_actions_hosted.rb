@@ -96,7 +96,7 @@ module OctridevGithub
     SHUTDOWN = 'Shutdown'
     DELETING = 'Deleting'
     STUCK = 'Stuck'
-    VALUES = ['Ready', 'Provisioning', 'Shutdown', 'Deleting', 'Stuck'].freeze
+    VALUES = %w[Ready Provisioning Shutdown Deleting Stuck].freeze
     def self.from_value(value)
       value
     end
@@ -153,7 +153,7 @@ module OctridevGithub
     GITHUB = 'github'
     PARTNER = 'partner'
     CUSTOM = 'custom'
-    VALUES = ['github', 'partner', 'custom'].freeze
+    VALUES = %w[github partner custom].freeze
     def self.from_value(value)
       value
     end
@@ -174,8 +174,7 @@ module OctridevGithub
     REQUIRED_FIELDS = %i[
       id platform total_versions_size name source versions_count latest_version state
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The ID of the image. Use this ID for the `image` parameter
@@ -224,8 +223,7 @@ module OctridevGithub
       state_details: 'state_details'
     }.freeze
     REQUIRED_FIELDS = %i[version state size_gb created_on state_details].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The version of image.
@@ -264,8 +262,7 @@ module OctridevGithub
       current_usage: 'current_usage'
     }.freeze
     REQUIRED_FIELDS = %i[maximum current_usage].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The maximum number of static public IP addresses that can
@@ -336,8 +333,7 @@ module OctridevGithub
       storage_gb: 'storage_gb'
     }.freeze
     REQUIRED_FIELDS = %i[id cpu_cores memory_gb storage_gb].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID used for the `size` parameter when creating a new

@@ -79,7 +79,7 @@ module OctridevGithub
   module RepositoryHashAlgorithmHashAlgorithm
     SHA1 = 'sha1'
     SHA256 = 'sha256'
-    VALUES = ['sha1', 'sha256'].freeze
+    VALUES = %w[sha1 sha256].freeze
     def self.from_value(value)
       value
     end
@@ -161,7 +161,7 @@ module OctridevGithub
     TRIAGE = 'triage'
     TRIAGE_PLUS = 'triage_plus'
     MAINTAIN = 'maintain'
-    VALUES = ['read', 'write', 'admin', 'triage', 'triage_plus', 'maintain'].freeze
+    VALUES = %w[read write admin triage triage_plus maintain].freeze
     def self.from_value(value)
       value
     end

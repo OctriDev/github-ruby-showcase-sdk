@@ -13,7 +13,7 @@ module OctridevGithub
   module ActionsDefaultWorkflowPermissions
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -225,7 +225,7 @@ module OctridevGithub
     NONE = 'none'
     USER = 'user'
     ORGANIZATION = 'organization'
-    VALUES = ['none', 'user', 'organization'].freeze
+    VALUES = %w[none user organization].freeze
     def self.from_value(value)
       value
     end

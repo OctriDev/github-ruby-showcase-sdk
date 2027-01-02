@@ -11,8 +11,8 @@ module OctridevGithub
     ALREADY_EXISTS = 'already_exists'
     UNPROCESSABLE = 'unprocessable'
     CUSTOM = 'custom'
-    VALUES = [
-      'missing', 'missing_field', 'invalid', 'already_exists', 'unprocessable', 'custom'
+    VALUES = %w[
+      missing missing_field invalid already_exists unprocessable custom
     ].freeze
     def self.from_value(value)
       value
@@ -107,8 +107,8 @@ module OctridevGithub
     ALREADY_EXISTS = 'already_exists'
     UNPROCESSABLE = 'unprocessable'
     CUSTOM = 'custom'
-    VALUES = [
-      'missing', 'missing_field', 'invalid', 'already_exists', 'unprocessable', 'custom'
+    VALUES = %w[
+      missing missing_field invalid already_exists unprocessable custom
     ].freeze
     def self.from_value(value)
       value
@@ -206,8 +206,8 @@ module OctridevGithub
     ALREADY_EXISTS = 'already_exists'
     UNPROCESSABLE = 'unprocessable'
     CUSTOM = 'custom'
-    VALUES = [
-      'missing', 'missing_field', 'invalid', 'already_exists', 'unprocessable', 'custom'
+    VALUES = %w[
+      missing missing_field invalid already_exists unprocessable custom
     ].freeze
     def self.from_value(value)
       value
@@ -302,8 +302,8 @@ module OctridevGithub
     ALREADY_EXISTS = 'already_exists'
     UNPROCESSABLE = 'unprocessable'
     CUSTOM = 'custom'
-    VALUES = [
-      'missing', 'missing_field', 'invalid', 'already_exists', 'unprocessable', 'custom'
+    VALUES = %w[
+      missing missing_field invalid already_exists unprocessable custom
     ].freeze
     def self.from_value(value)
       value
@@ -401,8 +401,8 @@ module OctridevGithub
     ALREADY_EXISTS = 'already_exists'
     UNPROCESSABLE = 'unprocessable'
     CUSTOM = 'custom'
-    VALUES = [
-      'missing', 'missing_field', 'invalid', 'already_exists', 'unprocessable', 'custom'
+    VALUES = %w[
+      missing missing_field invalid already_exists unprocessable custom
     ].freeze
     def self.from_value(value)
       value
@@ -497,8 +497,8 @@ module OctridevGithub
     ALREADY_EXISTS = 'already_exists'
     UNPROCESSABLE = 'unprocessable'
     CUSTOM = 'custom'
-    VALUES = [
-      'missing', 'missing_field', 'invalid', 'already_exists', 'unprocessable', 'custom'
+    VALUES = %w[
+      missing missing_field invalid already_exists unprocessable custom
     ].freeze
     def self.from_value(value)
       value
@@ -508,7 +508,7 @@ module OctridevGithub
   module AgentAutomationsListAutomationsOwnerType
     USER = 'user'
     REPOSITORY = 'repository'
-    VALUES = ['user', 'repository'].freeze
+    VALUES = %w[user repository].freeze
     def self.from_value(value)
       value
     end
@@ -605,8 +605,8 @@ module OctridevGithub
     ALREADY_EXISTS = 'already_exists'
     UNPROCESSABLE = 'unprocessable'
     CUSTOM = 'custom'
-    VALUES = [
-      'missing', 'missing_field', 'invalid', 'already_exists', 'unprocessable', 'custom'
+    VALUES = %w[
+      missing missing_field invalid already_exists unprocessable custom
     ].freeze
     def self.from_value(value)
       value
@@ -616,7 +616,7 @@ module OctridevGithub
   module AgentAutomationsListAutomationTasksDirection
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end

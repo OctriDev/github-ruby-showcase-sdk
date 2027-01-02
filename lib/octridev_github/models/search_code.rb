@@ -33,8 +33,18 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[language].freeze
 
-    attr_reader :name, :path, :sha, :url, :git_url, :html_url, :score, :file_size, :language,
-                :last_modified_at, :line_numbers, :text_matches
+    attr_reader :name,
+                :path,
+                :sha,
+                :url,
+                :git_url,
+                :html_url,
+                :score,
+                :file_size,
+                :language,
+                :last_modified_at,
+                :line_numbers,
+                :text_matches
     # @return [MinimalRepository] Minimal Repository
     attr_reader :repository
 
@@ -94,8 +104,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[sha url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :sha, :url
@@ -175,8 +184,7 @@ module OctridevGithub
       sha: 'sha'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :url, :html_url, :sha
@@ -240,7 +248,14 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[author committer].freeze
 
-    attr_reader :url, :sha, :html_url, :comments_url, :commit, :parents, :score, :node_id,
+    attr_reader :url,
+                :sha,
+                :html_url,
+                :comments_url,
+                :commit,
+                :parents,
+                :score,
+                :node_id,
                 :text_matches
     # @return [NullableSimpleUser] A GitHub user.
     attr_reader :author
@@ -456,11 +471,37 @@ module OctridevGithub
       performed_via_github_app pinned_comment
     ].freeze
 
-    attr_reader :url, :repository_url, :labels_url, :comments_url, :events_url, :html_url, :id,
-                :node_id, :number, :title, :locked, :active_lock_reason, :assignees, :labels,
-                :sub_issues_summary, :issue_dependencies_summary, :issue_field_values, :state,
-                :state_reason, :comments, :created_at, :updated_at, :closed_at, :text_matches,
-                :pull_request, :body, :score, :draft, :body_html, :body_text, :timeline_url,
+    attr_reader :url,
+                :repository_url,
+                :labels_url,
+                :comments_url,
+                :events_url,
+                :html_url,
+                :id,
+                :node_id,
+                :number,
+                :title,
+                :locked,
+                :active_lock_reason,
+                :assignees,
+                :labels,
+                :sub_issues_summary,
+                :issue_dependencies_summary,
+                :issue_field_values,
+                :state,
+                :state_reason,
+                :comments,
+                :created_at,
+                :updated_at,
+                :closed_at,
+                :text_matches,
+                :pull_request,
+                :body,
+                :score,
+                :draft,
+                :body_html,
+                :body_text,
+                :timeline_url,
                 :reactions
     # @return [NullableSimpleUser] A GitHub user.
     attr_reader :user
@@ -568,8 +609,7 @@ module OctridevGithub
       pull: 'pull'
     }.freeze
     REQUIRED_FIELDS = %i[admin push pull].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :admin, :maintain, :push, :triage, :pull

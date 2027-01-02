@@ -45,9 +45,25 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description user].freeze
 
-    attr_reader :url, :forks_url, :commits_url, :id, :node_id, :git_pull_url, :git_push_url, :html_url,
-                :files, :public, :created_at, :updated_at, :description, :comments, :comments_enabled,
-                :comments_url, :truncated, :forks, :history
+    attr_reader :url,
+                :forks_url,
+                :commits_url,
+                :id,
+                :node_id,
+                :git_pull_url,
+                :git_push_url,
+                :html_url,
+                :files,
+                :public,
+                :created_at,
+                :updated_at,
+                :description,
+                :comments,
+                :comments_enabled,
+                :comments_url,
+                :truncated,
+                :forks,
+                :history
     # @return [NullableSimpleUser] A GitHub user.
     attr_reader :user
     # @return [SimpleUser] A GitHub user.
@@ -78,8 +94,7 @@ module OctridevGithub
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[html_url].freeze
 
     attr_reader :reason, :created_at, :html_url
@@ -195,8 +210,7 @@ module OctridevGithub
       deletions: 'deletions'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :total, :additions, :deletions
@@ -269,8 +283,7 @@ module OctridevGithub
       deletions: 'deletions'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :total, :additions, :deletions
@@ -417,9 +430,25 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description user owner].freeze
 
-    attr_reader :url, :forks_url, :commits_url, :id, :node_id, :git_pull_url, :git_push_url, :html_url,
-                :files, :public, :created_at, :updated_at, :description, :comments, :comments_enabled,
-                :comments_url, :truncated, :forks, :history
+    attr_reader :url,
+                :forks_url,
+                :commits_url,
+                :id,
+                :node_id,
+                :git_pull_url,
+                :git_push_url,
+                :html_url,
+                :files,
+                :public,
+                :created_at,
+                :updated_at,
+                :description,
+                :comments,
+                :comments_enabled,
+                :comments_url,
+                :truncated,
+                :forks,
+                :history
     # @return [NullableSimpleUser] A GitHub user.
     attr_reader :user
     # @return [NullableSimpleUser] A GitHub user.
@@ -486,9 +515,26 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[forks history fork_of description user].freeze
 
-    attr_reader :forks, :history, :url, :forks_url, :commits_url, :id, :node_id, :git_pull_url,
-                :git_push_url, :html_url, :files, :public, :created_at, :updated_at, :description,
-                :comments, :comments_enabled, :user, :comments_url, :truncated
+    attr_reader :forks,
+                :history,
+                :url,
+                :forks_url,
+                :commits_url,
+                :id,
+                :node_id,
+                :git_pull_url,
+                :git_push_url,
+                :html_url,
+                :files,
+                :public,
+                :created_at,
+                :updated_at,
+                :description,
+                :comments,
+                :comments_enabled,
+                :user,
+                :comments_url,
+                :truncated
     # @return [GistSimpleForkOf] Gist
     attr_reader :fork_of
     # @return [SimpleUser] A GitHub user.

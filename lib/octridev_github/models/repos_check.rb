@@ -11,8 +11,7 @@ module OctridevGithub
       paused: 'paused'
     }.freeze
     REQUIRED_FIELDS = %i[enabled paused].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether Dependabot security updates are enabled for the
@@ -47,8 +46,7 @@ module OctridevGithub
       enforced_by_owner: 'enforced_by_owner'
     }.freeze
     REQUIRED_FIELDS = %i[enabled enforced_by_owner].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether immutable releases are enabled for the repository.

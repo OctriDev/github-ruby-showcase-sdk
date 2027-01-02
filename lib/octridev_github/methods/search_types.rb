@@ -8,6 +8,7 @@ module OctridevGithub
     module Search
       class SearchCodeResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           incomplete_results: 'incomplete_results',
@@ -48,6 +49,7 @@ module OctridevGithub
 
       class SearchCommitsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           incomplete_results: 'incomplete_results',
@@ -88,6 +90,7 @@ module OctridevGithub
 
       class SearchIssuesAndPullRequestsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           incomplete_results: 'incomplete_results',
@@ -147,6 +150,7 @@ module OctridevGithub
 
       class SearchLabelsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           incomplete_results: 'incomplete_results',
@@ -187,6 +191,7 @@ module OctridevGithub
 
       class SearchReposResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           incomplete_results: 'incomplete_results',
@@ -227,6 +232,7 @@ module OctridevGithub
 
       class SearchTopicsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           incomplete_results: 'incomplete_results',
@@ -267,6 +273,7 @@ module OctridevGithub
 
       class SearchUsersResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           incomplete_results: 'incomplete_results',
@@ -314,10 +321,10 @@ module OctridevGithub
         SERVER_ERROR = 'server_error'
         ONLY_NON_SEMANTIC_FIELDS_REQUESTED = 'only_non_semantic_fields_requested'
         SERVICE_UNAVAILABLE = 'service_unavailable'
-        VALUES = [
-          'no_text_terms', 'quoted_text', 'non_issue_target', 'or_boolean_not_supported',
-          'no_accessible_repos', 'server_error', 'only_non_semantic_fields_requested',
-          'service_unavailable'
+        VALUES = %w[
+          no_text_terms quoted_text non_issue_target or_boolean_not_supported
+          no_accessible_repos server_error only_non_semantic_fields_requested
+          service_unavailable
         ].freeze
         def self.from_value(value)
           value
@@ -328,7 +335,7 @@ module OctridevGithub
         LEXICAL = 'lexical'
         SEMANTIC = 'semantic'
         HYBRID = 'hybrid'
-        VALUES = ['lexical', 'semantic', 'hybrid'].freeze
+        VALUES = %w[lexical semantic hybrid].freeze
         def self.from_value(value)
           value
         end

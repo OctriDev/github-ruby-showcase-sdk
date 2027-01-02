@@ -10,8 +10,7 @@ module OctridevGithub
       validation_errors: 'validation_errors'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A summary message describing the error.
@@ -44,8 +43,7 @@ module OctridevGithub
       validation_errors: 'validation_errors'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A summary message describing the error.

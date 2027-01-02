@@ -52,9 +52,23 @@ module OctridevGithub
       author body created_at name published_at tarball_url updated_at zipball_url
     ].freeze
 
-    attr_reader :assets, :assets_url, :author, :body, :created_at, :discussion_url, :html_url, :id,
-                :name, :node_id, :published_at, :reactions, :tarball_url, :updated_at, :upload_url,
-                :url, :zipball_url
+    attr_reader :assets,
+                :assets_url,
+                :author,
+                :body,
+                :created_at,
+                :discussion_url,
+                :html_url,
+                :id,
+                :name,
+                :node_id,
+                :published_at,
+                :reactions,
+                :tarball_url,
+                :updated_at,
+                :upload_url,
+                :url,
+                :zipball_url
     # @return [Boolean] Whether the release is a draft or published
     attr_reader :draft
     # @return [Boolean] Whether or not the release is immutable.
@@ -98,7 +112,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -108,7 +122,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -117,7 +131,7 @@ module OctridevGithub
   module WebhooksRepositorySelection
     ALL = 'all'
     SELECTED = 'selected'
-    VALUES = ['all', 'selected'].freeze
+    VALUES = %w[all selected].freeze
     def self.from_value(value)
       value
     end
@@ -155,9 +169,26 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
                 :url
 
     def initialize(**attributes)
@@ -217,6 +248,7 @@ module OctridevGithub
   module WebhooksReviewers
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| ::OctridevGithub::WebhooksReviewersItem.from_hash(item) }
     end
   end
@@ -225,7 +257,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -321,16 +353,31 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :admin_enforced, :allow_deletions_enforcement_level,
-                :allow_force_pushes_enforcement_level, :authorized_actor_names,
-                :authorized_actors_only, :authorized_dismissal_actors_only, :create_protected,
-                :created_at, :dismiss_stale_reviews_on_push, :id, :ignore_approvals_from_contributors,
-                :linear_history_requirement_enforcement_level, :merge_queue_enforcement_level, :name,
-                :pull_request_reviews_enforcement_level, :repository_id, :require_code_owner_review,
-                :required_approving_review_count, :required_conversation_resolution_level,
-                :required_deployments_enforcement_level, :required_status_checks,
-                :required_status_checks_enforcement_level, :signature_requirement_enforcement_level,
-                :strict_required_status_checks_policy, :updated_at
+    attr_reader :admin_enforced,
+                :allow_deletions_enforcement_level,
+                :allow_force_pushes_enforcement_level,
+                :authorized_actor_names,
+                :authorized_actors_only,
+                :authorized_dismissal_actors_only,
+                :create_protected,
+                :created_at,
+                :dismiss_stale_reviews_on_push,
+                :id,
+                :ignore_approvals_from_contributors,
+                :linear_history_requirement_enforcement_level,
+                :merge_queue_enforcement_level,
+                :name,
+                :pull_request_reviews_enforcement_level,
+                :repository_id,
+                :require_code_owner_review,
+                :required_approving_review_count,
+                :required_conversation_resolution_level,
+                :required_deployments_enforcement_level,
+                :required_status_checks,
+                :required_status_checks_enforcement_level,
+                :signature_requirement_enforcement_level,
+                :strict_required_status_checks_policy,
+                :updated_at
     # @return [WebhooksRuleLockBranchEnforcementLevel] The enforcement level of
     #   the branch lock setting. `off` means the branch is not locked, `non_admins`
     #   means the branch is read-only for non_admins, and `everyone` means the
@@ -366,7 +413,7 @@ module OctridevGithub
     OFF = 'off'
     NON_ADMINS = 'non_admins'
     EVERYONE = 'everyone'
-    VALUES = ['off', 'non_admins', 'everyone'].freeze
+    VALUES = %w[off non_admins everyone].freeze
     def self.from_value(value)
       value
     end
@@ -376,7 +423,7 @@ module OctridevGithub
     OFF = 'off'
     NON_ADMINS = 'non_admins'
     EVERYONE = 'everyone'
-    VALUES = ['off', 'non_admins', 'everyone'].freeze
+    VALUES = %w[off non_admins everyone].freeze
     def self.from_value(value)
       value
     end
@@ -386,7 +433,7 @@ module OctridevGithub
     OFF = 'off'
     NON_ADMINS = 'non_admins'
     EVERYONE = 'everyone'
-    VALUES = ['off', 'non_admins', 'everyone'].freeze
+    VALUES = %w[off non_admins everyone].freeze
     def self.from_value(value)
       value
     end
@@ -396,7 +443,7 @@ module OctridevGithub
     OFF = 'off'
     NON_ADMINS = 'non_admins'
     EVERYONE = 'everyone'
-    VALUES = ['off', 'non_admins', 'everyone'].freeze
+    VALUES = %w[off non_admins everyone].freeze
     def self.from_value(value)
       value
     end
@@ -406,7 +453,7 @@ module OctridevGithub
     OFF = 'off'
     NON_ADMINS = 'non_admins'
     EVERYONE = 'everyone'
-    VALUES = ['off', 'non_admins', 'everyone'].freeze
+    VALUES = %w[off non_admins everyone].freeze
     def self.from_value(value)
       value
     end
@@ -416,7 +463,7 @@ module OctridevGithub
     OFF = 'off'
     NON_ADMINS = 'non_admins'
     EVERYONE = 'everyone'
-    VALUES = ['off', 'non_admins', 'everyone'].freeze
+    VALUES = %w[off non_admins everyone].freeze
     def self.from_value(value)
       value
     end
@@ -426,7 +473,7 @@ module OctridevGithub
     OFF = 'off'
     NON_ADMINS = 'non_admins'
     EVERYONE = 'everyone'
-    VALUES = ['off', 'non_admins', 'everyone'].freeze
+    VALUES = %w[off non_admins everyone].freeze
     def self.from_value(value)
       value
     end
@@ -436,7 +483,7 @@ module OctridevGithub
     OFF = 'off'
     NON_ADMINS = 'non_admins'
     EVERYONE = 'everyone'
-    VALUES = ['off', 'non_admins', 'everyone'].freeze
+    VALUES = %w[off non_admins everyone].freeze
     def self.from_value(value)
       value
     end
@@ -446,7 +493,7 @@ module OctridevGithub
     OFF = 'off'
     NON_ADMINS = 'non_admins'
     EVERYONE = 'everyone'
-    VALUES = ['off', 'non_admins', 'everyone'].freeze
+    VALUES = %w[off non_admins everyone].freeze
     def self.from_value(value)
       value
     end
@@ -456,7 +503,7 @@ module OctridevGithub
     OFF = 'off'
     NON_ADMINS = 'non_admins'
     EVERYONE = 'everyone'
-    VALUES = ['off', 'non_admins', 'everyone'].freeze
+    VALUES = %w[off non_admins everyone].freeze
     def self.from_value(value)
       value
     end
@@ -468,8 +515,7 @@ module OctridevGithub
       vector_string: 'vector_string'
     }.freeze
     REQUIRED_FIELDS = %i[score vector_string].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[vector_string].freeze
 
     attr_reader :score, :vector_string
@@ -498,8 +544,7 @@ module OctridevGithub
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[cwe_id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :cwe_id, :name
@@ -528,8 +573,7 @@ module OctridevGithub
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[type value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :type, :value
@@ -557,8 +601,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :url
@@ -586,8 +629,7 @@ module OctridevGithub
       identifier: 'identifier'
     }.freeze
     REQUIRED_FIELDS = %i[identifier].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :identifier
@@ -616,8 +658,7 @@ module OctridevGithub
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[ecosystem name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :ecosystem, :name

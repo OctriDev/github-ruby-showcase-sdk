@@ -163,8 +163,7 @@ module OctridevGithub
       completed: 'completed'
     }.freeze
     REQUIRED_FIELDS = %i[id title].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[duration start_date].freeze
 
     # @return [String] The unique identifier of the iteration setting.
@@ -205,8 +204,7 @@ module OctridevGithub
       html: 'html'
     }.freeze
     REQUIRED_FIELDS = %i[raw html].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :raw, :html
@@ -286,8 +284,7 @@ module OctridevGithub
       description: 'description'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[color description].freeze
 
     # @return [String] The unique identifier of the option.
@@ -324,8 +321,7 @@ module OctridevGithub
       html: 'html'
     }.freeze
     REQUIRED_FIELDS = %i[raw html].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :raw, :html
@@ -355,8 +351,7 @@ module OctridevGithub
       html: 'html'
     }.freeze
     REQUIRED_FIELDS = %i[raw html].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :raw, :html
@@ -502,7 +497,7 @@ module OctridevGithub
     AT_RISK = 'AT_RISK'
     OFF_TRACK = 'OFF_TRACK'
     COMPLETE = 'COMPLETE'
-    VALUES = ['INACTIVE', 'ON_TRACK', 'AT_RISK', 'OFF_TRACK', 'COMPLETE'].freeze
+    VALUES = %w[INACTIVE ON_TRACK AT_RISK OFF_TRACK COMPLETE].freeze
     def self.from_value(value)
       value
     end
@@ -601,7 +596,7 @@ module OctridevGithub
     TABLE = 'table'
     BOARD = 'board'
     ROADMAP = 'roadmap'
-    VALUES = ['table', 'board', 'roadmap'].freeze
+    VALUES = %w[table board roadmap].freeze
     def self.from_value(value)
       value
     end

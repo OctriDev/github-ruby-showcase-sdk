@@ -8,6 +8,7 @@ module OctridevGithub
   class BlockingAddedIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -70,6 +71,7 @@ module OctridevGithub
   class BlockingRemovedIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',

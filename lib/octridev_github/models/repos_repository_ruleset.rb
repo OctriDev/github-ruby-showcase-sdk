@@ -9,8 +9,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The URL of the ruleset
@@ -39,8 +38,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The html URL of the ruleset
@@ -196,7 +194,7 @@ module OctridevGithub
     PULL_REQUESTS_ONLY = 'pull_requests_only'
     NEVER = 'never'
     EXEMPT = 'exempt'
-    VALUES = ['always', 'pull_requests_only', 'never', 'exempt'].freeze
+    VALUES = %w[always pull_requests_only never exempt].freeze
     def self.from_value(value)
       value
     end
@@ -206,7 +204,7 @@ module OctridevGithub
     REPOSITORY = 'Repository'
     ORGANIZATION = 'Organization'
     ENTERPRISE = 'Enterprise'
-    VALUES = ['Repository', 'Organization', 'Enterprise'].freeze
+    VALUES = %w[Repository Organization Enterprise].freeze
     def self.from_value(value)
       value
     end
@@ -217,7 +215,7 @@ module OctridevGithub
     TAG = 'tag'
     PUSH = 'push'
     REPOSITORY = 'repository'
-    VALUES = ['branch', 'tag', 'push', 'repository'].freeze
+    VALUES = %w[branch tag push repository].freeze
     def self.from_value(value)
       value
     end
@@ -284,8 +282,8 @@ module OctridevGithub
     TEAM = 'Team'
     DEPLOY_KEY = 'DeployKey'
     USER = 'User'
-    VALUES = [
-      'Integration', 'OrganizationAdmin', 'RepositoryRole', 'Team', 'DeployKey', 'User'
+    VALUES = %w[
+      Integration OrganizationAdmin RepositoryRole Team DeployKey User
     ].freeze
     def self.from_value(value)
       value
@@ -296,7 +294,7 @@ module OctridevGithub
     ALWAYS = 'always'
     PULL_REQUEST = 'pull_request'
     EXEMPT = 'exempt'
-    VALUES = ['always', 'pull_request', 'exempt'].freeze
+    VALUES = %w[always pull_request exempt].freeze
     def self.from_value(value)
       value
     end
@@ -308,8 +306,7 @@ module OctridevGithub
       exclude: 'exclude'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Array of ref names or patterns to include. One of
@@ -342,6 +339,7 @@ module OctridevGithub
   # Parameters for a repository ruleset ref name condition
   class RepositoryRulesetConditions
     include RepositoryRulesetConditionsValue
+
     FIELDS = {
       ref_name: 'ref_name'
     }.freeze

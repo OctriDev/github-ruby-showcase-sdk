@@ -9,7 +9,7 @@ module OctridevGithub
     UPDATED = 'updated'
     ENDS_AT = 'ends_at'
     PUBLISHED = 'published'
-    VALUES = ['created', 'updated', 'ends_at', 'published'].freeze
+    VALUES = %w[created updated ends_at published].freeze
     def self.from_value(value)
       value
     end
@@ -18,7 +18,7 @@ module OctridevGithub
   module CampaignState
     OPEN = 'open'
     CLOSED = 'closed'
-    VALUES = ['open', 'closed'].freeze
+    VALUES = %w[open closed].freeze
     def self.from_value(value)
       value
     end
@@ -31,8 +31,7 @@ module OctridevGithub
       in_progress_count: 'in_progress_count'
     }.freeze
     REQUIRED_FIELDS = %i[open_count closed_count in_progress_count].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of open alerts

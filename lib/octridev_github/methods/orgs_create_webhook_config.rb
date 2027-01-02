@@ -256,6 +256,7 @@ module OctridevGithub
 
       class OrgsListAppInstallationsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           installations: 'installations'
@@ -382,6 +383,7 @@ module OctridevGithub
 
       class OrgsListOrgRolesResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           roles: 'roles'
@@ -429,8 +431,7 @@ module OctridevGithub
           async: 'async'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] When set to `true`, the request will be performed

@@ -8,6 +8,7 @@ module OctridevGithub
   class IssueTypeRemovedIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -126,7 +127,7 @@ module OctridevGithub
     RED = 'red'
     PINK = 'pink'
     PURPLE = 'purple'
-    VALUES = ['gray', 'blue', 'green', 'yellow', 'orange', 'red', 'pink', 'purple'].freeze
+    VALUES = %w[gray blue green yellow orange red pink purple].freeze
     def self.from_value(value)
       value
     end

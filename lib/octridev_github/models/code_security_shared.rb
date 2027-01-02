@@ -48,7 +48,7 @@ module OctridevGithub
     STANDARD = 'standard'
     LABELED = 'labeled'
     NOT_SET = 'not_set'
-    VALUES = ['standard', 'labeled', 'not_set'].freeze
+    VALUES = %w[standard labeled not_set].freeze
     def self.from_value(value)
       value
     end
@@ -60,8 +60,7 @@ module OctridevGithub
       allow_advanced: 'allow_advanced'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[allow_advanced].freeze
 
     # @return [Boolean] Whether to allow repos which use advanced setup
@@ -92,8 +91,7 @@ module OctridevGithub
       labeled_runners: 'labeled_runners'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether to use runners labeled with
@@ -124,8 +122,7 @@ module OctridevGithub
       allow_advanced: 'allow_advanced'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[allow_advanced].freeze
 
     # @return [Boolean] Whether to allow repos which use advanced setup
@@ -494,7 +491,7 @@ module OctridevGithub
     DISABLED = 'disabled'
     CODE_SECURITY = 'code_security'
     SECRET_PROTECTION = 'secret_protection'
-    VALUES = ['enabled', 'disabled', 'code_security', 'secret_protection'].freeze
+    VALUES = %w[enabled disabled code_security secret_protection].freeze
     def self.from_value(value)
       value
     end
@@ -504,7 +501,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     NOT_SET = 'not_set'
-    VALUES = ['enabled', 'disabled', 'not_set'].freeze
+    VALUES = %w[enabled disabled not_set].freeze
     def self.from_value(value)
       value
     end
@@ -514,7 +511,7 @@ module OctridevGithub
     STANDARD = 'standard'
     LABELED = 'labeled'
     NOT_SET = 'not_set'
-    VALUES = ['standard', 'labeled', 'not_set'].freeze
+    VALUES = %w[standard labeled not_set].freeze
     def self.from_value(value)
       value
     end
@@ -524,7 +521,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     NOT_SET = 'not_set'
-    VALUES = ['enabled', 'disabled', 'not_set'].freeze
+    VALUES = %w[enabled disabled not_set].freeze
     def self.from_value(value)
       value
     end
@@ -534,7 +531,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     NOT_SET = 'not_set'
-    VALUES = ['enabled', 'disabled', 'not_set'].freeze
+    VALUES = %w[enabled disabled not_set].freeze
     def self.from_value(value)
       value
     end
@@ -544,7 +541,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     NOT_SET = 'not_set'
-    VALUES = ['enabled', 'disabled', 'not_set'].freeze
+    VALUES = %w[enabled disabled not_set].freeze
     def self.from_value(value)
       value
     end
@@ -554,7 +551,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     NOT_SET = 'not_set'
-    VALUES = ['enabled', 'disabled', 'not_set'].freeze
+    VALUES = %w[enabled disabled not_set].freeze
     def self.from_value(value)
       value
     end
@@ -564,7 +561,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     NOT_SET = 'not_set'
-    VALUES = ['enabled', 'disabled', 'not_set'].freeze
+    VALUES = %w[enabled disabled not_set].freeze
     def self.from_value(value)
       value
     end
@@ -574,7 +571,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     NOT_SET = 'not_set'
-    VALUES = ['enabled', 'disabled', 'not_set'].freeze
+    VALUES = %w[enabled disabled not_set].freeze
     def self.from_value(value)
       value
     end
@@ -584,7 +581,7 @@ module OctridevGithub
     ENFORCED = 'enforced'
     UNENFORCED = 'unenforced'
     ENTERPRISE_ENFORCED = 'enterprise_enforced'
-    VALUES = ['enforced', 'unenforced', 'enterprise_enforced'].freeze
+    VALUES = %w[enforced unenforced enterprise_enforced].freeze
     def self.from_value(value)
       value
     end
@@ -594,7 +591,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     NOT_SET = 'not_set'
-    VALUES = ['enabled', 'disabled', 'not_set'].freeze
+    VALUES = %w[enabled disabled not_set].freeze
     def self.from_value(value)
       value
     end
@@ -604,7 +601,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     NOT_SET = 'not_set'
-    VALUES = ['enabled', 'disabled', 'not_set'].freeze
+    VALUES = %w[enabled disabled not_set].freeze
     def self.from_value(value)
       value
     end
@@ -614,7 +611,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     NOT_SET = 'not_set'
-    VALUES = ['enabled', 'disabled', 'not_set'].freeze
+    VALUES = %w[enabled disabled not_set].freeze
     def self.from_value(value)
       value
     end
@@ -624,7 +621,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     NOT_SET = 'not_set'
-    VALUES = ['enabled', 'disabled', 'not_set'].freeze
+    VALUES = %w[enabled disabled not_set].freeze
     def self.from_value(value)
       value
     end
@@ -633,7 +630,7 @@ module OctridevGithub
   module CodeSecurityConfigurationSecretScanningDelegatedBypassOptionsReviewersItemMode
     ALWAYS = 'ALWAYS'
     EXEMPT = 'EXEMPT'
-    VALUES = ['ALWAYS', 'EXEMPT'].freeze
+    VALUES = %w[ALWAYS EXEMPT].freeze
     def self.from_value(value)
       value
     end
@@ -642,7 +639,7 @@ module OctridevGithub
   module CodeSecurityConfigurationSecretScanningDelegatedBypassOptionsReviewersItemReviewerType
     TEAM = 'TEAM'
     ROLE = 'ROLE'
-    VALUES = ['TEAM', 'ROLE'].freeze
+    VALUES = %w[TEAM ROLE].freeze
     def self.from_value(value)
       value
     end
@@ -652,7 +649,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     NOT_SET = 'not_set'
-    VALUES = ['enabled', 'disabled', 'not_set'].freeze
+    VALUES = %w[enabled disabled not_set].freeze
     def self.from_value(value)
       value
     end
@@ -662,7 +659,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     NOT_SET = 'not_set'
-    VALUES = ['enabled', 'disabled', 'not_set'].freeze
+    VALUES = %w[enabled disabled not_set].freeze
     def self.from_value(value)
       value
     end
@@ -672,7 +669,7 @@ module OctridevGithub
     ENABLED = 'enabled'
     DISABLED = 'disabled'
     NOT_SET = 'not_set'
-    VALUES = ['enabled', 'disabled', 'not_set'].freeze
+    VALUES = %w[enabled disabled not_set].freeze
     def self.from_value(value)
       value
     end

@@ -47,8 +47,7 @@ module OctridevGithub
       deployments: 'deployments'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :issues, :checks, :metadata, :contents, :deployments
@@ -106,7 +105,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description].freeze
 
-    attr_reader :node_id, :client_id, :owner, :description, :external_url, :html_url, :created_at,
+    attr_reader :node_id,
+                :client_id,
+                :owner,
+                :description,
+                :external_url,
+                :html_url,
+                :created_at,
                 :updated_at
     # @return [Integer] Unique identifier of the GitHub app
     attr_reader :id
@@ -194,7 +199,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[user performed_via_github_app pin minimized].freeze
 
-    attr_reader :node_id, :body_text, :body_html, :html_url, :created_at, :updated_at, :issue_url,
+    attr_reader :node_id,
+                :body_text,
+                :body_html,
+                :html_url,
+                :created_at,
+                :updated_at,
+                :issue_url,
                 :reactions
     # @return [Integer] Unique identifier of the issue comment
     attr_reader :id
@@ -243,8 +254,7 @@ module OctridevGithub
       reason: 'reason'
     }.freeze
     REQUIRED_FIELDS = %i[reason].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[reason].freeze
 
     # @return [String] The reason the comment was minimized.
@@ -279,8 +289,7 @@ module OctridevGithub
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = %i[key name url spdx_id node_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[url spdx_id].freeze
 
     attr_reader :key, :name, :url, :spdx_id, :node_id, :html_url
@@ -341,8 +350,18 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description creator closed_at due_on].freeze
 
-    attr_reader :url, :html_url, :labels_url, :id, :node_id, :description, :open_issues,
-                :closed_issues, :created_at, :updated_at, :closed_at, :due_on
+    attr_reader :url,
+                :html_url,
+                :labels_url,
+                :id,
+                :node_id,
+                :description,
+                :open_issues,
+                :closed_issues,
+                :created_at,
+                :updated_at,
+                :closed_at,
+                :due_on
     # @return [Integer] The number of the milestone.
     attr_reader :number
     # @return [NullableMilestoneState] The state of the milestone.
@@ -373,7 +392,7 @@ module OctridevGithub
   module NullableMilestoneState
     OPEN = 'open'
     CLOSED = 'closed'
-    VALUES = ['open', 'closed'].freeze
+    VALUES = %w[open closed].freeze
     def self.from_value(value)
       value
     end
@@ -425,8 +444,7 @@ module OctridevGithub
       maintain: 'maintain'
     }.freeze
     REQUIRED_FIELDS = %i[admin pull push].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :admin, :pull, :triage, :push, :maintain
@@ -456,8 +474,7 @@ module OctridevGithub
       lexical_commit_sha: 'lexical_commit_sha'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :lexical_search_ok, :lexical_commit_sha

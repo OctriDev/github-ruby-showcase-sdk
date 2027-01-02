@@ -11,8 +11,7 @@ module OctridevGithub
       self_: 'self'
     }.freeze
     REQUIRED_FIELDS = %i[git html self_].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[git html].freeze
 
     attr_reader :git, :html, :self_
@@ -60,7 +59,16 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[git_url html_url download_url].freeze
 
-    attr_reader :type, :size, :name, :path, :content, :sha, :url, :git_url, :html_url, :download_url,
+    attr_reader :type,
+                :size,
+                :name,
+                :path,
+                :content,
+                :sha,
+                :url,
+                :git_url,
+                :html_url,
+                :download_url,
                 :links
 
     def initialize(**attributes)
@@ -84,6 +92,7 @@ module OctridevGithub
   module ContentDirectory
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| ::OctridevGithub::ContentDirectoryItem.from_hash(item) }
     end
   end
@@ -93,7 +102,7 @@ module OctridevGithub
     FILE = 'file'
     SUBMODULE = 'submodule'
     SYMLINK = 'symlink'
-    VALUES = ['dir', 'file', 'submodule', 'symlink'].freeze
+    VALUES = %w[dir file submodule symlink].freeze
     def self.from_value(value)
       value
     end
@@ -106,8 +115,7 @@ module OctridevGithub
       self_: 'self'
     }.freeze
     REQUIRED_FIELDS = %i[git html self_].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[git html].freeze
 
     attr_reader :git, :html, :self_
@@ -133,6 +141,7 @@ module OctridevGithub
   # Content File
   class ContentFile
     include ReposGetContentResponse
+
     FIELDS = {
       type: 'type',
       encoding: 'encoding',
@@ -162,8 +171,20 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[git_url html_url download_url].freeze
 
-    attr_reader :type, :encoding, :size, :name, :path, :content, :sha, :url, :git_url, :html_url,
-                :download_url, :links, :target, :submodule_git_url
+    attr_reader :type,
+                :encoding,
+                :size,
+                :name,
+                :path,
+                :content,
+                :sha,
+                :url,
+                :git_url,
+                :html_url,
+                :download_url,
+                :links,
+                :target,
+                :submodule_git_url
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -200,8 +221,7 @@ module OctridevGithub
       self_: 'self'
     }.freeze
     REQUIRED_FIELDS = %i[git html self_].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[git html].freeze
 
     attr_reader :git, :html, :self_
@@ -227,6 +247,7 @@ module OctridevGithub
   # An object describing a submodule
   class ContentSubmodule
     include ReposGetContentResponse
+
     FIELDS = {
       type: 'type',
       submodule_git_url: 'submodule_git_url',
@@ -253,8 +274,17 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[git_url html_url download_url].freeze
 
-    attr_reader :type, :submodule_git_url, :size, :name, :path, :sha, :url, :git_url, :html_url,
-                :download_url, :links
+    attr_reader :type,
+                :submodule_git_url,
+                :size,
+                :name,
+                :path,
+                :sha,
+                :url,
+                :git_url,
+                :html_url,
+                :download_url,
+                :links
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -291,8 +321,7 @@ module OctridevGithub
       self_: 'self'
     }.freeze
     REQUIRED_FIELDS = %i[git html self_].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[git html].freeze
 
     attr_reader :git, :html, :self_
@@ -318,6 +347,7 @@ module OctridevGithub
   # An object describing a symlink
   class ContentSymlink
     include ReposGetContentResponse
+
     FIELDS = {
       type: 'type',
       target: 'target',
@@ -344,7 +374,16 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[git_url html_url download_url].freeze
 
-    attr_reader :type, :target, :size, :name, :path, :sha, :url, :git_url, :html_url, :download_url,
+    attr_reader :type,
+                :target,
+                :size,
+                :name,
+                :path,
+                :sha,
+                :url,
+                :git_url,
+                :html_url,
+                :download_url,
                 :links
 
     def initialize(**attributes)
@@ -384,8 +423,7 @@ module OctridevGithub
       uniques: 'uniques'
     }.freeze
     REQUIRED_FIELDS = %i[path title count uniques].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :path, :title, :count, :uniques
@@ -415,8 +453,7 @@ module OctridevGithub
       self_: 'self'
     }.freeze
     REQUIRED_FIELDS = %i[git html self_].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[git html].freeze
 
     attr_reader :git, :html, :self_
@@ -487,8 +524,7 @@ module OctridevGithub
       self_: 'self'
     }.freeze
     REQUIRED_FIELDS = %i[git html self_].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[git html].freeze
 
     attr_reader :git, :html, :self_
@@ -539,8 +575,19 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[git_url html_url download_url].freeze
 
-    attr_reader :type, :size, :name, :path, :sha, :content, :url, :git_url, :html_url, :download_url,
-                :entries, :encoding, :links
+    attr_reader :type,
+                :size,
+                :name,
+                :path,
+                :sha,
+                :content,
+                :url,
+                :git_url,
+                :html_url,
+                :download_url,
+                :entries,
+                :encoding,
+                :links
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)

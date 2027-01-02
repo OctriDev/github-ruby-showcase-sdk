@@ -14,8 +14,7 @@ module OctridevGithub
       previous_column_name: 'previous_column_name'
     }.freeze
     REQUIRED_FIELDS = %i[id url project_id project_url column_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :url, :project_id, :project_url, :column_name, :previous_column_name
@@ -42,6 +41,7 @@ module OctridevGithub
   class MovedColumnInProjectIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -107,8 +107,7 @@ module OctridevGithub
       previous_column_name: 'previous_column_name'
     }.freeze
     REQUIRED_FIELDS = %i[id url project_id project_url column_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :url, :project_id, :project_url, :column_name, :previous_column_name
@@ -135,6 +134,7 @@ module OctridevGithub
   class RemovedFromProjectIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -196,8 +196,7 @@ module OctridevGithub
       to: 'to'
     }.freeze
     REQUIRED_FIELDS = %i[from to].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :from, :to
@@ -224,6 +223,7 @@ module OctridevGithub
   class RenamedIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -282,6 +282,7 @@ module OctridevGithub
   # State Change Issue Event
   class StateChangeIssueEvent
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -348,6 +349,7 @@ module OctridevGithub
   # Unassigned Issue Event
   class UnassignedIssueEvent
     include IssueEventForIssue
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',
@@ -418,8 +420,7 @@ module OctridevGithub
       color: 'color'
     }.freeze
     REQUIRED_FIELDS = %i[name color].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name, :color
@@ -446,6 +447,7 @@ module OctridevGithub
   class UnlabeledIssueEvent
     include IssueEventForIssue
     include TimelineIssueEvents
+
     FIELDS = {
       id: 'id',
       node_id: 'node_id',

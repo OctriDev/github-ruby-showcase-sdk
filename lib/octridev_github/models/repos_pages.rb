@@ -49,10 +49,10 @@ module OctridevGithub
     DEPLOYMENT_ATTEMPT_ERROR = 'deployment_attempt_error'
     DEPLOYMENT_LOST = 'deployment_lost'
     SUCCEED = 'succeed'
-    VALUES = [
-      'deployment_in_progress', 'syncing_files', 'finished_file_sync', 'updating_pages', 'purging_cdn',
-      'deployment_cancelled', 'deployment_failed', 'deployment_content_failed',
-      'deployment_attempt_error', 'deployment_lost', 'succeed'
+    VALUES = %w[
+      deployment_in_progress syncing_files finished_file_sync updating_pages purging_cdn
+      deployment_cancelled deployment_failed deployment_content_failed
+      deployment_attempt_error deployment_lost succeed
     ].freeze
     def self.from_value(value)
       value
@@ -91,8 +91,7 @@ module OctridevGithub
       caa_error: 'caa_error'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[
       is_proxied is_cloudflare_ip is_fastly_ip is_old_ip_address is_a_record has_cname_record
       has_mx_records_present should_be_a_record is_cname_to_github_user_domain
@@ -100,13 +99,34 @@ module OctridevGithub
       is_non_github_pages_ip_present is_served_by_pages reason https_error is_https_eligible caa_error
     ].freeze
 
-    attr_reader :host, :uri, :nameservers, :dns_resolves, :is_proxied, :is_cloudflare_ip,
-                :is_fastly_ip, :is_old_ip_address, :is_a_record, :has_cname_record,
-                :has_mx_records_present, :is_valid_domain, :is_apex_domain, :should_be_a_record,
-                :is_cname_to_github_user_domain, :is_cname_to_pages_dot_github_dot_com,
-                :is_cname_to_fastly, :is_pointed_to_github_pages_ip, :is_non_github_pages_ip_present,
-                :is_pages_domain, :is_served_by_pages, :is_valid, :reason, :responds_to_https,
-                :enforces_https, :https_error, :is_https_eligible, :caa_error
+    attr_reader :host,
+                :uri,
+                :nameservers,
+                :dns_resolves,
+                :is_proxied,
+                :is_cloudflare_ip,
+                :is_fastly_ip,
+                :is_old_ip_address,
+                :is_a_record,
+                :has_cname_record,
+                :has_mx_records_present,
+                :is_valid_domain,
+                :is_apex_domain,
+                :should_be_a_record,
+                :is_cname_to_github_user_domain,
+                :is_cname_to_pages_dot_github_dot_com,
+                :is_cname_to_fastly,
+                :is_pointed_to_github_pages_ip,
+                :is_non_github_pages_ip_present,
+                :is_pages_domain,
+                :is_served_by_pages,
+                :is_valid,
+                :reason,
+                :responds_to_https,
+                :enforces_https,
+                :https_error,
+                :is_https_eligible,
+                :caa_error
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -158,8 +178,7 @@ module OctridevGithub
       caa_error: 'caa_error'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[
       is_proxied is_cloudflare_ip is_fastly_ip is_old_ip_address is_a_record has_cname_record
       has_mx_records_present should_be_a_record is_cname_to_github_user_domain
@@ -167,13 +186,34 @@ module OctridevGithub
       is_non_github_pages_ip_present is_served_by_pages reason https_error is_https_eligible caa_error
     ].freeze
 
-    attr_reader :host, :uri, :nameservers, :dns_resolves, :is_proxied, :is_cloudflare_ip,
-                :is_fastly_ip, :is_old_ip_address, :is_a_record, :has_cname_record,
-                :has_mx_records_present, :is_valid_domain, :is_apex_domain, :should_be_a_record,
-                :is_cname_to_github_user_domain, :is_cname_to_pages_dot_github_dot_com,
-                :is_cname_to_fastly, :is_pointed_to_github_pages_ip, :is_non_github_pages_ip_present,
-                :is_pages_domain, :is_served_by_pages, :is_valid, :reason, :responds_to_https,
-                :enforces_https, :https_error, :is_https_eligible, :caa_error
+    attr_reader :host,
+                :uri,
+                :nameservers,
+                :dns_resolves,
+                :is_proxied,
+                :is_cloudflare_ip,
+                :is_fastly_ip,
+                :is_old_ip_address,
+                :is_a_record,
+                :has_cname_record,
+                :has_mx_records_present,
+                :is_valid_domain,
+                :is_apex_domain,
+                :should_be_a_record,
+                :is_cname_to_github_user_domain,
+                :is_cname_to_pages_dot_github_dot_com,
+                :is_cname_to_fastly,
+                :is_pointed_to_github_pages_ip,
+                :is_non_github_pages_ip_present,
+                :is_pages_domain,
+                :is_served_by_pages,
+                :is_valid,
+                :reason,
+                :responds_to_https,
+                :enforces_https,
+                :https_error,
+                :is_https_eligible,
+                :caa_error
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -282,9 +322,9 @@ module OctridevGithub
     BAD_AUTHZ = 'bad_authz'
     DESTROY_PENDING = 'destroy_pending'
     DNS_CHANGED = 'dns_changed'
-    VALUES = [
-      'new', 'authorization_created', 'authorization_pending', 'authorized', 'authorization_revoked',
-      'issued', 'uploaded', 'approved', 'errored', 'bad_authz', 'destroy_pending', 'dns_changed'
+    VALUES = %w[
+      new authorization_created authorization_pending authorized authorization_revoked
+      issued uploaded approved errored bad_authz destroy_pending dns_changed
     ].freeze
     def self.from_value(value)
       value
@@ -297,8 +337,7 @@ module OctridevGithub
       path: 'path'
     }.freeze
     REQUIRED_FIELDS = %i[branch path].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :branch, :path

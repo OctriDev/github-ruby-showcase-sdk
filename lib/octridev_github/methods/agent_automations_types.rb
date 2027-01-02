@@ -14,8 +14,7 @@ module OctridevGithub
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = %i[id owner name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The unique identifier of the repository.

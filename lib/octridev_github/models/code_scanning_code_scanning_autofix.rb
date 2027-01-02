@@ -57,8 +57,7 @@ module OctridevGithub
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The Git reference of target branch for the commit. Branch
@@ -92,8 +91,7 @@ module OctridevGithub
       sha: 'sha'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The Git reference of target branch for the commit. For more
@@ -137,7 +135,7 @@ module OctridevGithub
     ERROR = 'error'
     SUCCESS = 'success'
     OUTDATED = 'outdated'
-    VALUES = ['pending', 'error', 'success', 'outdated'].freeze
+    VALUES = %w[pending error success outdated].freeze
     def self.from_value(value)
       value
     end

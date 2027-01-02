@@ -328,12 +328,43 @@ module OctridevGithub
       mergeable rebaseable merged_by
     ].freeze
 
-    attr_reader :url, :id, :node_id, :html_url, :diff_url, :patch_url, :issue_url, :commits_url,
-                :review_comments_url, :review_comment_url, :comments_url, :statuses_url, :locked,
-                :body, :labels, :active_lock_reason, :created_at, :updated_at, :closed_at, :merged_at,
-                :merge_commit_sha, :assignees, :requested_reviewers, :requested_teams, :head, :base,
-                :links, :merged, :mergeable, :rebaseable, :mergeable_state, :comments,
-                :review_comments, :commits, :additions, :deletions, :changed_files
+    attr_reader :url,
+                :id,
+                :node_id,
+                :html_url,
+                :diff_url,
+                :patch_url,
+                :issue_url,
+                :commits_url,
+                :review_comments_url,
+                :review_comment_url,
+                :comments_url,
+                :statuses_url,
+                :locked,
+                :body,
+                :labels,
+                :active_lock_reason,
+                :created_at,
+                :updated_at,
+                :closed_at,
+                :merged_at,
+                :merge_commit_sha,
+                :assignees,
+                :requested_reviewers,
+                :requested_teams,
+                :head,
+                :base,
+                :links,
+                :merged,
+                :mergeable,
+                :rebaseable,
+                :mergeable_state,
+                :comments,
+                :review_comments,
+                :commits,
+                :additions,
+                :deletions,
+                :changed_files
     # @return [Integer] Number uniquely identifying the pull request within its
     #   repository.
     attr_reader :number
@@ -385,7 +416,7 @@ module OctridevGithub
   module PullRequestState
     OPEN = 'open'
     CLOSED = 'closed'
-    VALUES = ['open', 'closed'].freeze
+    VALUES = %w[open closed].freeze
     def self.from_value(value)
       value
     end
@@ -433,7 +464,7 @@ module OctridevGithub
     MERGED = 'merged'
     ENQUEUED = 'enqueued'
     FAILED = 'failed'
-    VALUES = ['pending', 'merged', 'enqueued', 'failed'].freeze
+    VALUES = %w[pending merged enqueued failed].freeze
     def self.from_value(value)
       value
     end
@@ -490,8 +521,7 @@ module OctridevGithub
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :message
@@ -520,8 +550,7 @@ module OctridevGithub
       sha: 'sha'
     }.freeze
     REQUIRED_FIELDS = %i[message sha].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :message, :sha
@@ -561,7 +590,7 @@ module OctridevGithub
     DEFAULT = 'default'
     MERGE_QUEUE = 'merge_queue'
     DIRECT_MERGE = 'direct_merge'
-    VALUES = ['default', 'merge_queue', 'direct_merge'].freeze
+    VALUES = %w[default merge_queue direct_merge].freeze
     def self.from_value(value)
       value
     end
@@ -572,7 +601,7 @@ module OctridevGithub
     MERGE = 'merge'
     SQUASH = 'squash'
     REBASE = 'rebase'
-    VALUES = ['default', 'merge', 'squash', 'rebase'].freeze
+    VALUES = %w[default merge squash rebase].freeze
     def self.from_value(value)
       value
     end
@@ -586,8 +615,7 @@ module OctridevGithub
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[sha merged message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :sha, :merged, :message
@@ -615,8 +643,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = %i[href].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href
@@ -644,8 +671,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = %i[href].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href

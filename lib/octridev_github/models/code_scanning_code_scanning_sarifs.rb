@@ -88,7 +88,7 @@ module OctridevGithub
     PENDING = 'pending'
     COMPLETE = 'complete'
     FAILED = 'failed'
-    VALUES = ['pending', 'complete', 'failed'].freeze
+    VALUES = %w[pending complete failed].freeze
     def self.from_value(value)
       value
     end

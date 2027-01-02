@@ -144,17 +144,17 @@ module OctridevGithub
     SECURITY_AND_ANALYSIS = 'security_and_analysis'
     PROJECTS_V2_ITEM = 'projects_v2_item'
     SECRET_SCANNING_ALERT_LOCATION = 'secret_scanning_alert_location'
-    VALUES = [
-      'branch_protection_rule', 'check_run', 'check_suite', 'code_scanning_alert', 'commit_comment',
-      'content_reference', 'create', 'delete', 'deployment', 'deployment_review', 'deployment_status',
-      'deploy_key', 'discussion', 'discussion_comment', 'fork', 'gollum', 'issues', 'issue_comment',
-      'label', 'member', 'membership', 'milestone', 'organization', 'org_block', 'page_build',
-      'project', 'project_card', 'project_column', 'public', 'pull_request', 'pull_request_review',
-      'pull_request_review_comment', 'push', 'registry_package', 'release', 'repository',
-      'repository_dispatch', 'secret_scanning_alert', 'star', 'status', 'team', 'team_add', 'watch',
-      'workflow_dispatch', 'workflow_run', 'merge_group', 'pull_request_review_thread', 'workflow_job',
-      'merge_queue_entry', 'security_and_analysis', 'projects_v2_item',
-      'secret_scanning_alert_location'
+    VALUES = %w[
+      branch_protection_rule check_run check_suite code_scanning_alert commit_comment
+      content_reference create delete deployment deployment_review deployment_status
+      deploy_key discussion discussion_comment fork gollum issues issue_comment
+      label member membership milestone organization org_block page_build
+      project project_card project_column public pull_request pull_request_review
+      pull_request_review_comment push registry_package release repository
+      repository_dispatch secret_scanning_alert star status team team_add watch
+      workflow_dispatch workflow_run merge_group pull_request_review_thread workflow_job
+      merge_queue_entry security_and_analysis projects_v2_item
+      secret_scanning_alert_location
     ].freeze
     def self.from_value(value)
       value
@@ -165,7 +165,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -174,7 +174,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsActions
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -183,7 +183,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsAdministration
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -192,7 +192,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsChecks
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -201,7 +201,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsContentReferences
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -210,7 +210,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsContents
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -219,7 +219,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsDeployments
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -228,7 +228,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsDiscussions
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -237,7 +237,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsEmails
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -246,7 +246,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsEnvironments
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -255,7 +255,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsIssues
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -264,7 +264,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsKeys
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -273,7 +273,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsMembers
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -282,7 +282,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsMetadata
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -291,7 +291,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsOrganizationAdministration
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -300,7 +300,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsOrganizationHooks
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -309,7 +309,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsOrganizationPackages
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -318,7 +318,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsOrganizationPlan
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -328,7 +328,7 @@ module OctridevGithub
     READ = 'read'
     WRITE = 'write'
     ADMIN = 'admin'
-    VALUES = ['read', 'write', 'admin'].freeze
+    VALUES = %w[read write admin].freeze
     def self.from_value(value)
       value
     end
@@ -337,7 +337,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsOrganizationSecrets
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -346,7 +346,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsOrganizationSelfHostedRunners
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -355,7 +355,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsOrganizationUserBlocking
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -364,7 +364,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsPackages
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -373,7 +373,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsPages
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -382,7 +382,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsPullRequests
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -391,7 +391,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsRepositoryHooks
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -401,7 +401,7 @@ module OctridevGithub
     READ = 'read'
     WRITE = 'write'
     ADMIN = 'admin'
-    VALUES = ['read', 'write', 'admin'].freeze
+    VALUES = %w[read write admin].freeze
     def self.from_value(value)
       value
     end
@@ -410,7 +410,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsSecretScanningAlerts
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -419,7 +419,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsSecrets
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -428,7 +428,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsSecurityEvents
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -437,7 +437,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsSecurityScanningAlert
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -446,7 +446,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsSingleFile
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -455,7 +455,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsStatuses
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -464,7 +464,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsVulnerabilityAlerts
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -473,7 +473,7 @@ module OctridevGithub
   module WebhookCheckSuiteCompletedCheckSuiteAppPermissionsWorkflows
     READ = 'read'
     WRITE = 'write'
-    VALUES = ['read', 'write'].freeze
+    VALUES = %w[read write].freeze
     def self.from_value(value)
       value
     end
@@ -489,9 +489,9 @@ module OctridevGithub
     STALE = 'stale'
     SKIPPED = 'skipped'
     STARTUP_FAILURE = 'startup_failure'
-    VALUES = [
-      'success', 'failure', 'neutral', 'cancelled', 'timed_out', 'action_required', 'stale', 'skipped',
-      'startup_failure'
+    VALUES = %w[
+      success failure neutral cancelled timed_out action_required stale skipped
+      startup_failure
     ].freeze
     def self.from_value(value)
       value
@@ -504,7 +504,7 @@ module OctridevGithub
     COMPLETED = 'completed'
     QUEUED = 'queued'
     PENDING = 'pending'
-    VALUES = ['requested', 'in_progress', 'completed', 'queued', 'pending'].freeze
+    VALUES = %w[requested in_progress completed queued pending].freeze
     def self.from_value(value)
       value
     end

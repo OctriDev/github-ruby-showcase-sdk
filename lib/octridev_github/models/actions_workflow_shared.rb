@@ -32,8 +32,17 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :id, :node_id, :name, :path, :state, :created_at, :updated_at, :url, :html_url,
-                :badge_url, :deleted_at
+    attr_reader :id,
+                :node_id,
+                :name,
+                :path,
+                :state,
+                :created_at,
+                :updated_at,
+                :url,
+                :html_url,
+                :badge_url,
+                :deleted_at
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -59,7 +68,7 @@ module OctridevGithub
     DISABLED_FORK = 'disabled_fork'
     DISABLED_INACTIVITY = 'disabled_inactivity'
     DISABLED_MANUALLY = 'disabled_manually'
-    VALUES = ['active', 'deleted', 'disabled_fork', 'disabled_inactivity', 'disabled_manually'].freeze
+    VALUES = %w[active deleted disabled_fork disabled_inactivity disabled_manually].freeze
     def self.from_value(value)
       value
     end
@@ -180,8 +189,16 @@ module OctridevGithub
       head_commit
     ].freeze
 
-    attr_reader :node_id, :head_branch, :referenced_workflows, :event, :status, :conclusion, :html_url,
-                :created_at, :updated_at, :head_repository_id
+    attr_reader :node_id,
+                :head_branch,
+                :referenced_workflows,
+                :event,
+                :status,
+                :conclusion,
+                :html_url,
+                :created_at,
+                :updated_at,
+                :head_repository_id
     # @return [Integer] The ID of the workflow run.
     attr_reader :id
     # @return [String] The name of the workflow run.
@@ -271,8 +288,7 @@ module OctridevGithub
       duration_ms: 'duration_ms'
     }.freeze
     REQUIRED_FIELDS = %i[job_id duration_ms].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :job_id, :duration_ms
@@ -335,8 +351,7 @@ module OctridevGithub
       duration_ms: 'duration_ms'
     }.freeze
     REQUIRED_FIELDS = %i[job_id duration_ms].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :job_id, :duration_ms
@@ -399,8 +414,7 @@ module OctridevGithub
       duration_ms: 'duration_ms'
     }.freeze
     REQUIRED_FIELDS = %i[job_id duration_ms].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :job_id, :duration_ms
@@ -536,8 +550,7 @@ module OctridevGithub
       total_ms: 'total_ms'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :total_ms
@@ -565,8 +578,7 @@ module OctridevGithub
       total_ms: 'total_ms'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :total_ms
@@ -594,8 +606,7 @@ module OctridevGithub
       total_ms: 'total_ms'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :total_ms

@@ -43,7 +43,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description parent].freeze
 
-    attr_reader :deleted, :html_url, :members_url, :node_id, :parent, :privacy, :repositories_url,
+    attr_reader :deleted,
+                :html_url,
+                :members_url,
+                :node_id,
+                :parent,
+                :privacy,
+                :repositories_url,
                 :slug
     # @return [String] Description of the team
     attr_reader :description
@@ -88,7 +94,7 @@ module OctridevGithub
   module WebhooksTeam1NotificationSetting
     NOTIFICATIONS_ENABLED = 'notifications_enabled'
     NOTIFICATIONS_DISABLED = 'notifications_disabled'
-    VALUES = ['notifications_enabled', 'notifications_disabled'].freeze
+    VALUES = %w[notifications_enabled notifications_disabled].freeze
     def self.from_value(value)
       value
     end
@@ -97,7 +103,7 @@ module OctridevGithub
   module WebhooksTeam1ParentNotificationSetting
     NOTIFICATIONS_ENABLED = 'notifications_enabled'
     NOTIFICATIONS_DISABLED = 'notifications_disabled'
-    VALUES = ['notifications_enabled', 'notifications_disabled'].freeze
+    VALUES = %w[notifications_enabled notifications_disabled].freeze
     def self.from_value(value)
       value
     end
@@ -107,7 +113,7 @@ module OctridevGithub
     OPEN = 'open'
     CLOSED = 'closed'
     SECRET = 'secret'
-    VALUES = ['open', 'closed', 'secret'].freeze
+    VALUES = %w[open closed secret].freeze
     def self.from_value(value)
       value
     end
@@ -116,7 +122,7 @@ module OctridevGithub
   module WebhooksTeam1ParentType
     ENTERPRISE = 'enterprise'
     ORGANIZATION = 'organization'
-    VALUES = ['enterprise', 'organization'].freeze
+    VALUES = %w[enterprise organization].freeze
     def self.from_value(value)
       value
     end
@@ -126,7 +132,7 @@ module OctridevGithub
     OPEN = 'open'
     CLOSED = 'closed'
     SECRET = 'secret'
-    VALUES = ['open', 'closed', 'secret'].freeze
+    VALUES = %w[open closed secret].freeze
     def self.from_value(value)
       value
     end
@@ -135,7 +141,7 @@ module OctridevGithub
   module WebhooksTeam1Type
     ENTERPRISE = 'enterprise'
     ORGANIZATION = 'organization'
-    VALUES = ['enterprise', 'organization'].freeze
+    VALUES = %w[enterprise organization].freeze
     def self.from_value(value)
       value
     end

@@ -110,6 +110,7 @@ module OctridevGithub
             )
             items = page || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -139,6 +140,7 @@ module OctridevGithub
             )
             items = page || []
             break if items.empty?
+
             y << IssuesListDependenciesBlockedByPage.new(data: page, items: items, has_more: true)
             page_number += 1
           end
@@ -360,6 +362,7 @@ module OctridevGithub
             )
             items = page || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -389,6 +392,7 @@ module OctridevGithub
             )
             items = page || []
             break if items.empty?
+
             y << IssuesListDependenciesBlockingPage.new(data: page, items: items, has_more: true)
             page_number += 1
           end

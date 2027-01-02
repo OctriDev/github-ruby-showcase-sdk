@@ -19,8 +19,7 @@ module OctridevGithub
       width: 'width'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Repository ID for repository or file resources.
@@ -211,7 +210,7 @@ module OctridevGithub
     WRITER = 'writer'
     ADMIN = 'admin'
     NO_ACCESS = 'no_access'
-    VALUES = ['reader', 'writer', 'admin', 'no_access'].freeze
+    VALUES = %w[reader writer admin no_access].freeze
     def self.from_value(value)
       value
     end
@@ -225,9 +224,9 @@ module OctridevGithub
     GITHUB_PULL_REQUEST = 'github_pull_request'
     MEDIA_CONTENT = 'media_content'
     UPLOADED_TEXT_FILE = 'uploaded_text_file'
-    VALUES = [
-      'repository', 'github_file', 'free_text', 'github_issue', 'github_pull_request', 'media_content',
-      'uploaded_text_file'
+    VALUES = %w[
+      repository github_file free_text github_issue github_pull_request media_content
+      uploaded_text_file
     ].freeze
     def self.from_value(value)
       value
@@ -276,10 +275,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[name email gravatar_id].freeze
 
-    attr_reader :name, :email, :login, :id, :node_id, :avatar_url, :gravatar_id, :url, :html_url,
-                :followers_url, :following_url, :gists_url, :starred_url, :subscriptions_url,
-                :organizations_url, :repos_url, :events_url, :received_events_url, :type, :site_admin,
-                :starred_at, :user_view_type
+    attr_reader :name,
+                :email,
+                :login,
+                :id,
+                :node_id,
+                :avatar_url,
+                :gravatar_id,
+                :url,
+                :html_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :starred_url,
+                :subscriptions_url,
+                :organizations_url,
+                :repos_url,
+                :events_url,
+                :received_events_url,
+                :type,
+                :site_admin,
+                :starred_at,
+                :user_view_type
     # @return [CopilotSpaceCollaboratorUserActorType] The collaborator actor type.
     attr_reader :actor_type
     # @return [CopilotSpaceCollaboratorUserRole] The role granted to the
@@ -337,8 +354,20 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description parent].freeze
 
-    attr_reader :id, :node_id, :name, :slug, :type, :description, :privacy, :notification_setting,
-                :url, :html_url, :members_url, :repositories_url, :organization_id, :parent
+    attr_reader :id,
+                :node_id,
+                :name,
+                :slug,
+                :type,
+                :description,
+                :privacy,
+                :notification_setting,
+                :url,
+                :html_url,
+                :members_url,
+                :repositories_url,
+                :organization_id,
+                :parent
     # @return [CopilotSpaceCollaboratorTeamActorType] The collaborator actor type.
     attr_reader :actor_type
     # @return [CopilotSpaceCollaboratorTeamRole] The role granted to the
@@ -366,6 +395,7 @@ module OctridevGithub
   module CopilotSpaceCollaborator
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'User' => CopilotSpaceCollaboratorUser, 'Team' => CopilotSpaceCollaboratorTeam }
       type = mapping[hash['actor_type']]
       return type.from_hash(hash) if type
@@ -396,7 +426,7 @@ module OctridevGithub
     READER = 'reader'
     WRITER = 'writer'
     ADMIN = 'admin'
-    VALUES = ['reader', 'writer', 'admin'].freeze
+    VALUES = %w[reader writer admin].freeze
     def self.from_value(value)
       value
     end
@@ -420,7 +450,7 @@ module OctridevGithub
     READER = 'reader'
     WRITER = 'writer'
     ADMIN = 'admin'
-    VALUES = ['reader', 'writer', 'admin'].freeze
+    VALUES = %w[reader writer admin].freeze
     def self.from_value(value)
       value
     end
@@ -500,9 +530,9 @@ module OctridevGithub
     GITHUB_PULL_REQUEST = 'github_pull_request'
     MEDIA_CONTENT = 'media_content'
     UPLOADED_TEXT_FILE = 'uploaded_text_file'
-    VALUES = [
-      'repository', 'github_file', 'free_text', 'github_issue', 'github_pull_request', 'media_content',
-      'uploaded_text_file'
+    VALUES = %w[
+      repository github_file free_text github_issue github_pull_request media_content
+      uploaded_text_file
     ].freeze
     def self.from_value(value)
       value
@@ -512,7 +542,7 @@ module OctridevGithub
   module CopilotSpacesRemoveCollaboratorForOrgActorType
     USER = 'User'
     TEAM = 'Team'
-    VALUES = ['User', 'Team'].freeze
+    VALUES = %w[User Team].freeze
     def self.from_value(value)
       value
     end
@@ -521,7 +551,7 @@ module OctridevGithub
   module CopilotSpacesRemoveCollaboratorForUserActorType
     USER = 'User'
     TEAM = 'Team'
-    VALUES = ['User', 'Team'].freeze
+    VALUES = %w[User Team].freeze
     def self.from_value(value)
       value
     end
@@ -530,7 +560,7 @@ module OctridevGithub
   module CopilotSpacesUpdateCollaboratorForOrgActorType
     USER = 'User'
     TEAM = 'Team'
-    VALUES = ['User', 'Team'].freeze
+    VALUES = %w[User Team].freeze
     def self.from_value(value)
       value
     end
@@ -539,7 +569,7 @@ module OctridevGithub
   module CopilotSpacesUpdateCollaboratorForUserActorType
     USER = 'User'
     TEAM = 'Team'
-    VALUES = ['User', 'Team'].freeze
+    VALUES = %w[User Team].freeze
     def self.from_value(value)
       value
     end

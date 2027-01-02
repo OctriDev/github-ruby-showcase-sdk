@@ -42,8 +42,8 @@ module OctridevGithub
     FIRST_TIME_CONTRIBUTORS_NEW_TO_GITHUB = 'first_time_contributors_new_to_github'
     FIRST_TIME_CONTRIBUTORS = 'first_time_contributors'
     ALL_EXTERNAL_CONTRIBUTORS = 'all_external_contributors'
-    VALUES = [
-      'first_time_contributors_new_to_github', 'first_time_contributors', 'all_external_contributors'
+    VALUES = %w[
+      first_time_contributors_new_to_github first_time_contributors all_external_contributors
     ].freeze
     def self.from_value(value)
       value
@@ -61,8 +61,7 @@ module OctridevGithub
       run_workflows_from_fork_pull_requests send_write_tokens_to_workflows send_secrets_and_variables
       require_approval_for_fork_pr_workflows
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether workflows triggered by pull requests from forks
@@ -105,8 +104,7 @@ module OctridevGithub
       require_approval_for_fork_pr_workflows: 'require_approval_for_fork_pr_workflows'
     }.freeze
     REQUIRED_FIELDS = %i[run_workflows_from_fork_pull_requests].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether workflows triggered by pull requests from forks

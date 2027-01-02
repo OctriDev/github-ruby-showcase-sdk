@@ -52,11 +52,18 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :plus1, :minus1, :confused, :eyes, :heart, :hooray, :laugh, :rocket, :total_count,
+    attr_reader :plus1,
+                :minus1,
+                :confused,
+                :eyes,
+                :heart,
+                :hooray,
+                :laugh,
+                :rocket,
+                :total_count,
                 :url
 
     def initialize(**attributes)
@@ -100,13 +107,28 @@ module OctridevGithub
       user_view_type: 'user_view_type'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :avatar_url, :events_url, :followers_url, :following_url, :gists_url, :gravatar_id,
-                :html_url, :id, :login, :node_id, :organizations_url, :received_events_url, :repos_url,
-                :site_admin, :starred_url, :subscriptions_url, :type, :url, :user_view_type
+    attr_reader :avatar_url,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -204,12 +226,39 @@ module OctridevGithub
       state_reason type
     ].freeze
 
-    attr_reader :active_lock_reason, :assignee, :assignees, :author_association, :body, :closed_at,
-                :comments, :comments_url, :created_at, :draft, :events_url, :html_url, :id, :labels,
-                :labels_url, :locked, :milestone, :node_id, :number, :performed_via_github_app,
-                :pull_request, :reactions, :repository_url, :sub_issues_summary,
-                :issue_dependencies_summary, :issue_field_values, :state, :state_reason, :timeline_url,
-                :title, :updated_at, :url, :user
+    attr_reader :active_lock_reason,
+                :assignee,
+                :assignees,
+                :author_association,
+                :body,
+                :closed_at,
+                :comments,
+                :comments_url,
+                :created_at,
+                :draft,
+                :events_url,
+                :html_url,
+                :id,
+                :labels,
+                :labels_url,
+                :locked,
+                :milestone,
+                :node_id,
+                :number,
+                :performed_via_github_app,
+                :pull_request,
+                :reactions,
+                :repository_url,
+                :sub_issues_summary,
+                :issue_dependencies_summary,
+                :issue_field_values,
+                :state,
+                :state_reason,
+                :timeline_url,
+                :title,
+                :updated_at,
+                :url,
+                :user
     # @return [NullableIssueComment] Comments provide a way for people to
     #   collaborate on an issue.
     attr_reader :pinned_comment
@@ -326,7 +375,7 @@ module OctridevGithub
   module WebhookIssuesClosedIssueState
     CLOSED = 'closed'
     OPEN = 'open'
-    VALUES = ['closed', 'open'].freeze
+    VALUES = %w[closed open].freeze
     def self.from_value(value)
       value
     end

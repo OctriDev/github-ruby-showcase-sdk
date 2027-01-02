@@ -13,8 +13,7 @@ module OctridevGithub
       start_line: 'start_line'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :end_column, :end_line, :path, :start_column, :start_line
@@ -42,8 +41,7 @@ module OctridevGithub
       text: 'text'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :text
@@ -175,8 +173,7 @@ module OctridevGithub
       version: 'version'
     }.freeze
     REQUIRED_FIELDS = %i[name version].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[version].freeze
 
     # @return [String] The name of the tool used to generate the code scanning
@@ -400,7 +397,7 @@ module OctridevGithub
     OPEN = 'open'
     DISMISSED = 'dismissed'
     FIXED = 'fixed'
-    VALUES = ['open', 'dismissed', 'fixed'].freeze
+    VALUES = %w[open dismissed fixed].freeze
     def self.from_value(value)
       value
     end
@@ -411,7 +408,7 @@ module OctridevGithub
     NOTE = 'note'
     WARNING = 'warning'
     ERROR = 'error'
-    VALUES = ['none', 'note', 'warning', 'error'].freeze
+    VALUES = %w[none note warning error].freeze
     def self.from_value(value)
       value
     end
@@ -420,7 +417,7 @@ module OctridevGithub
   module WebhookCodeScanningAlertReopenedByUserAlertState
     OPEN = 'open'
     FIXED = 'fixed'
-    VALUES = ['open', 'fixed'].freeze
+    VALUES = %w[open fixed].freeze
     def self.from_value(value)
       value
     end

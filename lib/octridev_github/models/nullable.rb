@@ -13,8 +13,7 @@ module OctridevGithub
       maintain: 'maintain'
     }.freeze
     REQUIRED_FIELDS = %i[admin pull push].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :admin, :pull, :triage, :push, :maintain
@@ -59,13 +58,27 @@ module OctridevGithub
       site_admin: 'site_admin'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :login, :id, :node_id, :avatar_url, :gravatar_id, :url, :html_url, :followers_url,
-                :following_url, :gists_url, :starred_url, :subscriptions_url, :organizations_url,
-                :repos_url, :events_url, :received_events_url, :type, :site_admin
+    attr_reader :login,
+                :id,
+                :node_id,
+                :avatar_url,
+                :gravatar_id,
+                :url,
+                :html_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :starred_url,
+                :subscriptions_url,
+                :organizations_url,
+                :repos_url,
+                :events_url,
+                :received_events_url,
+                :type,
+                :site_admin
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -94,8 +107,7 @@ module OctridevGithub
       pull: 'pull'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :admin, :maintain, :push, :triage, :pull
@@ -231,21 +243,88 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :id, :node_id, :name, :full_name, :owner, :private, :html_url, :description, :fork,
-                :url, :archive_url, :assignees_url, :blobs_url, :branches_url, :collaborators_url,
-                :comments_url, :commits_url, :compare_url, :contents_url, :contributors_url,
-                :deployments_url, :downloads_url, :events_url, :forks_url, :git_commits_url,
-                :git_refs_url, :git_tags_url, :git_url, :issue_comment_url, :issue_events_url,
-                :issues_url, :keys_url, :labels_url, :languages_url, :merges_url, :milestones_url,
-                :notifications_url, :pulls_url, :releases_url, :ssh_url, :stargazers_url,
-                :statuses_url, :subscribers_url, :subscription_url, :tags_url, :teams_url, :trees_url,
-                :clone_url, :mirror_url, :hooks_url, :svn_url, :homepage, :language, :forks_count,
-                :stargazers_count, :watchers_count, :size, :default_branch, :open_issues_count,
-                :is_template, :topics, :has_issues, :has_projects, :has_wiki, :has_pages,
-                :has_downloads, :archived, :disabled, :visibility, :pushed_at, :created_at,
-                :updated_at, :permissions, :allow_rebase_merge, :temp_clone_token, :allow_squash_merge,
-                :allow_auto_merge, :delete_branch_on_merge, :allow_update_branch,
-                :use_squash_pr_title_as_default, :allow_merge_commit, :subscribers_count,
+    attr_reader :id,
+                :node_id,
+                :name,
+                :full_name,
+                :owner,
+                :private,
+                :html_url,
+                :description,
+                :fork,
+                :url,
+                :archive_url,
+                :assignees_url,
+                :blobs_url,
+                :branches_url,
+                :collaborators_url,
+                :comments_url,
+                :commits_url,
+                :compare_url,
+                :contents_url,
+                :contributors_url,
+                :deployments_url,
+                :downloads_url,
+                :events_url,
+                :forks_url,
+                :git_commits_url,
+                :git_refs_url,
+                :git_tags_url,
+                :git_url,
+                :issue_comment_url,
+                :issue_events_url,
+                :issues_url,
+                :keys_url,
+                :labels_url,
+                :languages_url,
+                :merges_url,
+                :milestones_url,
+                :notifications_url,
+                :pulls_url,
+                :releases_url,
+                :ssh_url,
+                :stargazers_url,
+                :statuses_url,
+                :subscribers_url,
+                :subscription_url,
+                :tags_url,
+                :teams_url,
+                :trees_url,
+                :clone_url,
+                :mirror_url,
+                :hooks_url,
+                :svn_url,
+                :homepage,
+                :language,
+                :forks_count,
+                :stargazers_count,
+                :watchers_count,
+                :size,
+                :default_branch,
+                :open_issues_count,
+                :is_template,
+                :topics,
+                :has_issues,
+                :has_projects,
+                :has_wiki,
+                :has_pages,
+                :has_downloads,
+                :archived,
+                :disabled,
+                :visibility,
+                :pushed_at,
+                :created_at,
+                :updated_at,
+                :permissions,
+                :allow_rebase_merge,
+                :temp_clone_token,
+                :allow_squash_merge,
+                :allow_auto_merge,
+                :delete_branch_on_merge,
+                :allow_update_branch,
+                :use_squash_pr_title_as_default,
+                :allow_merge_commit,
+                :subscribers_count,
                 :network_count
     # @return [NullableRepositoryWebhooksTemplateRepositorySquashMergeCommitTitle]
     #   The default value for a squash merge commit title: - `PR_TITLE` - default to
@@ -447,18 +526,73 @@ module OctridevGithub
       template_repository
     ].freeze
 
-    attr_reader :node_id, :full_name, :forks, :permissions, :html_url, :description, :fork, :url,
-                :archive_url, :assignees_url, :blobs_url, :branches_url, :collaborators_url,
-                :comments_url, :commits_url, :compare_url, :contents_url, :contributors_url,
-                :deployments_url, :downloads_url, :events_url, :forks_url, :git_commits_url,
-                :git_refs_url, :git_tags_url, :git_url, :issue_comment_url, :issue_events_url,
-                :issues_url, :keys_url, :labels_url, :languages_url, :merges_url, :milestones_url,
-                :notifications_url, :pulls_url, :releases_url, :ssh_url, :stargazers_url,
-                :statuses_url, :subscribers_url, :subscription_url, :tags_url, :teams_url, :trees_url,
-                :clone_url, :mirror_url, :hooks_url, :svn_url, :homepage, :language, :forks_count,
-                :stargazers_count, :watchers_count, :open_issues_count, :topics, :has_pages,
-                :pushed_at, :created_at, :updated_at, :template_repository, :temp_clone_token,
-                :subscribers_count, :network_count, :open_issues, :watchers, :master_branch,
+    attr_reader :node_id,
+                :full_name,
+                :forks,
+                :permissions,
+                :html_url,
+                :description,
+                :fork,
+                :url,
+                :archive_url,
+                :assignees_url,
+                :blobs_url,
+                :branches_url,
+                :collaborators_url,
+                :comments_url,
+                :commits_url,
+                :compare_url,
+                :contents_url,
+                :contributors_url,
+                :deployments_url,
+                :downloads_url,
+                :events_url,
+                :forks_url,
+                :git_commits_url,
+                :git_refs_url,
+                :git_tags_url,
+                :git_url,
+                :issue_comment_url,
+                :issue_events_url,
+                :issues_url,
+                :keys_url,
+                :labels_url,
+                :languages_url,
+                :merges_url,
+                :milestones_url,
+                :notifications_url,
+                :pulls_url,
+                :releases_url,
+                :ssh_url,
+                :stargazers_url,
+                :statuses_url,
+                :subscribers_url,
+                :subscription_url,
+                :tags_url,
+                :teams_url,
+                :trees_url,
+                :clone_url,
+                :mirror_url,
+                :hooks_url,
+                :svn_url,
+                :homepage,
+                :language,
+                :forks_count,
+                :stargazers_count,
+                :watchers_count,
+                :open_issues_count,
+                :topics,
+                :has_pages,
+                :pushed_at,
+                :created_at,
+                :updated_at,
+                :template_repository,
+                :temp_clone_token,
+                :subscribers_count,
+                :network_count,
+                :open_issues,
+                :watchers,
+                :master_branch,
                 :starred_at
     # @return [Integer] Unique identifier of the repository
     attr_reader :id
@@ -575,7 +709,7 @@ module OctridevGithub
     PR_BODY = 'PR_BODY'
     PR_TITLE = 'PR_TITLE'
     BLANK = 'BLANK'
-    VALUES = ['PR_BODY', 'PR_TITLE', 'BLANK'].freeze
+    VALUES = %w[PR_BODY PR_TITLE BLANK].freeze
     def self.from_value(value)
       value
     end
@@ -584,7 +718,7 @@ module OctridevGithub
   module NullableRepositoryWebhooksMergeCommitTitle
     PR_TITLE = 'PR_TITLE'
     MERGE_MESSAGE = 'MERGE_MESSAGE'
-    VALUES = ['PR_TITLE', 'MERGE_MESSAGE'].freeze
+    VALUES = %w[PR_TITLE MERGE_MESSAGE].freeze
     def self.from_value(value)
       value
     end
@@ -593,7 +727,7 @@ module OctridevGithub
   module NullableRepositoryWebhooksPullRequestCreationPolicy
     ALL = 'all'
     COLLABORATORS_ONLY = 'collaborators_only'
-    VALUES = ['all', 'collaborators_only'].freeze
+    VALUES = %w[all collaborators_only].freeze
     def self.from_value(value)
       value
     end
@@ -603,7 +737,7 @@ module OctridevGithub
     PR_BODY = 'PR_BODY'
     COMMIT_MESSAGES = 'COMMIT_MESSAGES'
     BLANK = 'BLANK'
-    VALUES = ['PR_BODY', 'COMMIT_MESSAGES', 'BLANK'].freeze
+    VALUES = %w[PR_BODY COMMIT_MESSAGES BLANK].freeze
     def self.from_value(value)
       value
     end
@@ -612,7 +746,7 @@ module OctridevGithub
   module NullableRepositoryWebhooksSquashMergeCommitTitle
     PR_TITLE = 'PR_TITLE'
     COMMIT_OR_PR_TITLE = 'COMMIT_OR_PR_TITLE'
-    VALUES = ['PR_TITLE', 'COMMIT_OR_PR_TITLE'].freeze
+    VALUES = %w[PR_TITLE COMMIT_OR_PR_TITLE].freeze
     def self.from_value(value)
       value
     end
@@ -622,7 +756,7 @@ module OctridevGithub
     PR_BODY = 'PR_BODY'
     PR_TITLE = 'PR_TITLE'
     BLANK = 'BLANK'
-    VALUES = ['PR_BODY', 'PR_TITLE', 'BLANK'].freeze
+    VALUES = %w[PR_BODY PR_TITLE BLANK].freeze
     def self.from_value(value)
       value
     end
@@ -631,7 +765,7 @@ module OctridevGithub
   module NullableRepositoryWebhooksTemplateRepositoryMergeCommitTitle
     PR_TITLE = 'PR_TITLE'
     MERGE_MESSAGE = 'MERGE_MESSAGE'
-    VALUES = ['PR_TITLE', 'MERGE_MESSAGE'].freeze
+    VALUES = %w[PR_TITLE MERGE_MESSAGE].freeze
     def self.from_value(value)
       value
     end
@@ -641,7 +775,7 @@ module OctridevGithub
     PR_BODY = 'PR_BODY'
     COMMIT_MESSAGES = 'COMMIT_MESSAGES'
     BLANK = 'BLANK'
-    VALUES = ['PR_BODY', 'COMMIT_MESSAGES', 'BLANK'].freeze
+    VALUES = %w[PR_BODY COMMIT_MESSAGES BLANK].freeze
     def self.from_value(value)
       value
     end
@@ -650,7 +784,7 @@ module OctridevGithub
   module NullableRepositoryWebhooksTemplateRepositorySquashMergeCommitTitle
     PR_TITLE = 'PR_TITLE'
     COMMIT_OR_PR_TITLE = 'COMMIT_OR_PR_TITLE'
-    VALUES = ['PR_TITLE', 'COMMIT_OR_PR_TITLE'].freeze
+    VALUES = %w[PR_TITLE COMMIT_OR_PR_TITLE].freeze
     def self.from_value(value)
       value
     end

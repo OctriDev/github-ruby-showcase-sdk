@@ -8,6 +8,7 @@ module OctridevGithub
     module Agents
       class AgentsListOrgSecretsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           secrets: 'secrets'
@@ -98,6 +99,7 @@ module OctridevGithub
 
       class AgentsListSelectedReposForOrgSecretResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           repositories: 'repositories'
@@ -140,8 +142,7 @@ module OctridevGithub
           selected_repository_ids: 'selected_repository_ids'
         }.freeze
         REQUIRED_FIELDS = %i[selected_repository_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] An array of repository ids that can access the
@@ -171,6 +172,7 @@ module OctridevGithub
 
       class AgentsListOrgVariablesResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           variables: 'variables'
@@ -302,6 +304,7 @@ module OctridevGithub
 
       class AgentsListSelectedReposForOrgVariableResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           repositories: 'repositories'
@@ -344,8 +347,7 @@ module OctridevGithub
           selected_repository_ids: 'selected_repository_ids'
         }.freeze
         REQUIRED_FIELDS = %i[selected_repository_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] The IDs of the repositories that can access the
@@ -372,6 +374,7 @@ module OctridevGithub
 
       class AgentsListRepoOrganizationSecretsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           secrets: 'secrets'
@@ -411,6 +414,7 @@ module OctridevGithub
 
       class AgentsListRepoOrganizationVariablesResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           variables: 'variables'
@@ -450,6 +454,7 @@ module OctridevGithub
 
       class AgentsListRepoSecretsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           secrets: 'secrets'
@@ -493,8 +498,7 @@ module OctridevGithub
           key_id: 'key_id'
         }.freeze
         REQUIRED_FIELDS = %i[encrypted_value key_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Value for your secret, encrypted with LibSodium using the
@@ -523,6 +527,7 @@ module OctridevGithub
 
       class AgentsListRepoVariablesResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           variables: 'variables'

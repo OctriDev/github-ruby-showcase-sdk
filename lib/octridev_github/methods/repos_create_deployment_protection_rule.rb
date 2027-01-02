@@ -11,8 +11,7 @@ module OctridevGithub
           integration_id: 'integration_id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The ID of the custom app that will be enabled on the
@@ -39,6 +38,7 @@ module OctridevGithub
 
       class ReposListCustomDeploymentRuleIntegrationsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           available_custom_deployment_protection_rule_integrations: 'available_custom_deployment_protection_rule_integrations'
@@ -86,8 +86,7 @@ module OctridevGithub
           default_branch_only: 'default_branch_only'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Optional parameter to specify the organization name if
@@ -359,8 +358,7 @@ module OctridevGithub
           read_only: 'read_only'
         }.freeze
         REQUIRED_FIELDS = %i[key].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] A name for the key.
@@ -398,8 +396,7 @@ module OctridevGithub
           branch: 'branch'
         }.freeze
         REQUIRED_FIELDS = %i[branch].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the branch which should be updated to match
@@ -431,8 +428,7 @@ module OctridevGithub
           commit_message: 'commit_message'
         }.freeze
         REQUIRED_FIELDS = %i[base head].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the base branch that the head will be merged

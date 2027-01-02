@@ -9,7 +9,7 @@ module OctridevGithub
     NOTE = 'note'
     WARNING = 'warning'
     ERROR = 'error'
-    VALUES = ['none', 'note', 'warning', 'error'].freeze
+    VALUES = %w[none note warning error].freeze
     def self.from_value(value)
       value
     end
@@ -83,7 +83,7 @@ module OctridevGithub
     MEDIUM = 'medium'
     HIGH = 'high'
     CRITICAL = 'critical'
-    VALUES = ['low', 'medium', 'high', 'critical'].freeze
+    VALUES = %w[low medium high critical].freeze
     def self.from_value(value)
       value
     end
@@ -94,7 +94,7 @@ module OctridevGithub
     NOTE = 'note'
     WARNING = 'warning'
     ERROR = 'error'
-    VALUES = ['none', 'note', 'warning', 'error'].freeze
+    VALUES = %w[none note warning error].freeze
     def self.from_value(value)
       value
     end
@@ -103,7 +103,7 @@ module OctridevGithub
   module CodeScanningAlertSetState
     OPEN = 'open'
     DISMISSED = 'dismissed'
-    VALUES = ['open', 'dismissed'].freeze
+    VALUES = %w[open dismissed].freeze
     def self.from_value(value)
       value
     end
@@ -117,7 +117,7 @@ module OctridevGithub
     WARNING = 'warning'
     NOTE = 'note'
     ERROR = 'error'
-    VALUES = ['critical', 'high', 'medium', 'low', 'warning', 'note', 'error'].freeze
+    VALUES = %w[critical high medium low warning note error].freeze
     def self.from_value(value)
       value
     end
@@ -127,7 +127,7 @@ module OctridevGithub
     OPEN = 'open'
     DISMISSED = 'dismissed'
     FIXED = 'fixed'
-    VALUES = ['open', 'dismissed', 'fixed'].freeze
+    VALUES = %w[open dismissed fixed].freeze
     def self.from_value(value)
       value
     end
@@ -138,7 +138,7 @@ module OctridevGithub
     CLOSED = 'closed'
     DISMISSED = 'dismissed'
     FIXED = 'fixed'
-    VALUES = ['open', 'closed', 'dismissed', 'fixed'].freeze
+    VALUES = %w[open closed dismissed fixed].freeze
     def self.from_value(value)
       value
     end

@@ -66,7 +66,7 @@ module OctridevGithub
     NONE = 'none'
     ACTIONS = 'actions'
     CODESPACES = 'codespaces'
-    VALUES = ['none', 'actions', 'codespaces'].freeze
+    VALUES = %w[none actions codespaces].freeze
     def self.from_value(value)
       value
     end
@@ -82,8 +82,7 @@ module OctridevGithub
       region: 'region'
     }.freeze
     REQUIRED_FIELDS = %i[id name subnet_id region].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The unique identifier of the network settings resource.

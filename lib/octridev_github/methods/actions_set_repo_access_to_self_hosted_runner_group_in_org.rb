@@ -11,8 +11,7 @@ module OctridevGithub
           selected_repository_ids: 'selected_repository_ids'
         }.freeze
         REQUIRED_FIELDS = %i[selected_repository_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] List of repository IDs that can access the runner
@@ -39,6 +38,7 @@ module OctridevGithub
 
       class ActionsListSelfHostedRunnersInGroupForOrgResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           runners: 'runners'
@@ -81,8 +81,7 @@ module OctridevGithub
           runners: 'runners'
         }.freeze
         REQUIRED_FIELDS = %i[runners].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] List of runner IDs to add to the runner group.
@@ -108,6 +107,7 @@ module OctridevGithub
 
       class ActionsListSelfHostedRunnersForOrgResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           runners: 'runners'
@@ -193,8 +193,7 @@ module OctridevGithub
           work_folder: 'work_folder'
         }.freeze
         REQUIRED_FIELDS = %i[name runner_group_id labels].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the new runner.
@@ -231,8 +230,7 @@ module OctridevGithub
           labels: 'labels'
         }.freeze
         REQUIRED_FIELDS = %i[labels].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The names of the custom labels to add to the
@@ -262,8 +260,7 @@ module OctridevGithub
           labels: 'labels'
         }.freeze
         REQUIRED_FIELDS = %i[labels].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The names of the custom labels to set for the
@@ -290,6 +287,7 @@ module OctridevGithub
 
       class ActionsListOrgSecretsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           secrets: 'secrets'
@@ -380,6 +378,7 @@ module OctridevGithub
 
       class ActionsListSelectedReposForOrgSecretResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           repositories: 'repositories'
@@ -422,8 +421,7 @@ module OctridevGithub
           selected_repository_ids: 'selected_repository_ids'
         }.freeze
         REQUIRED_FIELDS = %i[selected_repository_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] An array of repository ids that can access the
@@ -453,6 +451,7 @@ module OctridevGithub
 
       class ActionsListOrgVariablesResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           variables: 'variables'

@@ -9,8 +9,7 @@ module OctridevGithub
       property_name: 'property_name'
     }.freeze
     REQUIRED_FIELDS = %i[property_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the property that was deleted.

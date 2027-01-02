@@ -37,10 +37,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -65,8 +83,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = %i[href].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href
@@ -94,8 +111,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = %i[href].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href
@@ -123,8 +139,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = %i[href].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href
@@ -201,11 +216,18 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :plus1, :minus1, :confused, :eyes, :heart, :hooray, :laugh, :rocket, :total_count,
+    attr_reader :plus1,
+                :minus1,
+                :confused,
+                :eyes,
+                :heart,
+                :hooray,
+                :laugh,
+                :rocket,
+                :total_count,
                 :url
 
     def initialize(**attributes)
@@ -268,9 +290,26 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[pull_request_review_id position subject_type user].freeze
 
-    attr_reader :id, :node_id, :url, :pull_request_review_id, :diff_hunk, :path, :position,
-                :original_position, :subject_type, :commit_id, :user, :body, :created_at, :updated_at,
-                :html_url, :pull_request_url, :links, :original_commit_id, :reactions, :in_reply_to_id
+    attr_reader :id,
+                :node_id,
+                :url,
+                :pull_request_review_id,
+                :diff_hunk,
+                :path,
+                :position,
+                :original_position,
+                :subject_type,
+                :commit_id,
+                :user,
+                :body,
+                :created_at,
+                :updated_at,
+                :html_url,
+                :pull_request_url,
+                :links,
+                :original_commit_id,
+                :reactions,
+                :in_reply_to_id
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -292,6 +331,7 @@ module OctridevGithub
 
   class PullRequestReviewCommentEvent
     include EventPayload
+
     FIELDS = {
       action: 'action',
       pull_request: 'pull_request',
@@ -332,7 +372,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -343,8 +383,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = %i[href].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href
@@ -372,8 +411,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = %i[href].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href
@@ -457,8 +495,16 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[user submitted_at].freeze
 
-    attr_reader :id, :node_id, :body, :commit_id, :submitted_at, :state, :html_url, :pull_request_url,
-                :links, :updated_at
+    attr_reader :id,
+                :node_id,
+                :body,
+                :commit_id,
+                :submitted_at,
+                :state,
+                :html_url,
+                :pull_request_url,
+                :links,
+                :updated_at
     # @return [NullableSimpleUser] A GitHub user.
     attr_reader :user
 
@@ -482,6 +528,7 @@ module OctridevGithub
 
   class PullRequestReviewEvent
     include EventPayload
+
     FIELDS = {
       action: 'action',
       review: 'review',
@@ -520,6 +567,7 @@ module OctridevGithub
 
   class PushEvent
     include EventPayload
+
     FIELDS = {
       repository_id: 'repository_id',
       push_id: 'push_id',
@@ -528,8 +576,7 @@ module OctridevGithub
       before: 'before'
     }.freeze
     REQUIRED_FIELDS = %i[repository_id push_id ref head before].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :repository_id, :push_id, :ref, :head, :before
@@ -602,9 +649,25 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[tarball_url zipball_url name body published_at updated_at].freeze
 
-    attr_reader :url, :html_url, :assets_url, :upload_url, :tarball_url, :zipball_url, :id, :node_id,
-                :name, :body, :created_at, :published_at, :updated_at, :assets, :body_html, :body_text,
-                :mentions_count, :reactions, :is_short_description_html_truncated,
+    attr_reader :url,
+                :html_url,
+                :assets_url,
+                :upload_url,
+                :tarball_url,
+                :zipball_url,
+                :id,
+                :node_id,
+                :name,
+                :body,
+                :created_at,
+                :published_at,
+                :updated_at,
+                :assets,
+                :body_html,
+                :body_text,
+                :mentions_count,
+                :reactions,
+                :is_short_description_html_truncated,
                 :short_description_html
     # @return [String] The name of the tag.
     attr_reader :tag_name
@@ -644,6 +707,7 @@ module OctridevGithub
 
   class ReleaseEvent
     include EventPayload
+
     FIELDS = {
       action: 'action',
       release: 'release'

@@ -50,7 +50,7 @@ module OctridevGithub
     FALSE_POSITIVE = 'false_positive'
     USED_IN_TESTS = 'used_in_tests'
     WILL_FIX_LATER = 'will_fix_later'
-    VALUES = ['false_positive', 'used_in_tests', 'will_fix_later'].freeze
+    VALUES = %w[false_positive used_in_tests will_fix_later].freeze
     def self.from_value(value)
       value
     end

@@ -45,8 +45,16 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description creator performed_via_github_app].freeze
 
-    attr_reader :url, :node_id, :sha, :payload, :original_environment, :description, :created_at,
-                :updated_at, :statuses_url, :repository_url
+    attr_reader :url,
+                :node_id,
+                :sha,
+                :payload,
+                :original_environment,
+                :description,
+                :created_at,
+                :updated_at,
+                :statuses_url,
+                :repository_url
     # @return [Integer] Unique identifier of the deployment
     attr_reader :id
     # @return [String] The ref to deploy. This can be a branch, tag, or sha.
@@ -91,6 +99,7 @@ module OctridevGithub
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Hash)
+
       raise SdkValidationError.new(
         'DeploymentPayload',
         'variant',
@@ -102,7 +111,7 @@ module OctridevGithub
   module DeploymentReviewerType
     USER = 'User'
     TEAM = 'Team'
-    VALUES = ['User', 'Team'].freeze
+    VALUES = %w[User Team].freeze
     def self.from_value(value)
       value
     end

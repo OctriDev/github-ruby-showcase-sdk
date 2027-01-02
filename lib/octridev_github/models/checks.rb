@@ -22,12 +22,19 @@ module OctridevGithub
       path start_line end_line start_column end_column annotation_level title message raw_details
       blob_href
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[start_column end_column annotation_level title message raw_details].freeze
 
-    attr_reader :path, :start_line, :end_line, :start_column, :end_column, :annotation_level, :title,
-                :message, :raw_details, :blob_href
+    attr_reader :path,
+                :start_line,
+                :end_line,
+                :start_column,
+                :end_column,
+                :annotation_level,
+                :title,
+                :message,
+                :raw_details,
+                :blob_href
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -56,8 +63,7 @@ module OctridevGithub
       annotations_url: 'annotations_url'
     }.freeze
     REQUIRED_FIELDS = %i[title summary text annotations_count annotations_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[title summary text].freeze
 
     attr_reader :title, :summary, :text, :annotations_count, :annotations_url
@@ -85,8 +91,7 @@ module OctridevGithub
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id
@@ -163,8 +168,16 @@ module OctridevGithub
       external_id html_url details_url conclusion started_at completed_at check_suite app
     ].freeze
 
-    attr_reader :node_id, :external_id, :url, :html_url, :details_url, :conclusion, :started_at,
-                :completed_at, :output, :check_suite
+    attr_reader :node_id,
+                :external_id,
+                :url,
+                :html_url,
+                :details_url,
+                :conclusion,
+                :started_at,
+                :completed_at,
+                :output,
+                :check_suite
     # @return [Integer] The id of the check.
     attr_reader :id
     # @return [String] The SHA of the commit that is being checked.
@@ -214,8 +227,8 @@ module OctridevGithub
     SKIPPED = 'skipped'
     TIMED_OUT = 'timed_out'
     ACTION_REQUIRED = 'action_required'
-    VALUES = [
-      'success', 'failure', 'neutral', 'cancelled', 'skipped', 'timed_out', 'action_required'
+    VALUES = %w[
+      success failure neutral cancelled skipped timed_out action_required
     ].freeze
     def self.from_value(value)
       value
@@ -229,7 +242,7 @@ module OctridevGithub
     WAITING = 'waiting'
     REQUESTED = 'requested'
     PENDING = 'pending'
-    VALUES = ['queued', 'in_progress', 'completed', 'waiting', 'requested', 'pending'].freeze
+    VALUES = %w[queued in_progress completed waiting requested pending].freeze
     def self.from_value(value)
       value
     end
@@ -238,7 +251,7 @@ module OctridevGithub
   module ChecksListForRefFilter
     LATEST = 'latest'
     ALL = 'all'
-    VALUES = ['latest', 'all'].freeze
+    VALUES = %w[latest all].freeze
     def self.from_value(value)
       value
     end
@@ -247,7 +260,7 @@ module OctridevGithub
   module ChecksListForSuiteFilter
     LATEST = 'latest'
     ALL = 'all'
-    VALUES = ['latest', 'all'].freeze
+    VALUES = %w[latest all].freeze
     def self.from_value(value)
       value
     end
@@ -257,7 +270,7 @@ module OctridevGithub
     QUEUED = 'queued'
     IN_PROGRESS = 'in_progress'
     COMPLETED = 'completed'
-    VALUES = ['queued', 'in_progress', 'completed'].freeze
+    VALUES = %w[queued in_progress completed].freeze
     def self.from_value(value)
       value
     end
@@ -316,8 +329,19 @@ module OctridevGithub
       head_branch status conclusion url before after pull_requests app created_at updated_at
     ].freeze
 
-    attr_reader :id, :node_id, :head_branch, :conclusion, :url, :before, :after, :pull_requests,
-                :created_at, :updated_at, :latest_check_runs_count, :check_runs_url, :rerequestable,
+    attr_reader :id,
+                :node_id,
+                :head_branch,
+                :conclusion,
+                :url,
+                :before,
+                :after,
+                :pull_requests,
+                :created_at,
+                :updated_at,
+                :latest_check_runs_count,
+                :check_runs_url,
+                :rerequestable,
                 :runs_rerequestable
     # @return [String] The SHA of the head commit that is being checked.
     attr_reader :head_sha
@@ -363,9 +387,9 @@ module OctridevGithub
     ACTION_REQUIRED = 'action_required'
     STARTUP_FAILURE = 'startup_failure'
     STALE = 'stale'
-    VALUES = [
-      'success', 'failure', 'neutral', 'cancelled', 'skipped', 'timed_out', 'action_required',
-      'startup_failure', 'stale'
+    VALUES = %w[
+      success failure neutral cancelled skipped timed_out action_required
+      startup_failure stale
     ].freeze
     def self.from_value(value)
       value
@@ -379,7 +403,7 @@ module OctridevGithub
     WAITING = 'waiting'
     REQUESTED = 'requested'
     PENDING = 'pending'
-    VALUES = ['queued', 'in_progress', 'completed', 'waiting', 'requested', 'pending'].freeze
+    VALUES = %w[queued in_progress completed waiting requested pending].freeze
     def self.from_value(value)
       value
     end
@@ -391,8 +415,7 @@ module OctridevGithub
       setting: 'setting'
     }.freeze
     REQUIRED_FIELDS = %i[app_id setting].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :app_id, :setting
@@ -517,8 +540,14 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description performed_via_github_app].freeze
 
-    attr_reader :url, :node_id, :original_environment, :description, :created_at, :updated_at,
-                :statuses_url, :repository_url
+    attr_reader :url,
+                :node_id,
+                :original_environment,
+                :description,
+                :created_at,
+                :updated_at,
+                :statuses_url,
+                :repository_url
     # @return [Integer] Unique identifier of the deployment
     attr_reader :id
     # @return [String] Parameter to specify a task to execute
@@ -562,8 +591,7 @@ module OctridevGithub
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = %i[name email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the commit's author
@@ -596,8 +624,7 @@ module OctridevGithub
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = %i[name email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the commit's committer

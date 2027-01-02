@@ -47,8 +47,7 @@ module OctridevGithub
           is_alphanumeric: 'is_alphanumeric'
         }.freeze
         REQUIRED_FIELDS = %i[key_prefix url_template].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] This prefix appended by certain characters will generate a
@@ -88,8 +87,7 @@ module OctridevGithub
           app_id: 'app_id'
         }.freeze
         REQUIRED_FIELDS = %i[context].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the required check
@@ -176,8 +174,7 @@ module OctridevGithub
           apps: 'apps'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The list of user `login`s with dismissal access
@@ -213,8 +210,7 @@ module OctridevGithub
           apps: 'apps'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The list of user `login`s allowed to bypass pull
@@ -319,8 +315,7 @@ module OctridevGithub
           apps: 'apps'
         }.freeze
         REQUIRED_FIELDS = %i[users teams].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The list of user `login`s with push access
@@ -463,8 +458,7 @@ module OctridevGithub
           apps: 'apps'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The list of user `login`s with dismissal access
@@ -500,8 +494,7 @@ module OctridevGithub
           apps: 'apps'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The list of user `login`s allowed to bypass pull

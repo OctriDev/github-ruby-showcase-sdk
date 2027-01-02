@@ -7,7 +7,7 @@ module OctridevGithub
   module DependabotRepositoryAccessDetailsDefaultLevel
     PUBLIC = 'public'
     INTERNAL = 'internal'
-    VALUES = ['public', 'internal'].freeze
+    VALUES = %w[public internal].freeze
     def self.from_value(value)
       value
     end
@@ -299,7 +299,7 @@ module OctridevGithub
     ALL = 'all'
     PRIVATE = 'private'
     SELECTED = 'selected'
-    VALUES = ['all', 'private', 'selected'].freeze
+    VALUES = %w[all private selected].freeze
     def self.from_value(value)
       value
     end

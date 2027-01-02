@@ -8,6 +8,7 @@ module OctridevGithub
   class RepositoryRuleRequiredSignatures
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type'
     }.freeze
@@ -101,6 +102,7 @@ module OctridevGithub
   class RepositoryRuleRequiredStatusChecks
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -196,7 +198,7 @@ module OctridevGithub
   module RepositoryRuleRulesetInfoRulesetSourceType
     REPOSITORY = 'Repository'
     ORGANIZATION = 'Organization'
-    VALUES = ['Repository', 'Organization'].freeze
+    VALUES = %w[Repository Organization].freeze
     def self.from_value(value)
       value
     end
@@ -249,6 +251,7 @@ module OctridevGithub
   class RepositoryRuleTagNamePattern
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -289,7 +292,7 @@ module OctridevGithub
     ENDS_WITH = 'ends_with'
     CONTAINS = 'contains'
     REGEX = 'regex'
-    VALUES = ['starts_with', 'ends_with', 'contains', 'regex'].freeze
+    VALUES = %w[starts_with ends_with contains regex].freeze
     def self.from_value(value)
       value
     end
@@ -314,8 +317,7 @@ module OctridevGithub
       update_allows_fetch_and_merge: 'update_allows_fetch_and_merge'
     }.freeze
     REQUIRED_FIELDS = %i[update_allows_fetch_and_merge].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Branch can pull changes from its upstream repository
@@ -343,6 +345,7 @@ module OctridevGithub
   class RepositoryRuleUpdate
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'
@@ -431,6 +434,7 @@ module OctridevGithub
   class RepositoryRuleWorkflows
     include RepositoryRule
     include OrgRules
+
     FIELDS = {
       type: 'type',
       parameters: 'parameters'

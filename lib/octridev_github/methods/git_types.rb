@@ -12,8 +12,7 @@ module OctridevGithub
           encoding: 'encoding'
         }.freeze
         REQUIRED_FIELDS = %i[content].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The new blob's content.
@@ -192,8 +191,7 @@ module OctridevGithub
           sha: 'sha'
         }.freeze
         REQUIRED_FIELDS = %i[ref sha].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the fully qualified reference (ie:
@@ -227,8 +225,7 @@ module OctridevGithub
           force: 'force'
         }.freeze
         REQUIRED_FIELDS = %i[sha].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The SHA1 value to set this reference to
@@ -452,7 +449,7 @@ module OctridevGithub
         COMMIT = 'commit'
         TREE = 'tree'
         BLOB = 'blob'
-        VALUES = ['commit', 'tree', 'blob'].freeze
+        VALUES = %w[commit tree blob].freeze
         def self.from_value(value)
           value
         end
@@ -462,7 +459,7 @@ module OctridevGithub
         BLOB = 'blob'
         TREE = 'tree'
         COMMIT = 'commit'
-        VALUES = ['blob', 'tree', 'commit'].freeze
+        VALUES = %w[blob tree commit].freeze
         def self.from_value(value)
           value
         end
@@ -474,7 +471,7 @@ module OctridevGithub
         V_040000 = '040000'
         V_160000 = '160000'
         V_120000 = '120000'
-        VALUES = ['100644', '100755', '040000', '160000', '120000'].freeze
+        VALUES = %w[100644 100755 040000 160000 120000].freeze
         def self.from_value(value)
           value
         end

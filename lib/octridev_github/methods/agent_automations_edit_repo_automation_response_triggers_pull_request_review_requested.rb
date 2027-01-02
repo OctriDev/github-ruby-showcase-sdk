@@ -183,13 +183,27 @@ module OctridevGithub
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :interval, :issue_opened, :issue_labeled, :workflow_run, :pull_request_opened,
-                    :pull_request_synchronize, :pull_request_merged, :issue_comment,
-                    :pull_request_comment, :discussion_opened, :discussion_updated,
-                    :discussion_comment, :issue_assigned, :pull_request_assigned, :sub_issue_added,
-                    :pull_request_ready_for_review, :pull_request_labeled,
-                    :pull_request_merge_conflict, :pull_request_review_submitted,
-                    :pull_request_review_requested, :automation_completed
+        attr_reader :interval,
+                    :issue_opened,
+                    :issue_labeled,
+                    :workflow_run,
+                    :pull_request_opened,
+                    :pull_request_synchronize,
+                    :pull_request_merged,
+                    :issue_comment,
+                    :pull_request_comment,
+                    :discussion_opened,
+                    :discussion_updated,
+                    :discussion_comment,
+                    :issue_assigned,
+                    :pull_request_assigned,
+                    :sub_issue_added,
+                    :pull_request_ready_for_review,
+                    :pull_request_labeled,
+                    :pull_request_merge_conflict,
+                    :pull_request_review_submitted,
+                    :pull_request_review_requested,
+                    :automation_completed
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -215,8 +229,7 @@ module OctridevGithub
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The unique identifier of the user
@@ -347,7 +360,7 @@ module OctridevGithub
       module AgentAutomationsEditRepoAutomationTriggersPullRequestAssignedWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -356,7 +369,7 @@ module OctridevGithub
       module AgentAutomationsListAutomationsResponseItemWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -365,7 +378,7 @@ module OctridevGithub
       module AgentAutomationsListRepoAutomationsResponseAutomationsItemTriggersPullRequestOpenedWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -374,7 +387,7 @@ module OctridevGithub
       module AgentAutomationsGetAutomationResponseTriggersIssueCommentWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -383,7 +396,7 @@ module OctridevGithub
       module AgentAutomationsEditRepoAutomationTriggersWorkflowRunWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -392,7 +405,7 @@ module OctridevGithub
       module AgentAutomationsCreateRepoAutomationTriggersPullRequestMergeConflictWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -401,7 +414,7 @@ module OctridevGithub
       module AgentAutomationsCreateRepoAutomationTriggersPullRequestSynchronizeWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -410,7 +423,7 @@ module OctridevGithub
       module AgentAutomationsGetRepoAutomationResponseTriggersWorkflowRunWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -419,7 +432,7 @@ module OctridevGithub
       module AgentAutomationsEditRepoAutomationTriggersSubIssueAddedWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -428,7 +441,7 @@ module OctridevGithub
       module AgentAutomationsListAutomationsResponseItemTriggersPullRequestReviewSubmittedWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -445,7 +458,7 @@ module OctridevGithub
       module AgentAutomationsCreateRepoAutomationTriggersIssueOpenedWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -454,7 +467,7 @@ module OctridevGithub
       module AgentAutomationsGetAutomationResponseTriggersPullRequestLabeledWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -463,7 +476,7 @@ module OctridevGithub
       module AgentAutomationsListAutomationsResponseItemTriggersIssueCommentWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -472,7 +485,7 @@ module OctridevGithub
       module AgentAutomationsListAutomationTasksResponseTasksItemCreatorType
         USER = 'user'
         ORGANIZATION = 'organization'
-        VALUES = ['user', 'organization'].freeze
+        VALUES = %w[user organization].freeze
         def self.from_value(value)
           value
         end
@@ -481,7 +494,7 @@ module OctridevGithub
       module AgentAutomationsCreateRepoAutomationTriggersIssueAssignedWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -490,7 +503,7 @@ module OctridevGithub
       module AgentAutomationsCreateRepoAutomationResponseTriggersDiscussionOpenedWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -499,7 +512,7 @@ module OctridevGithub
       module AgentAutomationsEditRepoAutomationResponseTriggersIssueLabeledWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -508,7 +521,7 @@ module OctridevGithub
       module AgentAutomationsEditRepoAutomationResponseTriggersPullRequestReviewSubmittedWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -517,7 +530,7 @@ module OctridevGithub
       module AgentAutomationsListAutomationTasksResponseTasksItemArtifactsItemType
         PULL = 'pull'
         BRANCH = 'branch'
-        VALUES = ['pull', 'branch'].freeze
+        VALUES = %w[pull branch].freeze
         def self.from_value(value)
           value
         end
@@ -526,7 +539,7 @@ module OctridevGithub
       module AgentAutomationsGetRepoAutomationResponseTriggersPullRequestLabeledWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -535,7 +548,7 @@ module OctridevGithub
       module AgentAutomationsListRepoAutomationsResponseAutomationsItemTriggersPullRequestMergeConflictWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end
@@ -544,7 +557,7 @@ module OctridevGithub
       module AgentAutomationsCreateRepoAutomationResponseTriggersPullRequestAssignedWriteScope
         TRIGGER = 'trigger'
         REPOSITORY = 'repository'
-        VALUES = ['trigger', 'repository'].freeze
+        VALUES = %w[trigger repository].freeze
         def self.from_value(value)
           value
         end

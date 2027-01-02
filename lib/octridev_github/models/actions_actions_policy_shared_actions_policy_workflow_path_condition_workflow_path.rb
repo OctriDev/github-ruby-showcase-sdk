@@ -10,8 +10,7 @@ module OctridevGithub
       exclude: 'exclude'
     }.freeze
     REQUIRED_FIELDS = %i[include exclude].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Array of workflow file paths or glob patterns to

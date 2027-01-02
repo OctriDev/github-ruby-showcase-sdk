@@ -79,8 +79,7 @@ module OctridevGithub
           caption: 'caption'
         }.freeze
         REQUIRED_FIELDS = %i[alt image_url].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The alternative text for the image.
@@ -242,8 +241,7 @@ module OctridevGithub
           head_sha: 'head_sha'
         }.freeze
         REQUIRED_FIELDS = %i[head_sha].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The sha of the head commit.
@@ -273,8 +271,7 @@ module OctridevGithub
           setting: 'setting'
         }.freeze
         REQUIRED_FIELDS = %i[app_id setting].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The `id` of the GitHub App.
@@ -340,6 +337,7 @@ module OctridevGithub
 
       class ChecksListForSuiteResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           check_runs: 'check_runs'
@@ -379,6 +377,7 @@ module OctridevGithub
 
       class ChecksListForRefResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           check_runs: 'check_runs'
@@ -418,6 +417,7 @@ module OctridevGithub
 
       class ChecksListSuitesForRefResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           check_suites: 'check_suites'
@@ -458,7 +458,7 @@ module OctridevGithub
       module ChecksUpdateWithStatusQueuedStatus
         QUEUED = 'queued'
         IN_PROGRESS = 'in_progress'
-        VALUES = ['queued', 'in_progress'].freeze
+        VALUES = %w[queued in_progress].freeze
         def self.from_value(value)
           value
         end
@@ -468,7 +468,7 @@ module OctridevGithub
         NOTICE = 'notice'
         WARNING = 'warning'
         FAILURE = 'failure'
-        VALUES = ['notice', 'warning', 'failure'].freeze
+        VALUES = %w[notice warning failure].freeze
         def self.from_value(value)
           value
         end
@@ -478,7 +478,7 @@ module OctridevGithub
         NOTICE = 'notice'
         WARNING = 'warning'
         FAILURE = 'failure'
-        VALUES = ['notice', 'warning', 'failure'].freeze
+        VALUES = %w[notice warning failure].freeze
         def self.from_value(value)
           value
         end
@@ -493,9 +493,9 @@ module OctridevGithub
         SKIPPED = 'skipped'
         STALE = 'stale'
         TIMED_OUT = 'timed_out'
-        VALUES = [
-          'action_required', 'cancelled', 'failure', 'neutral', 'success', 'skipped', 'stale',
-          'timed_out'
+        VALUES = %w[
+          action_required cancelled failure neutral success skipped stale
+          timed_out
         ].freeze
         def self.from_value(value)
           value
@@ -506,7 +506,7 @@ module OctridevGithub
         NOTICE = 'notice'
         WARNING = 'warning'
         FAILURE = 'failure'
-        VALUES = ['notice', 'warning', 'failure'].freeze
+        VALUES = %w[notice warning failure].freeze
         def self.from_value(value)
           value
         end
@@ -521,9 +521,9 @@ module OctridevGithub
         SKIPPED = 'skipped'
         STALE = 'stale'
         TIMED_OUT = 'timed_out'
-        VALUES = [
-          'action_required', 'cancelled', 'failure', 'neutral', 'success', 'skipped', 'stale',
-          'timed_out'
+        VALUES = %w[
+          action_required cancelled failure neutral success skipped stale
+          timed_out
         ].freeze
         def self.from_value(value)
           value
@@ -533,7 +533,7 @@ module OctridevGithub
       module ChecksCreateWithStatusQueuedStatus
         QUEUED = 'queued'
         IN_PROGRESS = 'in_progress'
-        VALUES = ['queued', 'in_progress'].freeze
+        VALUES = %w[queued in_progress].freeze
         def self.from_value(value)
           return value if VALUES.include?(value)
 
@@ -560,7 +560,7 @@ module OctridevGithub
         WAITING = 'waiting'
         REQUESTED = 'requested'
         PENDING = 'pending'
-        VALUES = ['queued', 'in_progress', 'completed', 'waiting', 'requested', 'pending'].freeze
+        VALUES = %w[queued in_progress completed waiting requested pending].freeze
         def self.from_value(value)
           value
         end

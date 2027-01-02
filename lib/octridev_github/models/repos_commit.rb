@@ -12,8 +12,7 @@ module OctridevGithub
       week: 'week'
     }.freeze
     REQUIRED_FIELDS = %i[days total week].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :days, :total, :week
@@ -39,6 +38,7 @@ module OctridevGithub
   # Commit Comparison
   class CommitComparison
     include ::Enumerable
+
     FIELDS = {
       url: 'url',
       html_url: 'html_url',
@@ -77,8 +77,17 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :url, :html_url, :permalink_url, :diff_url, :patch_url, :status, :ahead_by, :behind_by,
-                :total_commits, :commits, :files
+    attr_reader :url,
+                :html_url,
+                :permalink_url,
+                :diff_url,
+                :patch_url,
+                :status,
+                :ahead_by,
+                :behind_by,
+                :total_commits,
+                :commits,
+                :files
     # @return [Commit] Commit
     attr_reader :base_commit
     # @return [Commit] Commit
@@ -112,7 +121,7 @@ module OctridevGithub
     AHEAD = 'ahead'
     BEHIND = 'behind'
     IDENTICAL = 'identical'
-    VALUES = ['diverged', 'ahead', 'behind', 'identical'].freeze
+    VALUES = %w[diverged ahead behind identical].freeze
     def self.from_value(value)
       value
     end

@@ -67,8 +67,7 @@ module OctridevGithub
           email: 'email'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the author (or committer) of the commit
@@ -101,8 +100,7 @@ module OctridevGithub
           email: 'email'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the author (or committer) of the commit
@@ -320,8 +318,7 @@ module OctridevGithub
           client_payload: 'client_payload'
         }.freeze
         REQUIRED_FIELDS = %i[event_type].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] A custom webhook event name. Must be 100 characters or
@@ -352,6 +349,7 @@ module OctridevGithub
 
       class ReposGetAllEnvironmentsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           environments: 'environments'
@@ -491,6 +489,7 @@ module OctridevGithub
 
       class ReposListDeploymentBranchPoliciesResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           branch_policies: 'branch_policies'
@@ -533,6 +532,7 @@ module OctridevGithub
 
       class ReposGetAllDeploymentProtectionRulesResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           custom_deployment_protection_rules: 'custom_deployment_protection_rules'

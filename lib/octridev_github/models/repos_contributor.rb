@@ -31,14 +31,31 @@ module OctridevGithub
       user_view_type: 'user_view_type'
     }.freeze
     REQUIRED_FIELDS = %i[type contributions].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[gravatar_id].freeze
 
-    attr_reader :login, :id, :node_id, :avatar_url, :gravatar_id, :url, :html_url, :followers_url,
-                :following_url, :gists_url, :starred_url, :subscriptions_url, :organizations_url,
-                :repos_url, :events_url, :received_events_url, :type, :site_admin, :contributions,
-                :email, :name, :user_view_type
+    attr_reader :login,
+                :id,
+                :node_id,
+                :avatar_url,
+                :gravatar_id,
+                :url,
+                :html_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :starred_url,
+                :subscriptions_url,
+                :organizations_url,
+                :repos_url,
+                :events_url,
+                :received_events_url,
+                :type,
+                :site_admin,
+                :contributions,
+                :email,
+                :name,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -66,8 +83,7 @@ module OctridevGithub
       c_value: 'c'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :w_value, :a_value, :d_value, :c_value

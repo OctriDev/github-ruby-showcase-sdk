@@ -191,8 +191,7 @@ module OctridevGithub
           permission: 'permission'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The permission to grant the team on this repository. We
@@ -364,7 +363,7 @@ module OctridevGithub
       module TeamsAddOrUpdateMembershipForUserInOrgRole
         MEMBER = 'member'
         MAINTAINER = 'maintainer'
-        VALUES = ['member', 'maintainer'].freeze
+        VALUES = %w[member maintainer].freeze
         def self.from_value(value)
           value
         end
@@ -374,7 +373,7 @@ module OctridevGithub
         PULL = 'pull'
         PUSH = 'push'
         ADMIN = 'admin'
-        VALUES = ['pull', 'push', 'admin'].freeze
+        VALUES = %w[pull push admin].freeze
         def self.from_value(value)
           value
         end
@@ -384,7 +383,7 @@ module OctridevGithub
         PULL = 'pull'
         PUSH = 'push'
         ADMIN = 'admin'
-        VALUES = ['pull', 'push', 'admin'].freeze
+        VALUES = %w[pull push admin].freeze
         def self.from_value(value)
           value
         end
@@ -393,7 +392,7 @@ module OctridevGithub
       module TeamsUpdateLegacyNotificationSetting
         NOTIFICATIONS_ENABLED = 'notifications_enabled'
         NOTIFICATIONS_DISABLED = 'notifications_disabled'
-        VALUES = ['notifications_enabled', 'notifications_disabled'].freeze
+        VALUES = %w[notifications_enabled notifications_disabled].freeze
         def self.from_value(value)
           value
         end
@@ -402,7 +401,7 @@ module OctridevGithub
       module TeamsCreatePrivacy
         SECRET = 'secret'
         CLOSED = 'closed'
-        VALUES = ['secret', 'closed'].freeze
+        VALUES = %w[secret closed].freeze
         def self.from_value(value)
           value
         end
@@ -411,7 +410,7 @@ module OctridevGithub
       module TeamsUpdateInOrgNotificationSetting
         NOTIFICATIONS_ENABLED = 'notifications_enabled'
         NOTIFICATIONS_DISABLED = 'notifications_disabled'
-        VALUES = ['notifications_enabled', 'notifications_disabled'].freeze
+        VALUES = %w[notifications_enabled notifications_disabled].freeze
         def self.from_value(value)
           value
         end
@@ -420,7 +419,7 @@ module OctridevGithub
       module TeamsUpdateInOrgPrivacy
         SECRET = 'secret'
         CLOSED = 'closed'
-        VALUES = ['secret', 'closed'].freeze
+        VALUES = %w[secret closed].freeze
         def self.from_value(value)
           value
         end
@@ -429,7 +428,7 @@ module OctridevGithub
       module TeamsCreateNotificationSetting
         NOTIFICATIONS_ENABLED = 'notifications_enabled'
         NOTIFICATIONS_DISABLED = 'notifications_disabled'
-        VALUES = ['notifications_enabled', 'notifications_disabled'].freeze
+        VALUES = %w[notifications_enabled notifications_disabled].freeze
         def self.from_value(value)
           value
         end
@@ -439,7 +438,7 @@ module OctridevGithub
         PULL = 'pull'
         PUSH = 'push'
         ADMIN = 'admin'
-        VALUES = ['pull', 'push', 'admin'].freeze
+        VALUES = %w[pull push admin].freeze
         def self.from_value(value)
           value
         end
@@ -448,7 +447,7 @@ module OctridevGithub
       module TeamsUpdateLegacyPrivacy
         SECRET = 'secret'
         CLOSED = 'closed'
-        VALUES = ['secret', 'closed'].freeze
+        VALUES = %w[secret closed].freeze
         def self.from_value(value)
           value
         end
@@ -457,7 +456,7 @@ module OctridevGithub
       module TeamsCreatePermission
         PULL = 'pull'
         PUSH = 'push'
-        VALUES = ['pull', 'push'].freeze
+        VALUES = %w[pull push].freeze
         def self.from_value(value)
           value
         end
@@ -466,7 +465,7 @@ module OctridevGithub
       module TeamsAddOrUpdateMembershipForUserLegacyRole
         MEMBER = 'member'
         MAINTAINER = 'maintainer'
-        VALUES = ['member', 'maintainer'].freeze
+        VALUES = %w[member maintainer].freeze
         def self.from_value(value)
           value
         end

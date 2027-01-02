@@ -69,8 +69,7 @@ module OctridevGithub
       sha256_checksum: 'sha256_checksum'
     }.freeze
     REQUIRED_FIELDS = %i[os architecture download_url filename].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :os, :architecture, :download_url, :filename, :sha256_checksum
@@ -116,12 +115,18 @@ module OctridevGithub
     REQUIRED_FIELDS = %i[
       id name visibility default runners_url inherited allows_public_repositories
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :id, :name, :visibility, :default, :runners_url, :hosted_runners_url, :inherited,
-                :inherited_allows_public_repositories, :allows_public_repositories
+    attr_reader :id,
+                :name,
+                :visibility,
+                :default,
+                :runners_url,
+                :hosted_runners_url,
+                :inherited,
+                :inherited_allows_public_repositories,
+                :allows_public_repositories
     # @return [String] Link to the selected repositories resource for this runner
     #   group. Not present unless visibility was set to `selected`
     attr_reader :selected_repositories_url
@@ -200,7 +205,7 @@ module OctridevGithub
   module RunnerLabelType
     READ_ONLY = 'read-only'
     CUSTOM = 'custom'
-    VALUES = ['read-only', 'custom'].freeze
+    VALUES = %w[read-only custom].freeze
     def self.from_value(value)
       value
     end

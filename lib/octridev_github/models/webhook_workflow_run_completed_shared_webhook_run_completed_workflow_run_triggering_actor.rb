@@ -37,10 +37,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -144,12 +162,40 @@ module OctridevGithub
       actor conclusion head_branch name previous_attempt_url referenced_workflows triggering_actor
     ].freeze
 
-    attr_reader :actor, :artifacts_url, :cancel_url, :check_suite_id, :check_suite_node_id,
-                :check_suite_url, :conclusion, :created_at, :event, :head_branch, :head_commit,
-                :head_repository, :head_sha, :html_url, :id, :jobs_url, :logs_url, :name, :node_id,
-                :path, :previous_attempt_url, :pull_requests, :referenced_workflows, :repository,
-                :rerun_url, :run_attempt, :run_number, :run_started_at, :status, :triggering_actor,
-                :updated_at, :url, :workflow_id, :workflow_url
+    attr_reader :actor,
+                :artifacts_url,
+                :cancel_url,
+                :check_suite_id,
+                :check_suite_node_id,
+                :check_suite_url,
+                :conclusion,
+                :created_at,
+                :event,
+                :head_branch,
+                :head_commit,
+                :head_repository,
+                :head_sha,
+                :html_url,
+                :id,
+                :jobs_url,
+                :logs_url,
+                :name,
+                :node_id,
+                :path,
+                :previous_attempt_url,
+                :pull_requests,
+                :referenced_workflows,
+                :repository,
+                :rerun_url,
+                :run_attempt,
+                :run_number,
+                :run_started_at,
+                :status,
+                :triggering_actor,
+                :updated_at,
+                :url,
+                :workflow_id,
+                :workflow_url
     # @return [String] The event-specific title associated with the run or the
     #   run-name if set, or the value of `run-name` if it is set in the workflow.
     attr_reader :display_title
@@ -265,7 +311,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -281,9 +327,9 @@ module OctridevGithub
     SUCCESS = 'success'
     TIMED_OUT = 'timed_out'
     STARTUP_FAILURE = 'startup_failure'
-    VALUES = [
-      'action_required', 'cancelled', 'failure', 'neutral', 'skipped', 'stale', 'success', 'timed_out',
-      'startup_failure'
+    VALUES = %w[
+      action_required cancelled failure neutral skipped stale success timed_out
+      startup_failure
     ].freeze
     def self.from_value(value)
       value
@@ -294,7 +340,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -304,7 +350,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -317,7 +363,7 @@ module OctridevGithub
     QUEUED = 'queued'
     PENDING = 'pending'
     WAITING = 'waiting'
-    VALUES = ['requested', 'in_progress', 'completed', 'queued', 'pending', 'waiting'].freeze
+    VALUES = %w[requested in_progress completed queued pending waiting].freeze
     def self.from_value(value)
       value
     end
@@ -327,7 +373,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end

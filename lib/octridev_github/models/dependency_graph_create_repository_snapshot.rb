@@ -65,7 +65,7 @@ module OctridevGithub
   module DependencyRelationship
     DIRECT = 'direct'
     INDIRECT = 'indirect'
-    VALUES = ['direct', 'indirect'].freeze
+    VALUES = %w[direct indirect].freeze
     def self.from_value(value)
       value
     end
@@ -74,7 +74,7 @@ module OctridevGithub
   module DependencyScope
     RUNTIME = 'runtime'
     DEVELOPMENT = 'development'
-    VALUES = ['runtime', 'development'].freeze
+    VALUES = %w[runtime development].freeze
     def self.from_value(value)
       value
     end
@@ -88,8 +88,7 @@ module OctridevGithub
       advisory_url: 'advisory_url'
     }.freeze
     REQUIRED_FIELDS = %i[severity advisory_ghsa_id advisory_summary advisory_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :severity, :advisory_ghsa_id, :advisory_summary, :advisory_url
@@ -142,8 +141,15 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[package_url license source_repository_url].freeze
 
-    attr_reader :change_type, :manifest, :ecosystem, :name, :version, :package_url, :license,
-                :source_repository_url, :vulnerabilities
+    attr_reader :change_type,
+                :manifest,
+                :ecosystem,
+                :name,
+                :version,
+                :package_url,
+                :license,
+                :source_repository_url,
+                :vulnerabilities
     # @return [DependencyGraphDiffItemScope] Where the dependency is utilized.
     #   `development` means that the dependency is only utilized in the development
     #   environment. `runtime` means that the dependency is utilized at runtime and
@@ -171,6 +177,7 @@ module OctridevGithub
   module DependencyGraphDiff
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| ::OctridevGithub::DependencyGraphDiffItem.from_hash(item) }
     end
   end
@@ -178,7 +185,7 @@ module OctridevGithub
   module DependencyGraphDiffItemChangeType
     ADDED = 'added'
     REMOVED = 'removed'
-    VALUES = ['added', 'removed'].freeze
+    VALUES = %w[added removed].freeze
     def self.from_value(value)
       value
     end
@@ -188,7 +195,7 @@ module OctridevGithub
     UNKNOWN = 'unknown'
     RUNTIME = 'runtime'
     DEVELOPMENT = 'development'
-    VALUES = ['unknown', 'runtime', 'development'].freeze
+    VALUES = %w[unknown runtime development].freeze
     def self.from_value(value)
       value
     end
@@ -200,8 +207,7 @@ module OctridevGithub
       creators: 'creators'
     }.freeze
     REQUIRED_FIELDS = %i[created creators].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The date and time the SPDX document was created.
@@ -235,8 +241,7 @@ module OctridevGithub
       reference_type: 'referenceType'
     }.freeze
     REQUIRED_FIELDS = %i[reference_category reference_locator reference_type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The category of reference to an external resource this
@@ -341,8 +346,7 @@ module OctridevGithub
       related_spdx_element: 'relatedSpdxElement'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The type of relationship between the two SPDX elements.
@@ -471,8 +475,7 @@ module OctridevGithub
       source_location: 'source_location'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The path of the manifest file relative to the root of the
@@ -548,6 +551,7 @@ module OctridevGithub
   module Metadata
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.transform_values { |item| item }
     end
   end
@@ -559,8 +563,7 @@ module OctridevGithub
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = %i[id correlator].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The external ID of the job.
@@ -602,8 +605,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[name version url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the detector used.

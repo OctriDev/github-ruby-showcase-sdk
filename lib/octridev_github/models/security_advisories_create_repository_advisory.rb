@@ -98,7 +98,13 @@ module OctridevGithub
       credits_detailed collaborating_users collaborating_teams private_fork
     ].freeze
 
-    attr_reader :identifiers, :submission, :vulnerabilities, :cvss, :cvss_severities, :cwes, :credits,
+    attr_reader :identifiers,
+                :submission,
+                :vulnerabilities,
+                :cvss,
+                :cvss_severities,
+                :cwes,
+                :credits,
                 :credits_detailed
     # @return [String] The GitHub Security Advisory ID.
     attr_reader :ghsa_id
@@ -167,7 +173,7 @@ module OctridevGithub
   module RepositoryAdvisoryIdentifiersItemType
     CVE = 'CVE'
     GHSA = 'GHSA'
-    VALUES = ['CVE', 'GHSA'].freeze
+    VALUES = %w[CVE GHSA].freeze
     def self.from_value(value)
       value
     end
@@ -178,7 +184,7 @@ module OctridevGithub
     HIGH = 'high'
     MEDIUM = 'medium'
     LOW = 'low'
-    VALUES = ['critical', 'high', 'medium', 'low'].freeze
+    VALUES = %w[critical high medium low].freeze
     def self.from_value(value)
       value
     end
@@ -190,7 +196,7 @@ module OctridevGithub
     WITHDRAWN = 'withdrawn'
     DRAFT = 'draft'
     TRIAGE = 'triage'
-    VALUES = ['published', 'closed', 'withdrawn', 'draft', 'triage'].freeze
+    VALUES = %w[published closed withdrawn draft triage].freeze
     def self.from_value(value)
       value
     end
@@ -391,7 +397,7 @@ module OctridevGithub
     HIGH = 'high'
     MEDIUM = 'medium'
     LOW = 'low'
-    VALUES = ['critical', 'high', 'medium', 'low'].freeze
+    VALUES = %w[critical high medium low].freeze
     def self.from_value(value)
       value
     end
@@ -449,7 +455,7 @@ module OctridevGithub
     ACCEPTED = 'accepted'
     DECLINED = 'declined'
     PENDING = 'pending'
-    VALUES = ['accepted', 'declined', 'pending'].freeze
+    VALUES = %w[accepted declined pending].freeze
     def self.from_value(value)
       value
     end
@@ -467,8 +473,7 @@ module OctridevGithub
       option: 'option'
     }.freeze
     REQUIRED_FIELDS = %i[code].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[value].freeze
 
     attr_reader :resource, :field, :message, :index, :value

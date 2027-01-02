@@ -179,7 +179,7 @@ module OctridevGithub
   module WebhookMetaDeletedHookConfigContentType
     JSON = 'json'
     FORM = 'form'
-    VALUES = ['json', 'form'].freeze
+    VALUES = %w[json form].freeze
     def self.from_value(value)
       value
     end

@@ -134,21 +134,90 @@ module OctridevGithub
       security_and_analysis
     ].freeze
 
-    attr_reader :id, :node_id, :name, :full_name, :private, :html_url, :description, :fork, :url,
-                :archive_url, :assignees_url, :blobs_url, :branches_url, :collaborators_url,
-                :comments_url, :commits_url, :compare_url, :contents_url, :contributors_url,
-                :deployments_url, :downloads_url, :events_url, :forks_url, :git_commits_url,
-                :git_refs_url, :git_tags_url, :git_url, :issue_comment_url, :issue_events_url,
-                :issues_url, :keys_url, :labels_url, :languages_url, :merges_url, :milestones_url,
-                :notifications_url, :pulls_url, :releases_url, :ssh_url, :stargazers_url,
-                :statuses_url, :subscribers_url, :subscription_url, :tags_url, :teams_url, :trees_url,
-                :clone_url, :mirror_url, :hooks_url, :svn_url, :homepage, :language, :forks_count,
-                :stargazers_count, :watchers_count, :default_branch, :open_issues_count, :is_template,
-                :topics, :has_issues, :has_projects, :has_wiki, :has_pages, :has_downloads,
-                :has_discussions, :has_pull_requests, :archived, :disabled, :visibility, :pushed_at,
-                :created_at, :updated_at, :permissions, :role_name, :temp_clone_token,
-                :delete_branch_on_merge, :subscribers_count, :network_count, :license, :forks,
-                :open_issues, :watchers, :allow_forking, :web_commit_signoff_required,
+    attr_reader :id,
+                :node_id,
+                :name,
+                :full_name,
+                :private,
+                :html_url,
+                :description,
+                :fork,
+                :url,
+                :archive_url,
+                :assignees_url,
+                :blobs_url,
+                :branches_url,
+                :collaborators_url,
+                :comments_url,
+                :commits_url,
+                :compare_url,
+                :contents_url,
+                :contributors_url,
+                :deployments_url,
+                :downloads_url,
+                :events_url,
+                :forks_url,
+                :git_commits_url,
+                :git_refs_url,
+                :git_tags_url,
+                :git_url,
+                :issue_comment_url,
+                :issue_events_url,
+                :issues_url,
+                :keys_url,
+                :labels_url,
+                :languages_url,
+                :merges_url,
+                :milestones_url,
+                :notifications_url,
+                :pulls_url,
+                :releases_url,
+                :ssh_url,
+                :stargazers_url,
+                :statuses_url,
+                :subscribers_url,
+                :subscription_url,
+                :tags_url,
+                :teams_url,
+                :trees_url,
+                :clone_url,
+                :mirror_url,
+                :hooks_url,
+                :svn_url,
+                :homepage,
+                :language,
+                :forks_count,
+                :stargazers_count,
+                :watchers_count,
+                :default_branch,
+                :open_issues_count,
+                :is_template,
+                :topics,
+                :has_issues,
+                :has_projects,
+                :has_wiki,
+                :has_pages,
+                :has_downloads,
+                :has_discussions,
+                :has_pull_requests,
+                :archived,
+                :disabled,
+                :visibility,
+                :pushed_at,
+                :created_at,
+                :updated_at,
+                :permissions,
+                :role_name,
+                :temp_clone_token,
+                :delete_branch_on_merge,
+                :subscribers_count,
+                :network_count,
+                :license,
+                :forks,
+                :open_issues,
+                :watchers,
+                :allow_forking,
+                :web_commit_signoff_required,
                 :security_and_analysis
     # @return [SimpleUser] A GitHub user.
     attr_reader :owner
@@ -186,7 +255,7 @@ module OctridevGithub
   module MinimalRepositoryPullRequestCreationPolicy
     ALL = 'all'
     COLLABORATORS_ONLY = 'collaborators_only'
-    VALUES = ['all', 'collaborators_only'].freeze
+    VALUES = %w[all collaborators_only].freeze
     def self.from_value(value)
       value
     end
@@ -200,8 +269,7 @@ module OctridevGithub
       private_repos: 'private_repos'
     }.freeze
     REQUIRED_FIELDS = %i[collaborators name space private_repos].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :collaborators, :name, :space, :private_repos
@@ -229,6 +297,7 @@ module OctridevGithub
     include UsersGetAuthenticatedResponse
     include UsersGetByIdResponse
     include UsersGetByUsernameResponse
+
     FIELDS = {
       login: 'login',
       id: 'id',
@@ -288,13 +357,46 @@ module OctridevGithub
       gravatar_id name company blog location email notification_email hireable bio twitter_username
     ].freeze
 
-    attr_reader :login, :id, :user_view_type, :node_id, :avatar_url, :gravatar_id, :url, :html_url,
-                :followers_url, :following_url, :gists_url, :starred_url, :subscriptions_url,
-                :organizations_url, :repos_url, :events_url, :received_events_url, :type, :site_admin,
-                :name, :company, :blog, :location, :email, :notification_email, :hireable, :bio,
-                :twitter_username, :public_repos, :public_gists, :followers, :following, :created_at,
-                :updated_at, :plan, :private_gists, :total_private_repos, :owned_private_repos,
-                :disk_usage, :collaborators
+    attr_reader :login,
+                :id,
+                :user_view_type,
+                :node_id,
+                :avatar_url,
+                :gravatar_id,
+                :url,
+                :html_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :starred_url,
+                :subscriptions_url,
+                :organizations_url,
+                :repos_url,
+                :events_url,
+                :received_events_url,
+                :type,
+                :site_admin,
+                :name,
+                :company,
+                :blog,
+                :location,
+                :email,
+                :notification_email,
+                :hireable,
+                :bio,
+                :twitter_username,
+                :public_repos,
+                :public_gists,
+                :followers,
+                :following,
+                :created_at,
+                :updated_at,
+                :plan,
+                :private_gists,
+                :total_private_repos,
+                :owned_private_repos,
+                :disk_usage,
+                :collaborators
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -328,11 +430,18 @@ module OctridevGithub
       rocket: 'rocket'
     }.freeze
     REQUIRED_FIELDS = %i[url total_count plus1 minus1 laugh confused heart hooray eyes rocket].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :url, :total_count, :plus1, :minus1, :laugh, :confused, :heart, :hooray, :eyes,
+    attr_reader :url,
+                :total_count,
+                :plus1,
+                :minus1,
+                :laugh,
+                :confused,
+                :heart,
+                :hooray,
+                :eyes,
                 :rocket
 
     def initialize(**attributes)
@@ -387,8 +496,17 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[label digest uploader].freeze
 
-    attr_reader :url, :browser_download_url, :id, :node_id, :label, :content_type, :size, :digest,
-                :download_count, :created_at, :updated_at
+    attr_reader :url,
+                :browser_download_url,
+                :id,
+                :node_id,
+                :label,
+                :content_type,
+                :size,
+                :digest,
+                :download_count,
+                :created_at,
+                :updated_at
     # @return [String] The file name of the asset.
     attr_reader :name
     # @return [ReleaseAssetState] State of the release asset.
@@ -417,7 +535,7 @@ module OctridevGithub
   module ReleaseAssetState
     UPLOADED = 'uploaded'
     OPEN = 'open'
-    VALUES = ['uploaded', 'open'].freeze
+    VALUES = %w[uploaded open].freeze
     def self.from_value(value)
       value
     end
@@ -434,8 +552,7 @@ module OctridevGithub
       schemas: 'schemas'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[message documentation_url detail scim_type].freeze
 
     attr_reader :message, :documentation_url, :detail, :status, :scim_type, :schemas
@@ -471,8 +588,7 @@ module OctridevGithub
       documentation_url: 'documentation_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message, :documentation_url
@@ -502,8 +618,7 @@ module OctridevGithub
       percent_completed: 'percent_completed'
     }.freeze
     REQUIRED_FIELDS = %i[total completed percent_completed].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :total, :completed, :percent_completed
@@ -535,8 +650,7 @@ module OctridevGithub
       verified_at: 'verified_at'
     }.freeze
     REQUIRED_FIELDS = %i[verified reason payload signature verified_at].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[payload signature verified_at].freeze
 
     attr_reader :verified, :reason, :payload, :signature, :verified_at

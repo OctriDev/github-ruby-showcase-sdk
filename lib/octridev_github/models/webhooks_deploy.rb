@@ -19,11 +19,18 @@ module OctridevGithub
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = %i[created_at id key read_only title url verified].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[added_by last_used].freeze
 
-    attr_reader :added_by, :created_at, :id, :key, :last_used, :read_only, :title, :url, :verified,
+    attr_reader :added_by,
+                :created_at,
+                :id,
+                :key,
+                :last_used,
+                :read_only,
+                :title,
+                :url,
+                :verified,
                 :enabled
 
     def initialize(**attributes)

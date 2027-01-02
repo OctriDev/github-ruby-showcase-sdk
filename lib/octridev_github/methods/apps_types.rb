@@ -16,8 +16,7 @@ module OctridevGithub
           deployments: 'deployments'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :issues, :checks, :metadata, :contents, :deployments
@@ -75,8 +74,17 @@ module OctridevGithub
         }.freeze
         NULLABLE_FIELDS = %i[description webhook_secret].freeze
 
-        attr_reader :node_id, :client_id, :owner, :description, :external_url, :html_url,
-                    :created_at, :updated_at, :client_secret, :webhook_secret, :pem
+        attr_reader :node_id,
+                    :client_id,
+                    :owner,
+                    :description,
+                    :external_url,
+                    :html_url,
+                    :created_at,
+                    :updated_at,
+                    :client_secret,
+                    :webhook_secret,
+                    :pem
         # @return [Integer] Unique identifier of the GitHub app
         attr_reader :id
         # @return [String] The slug name of the GitHub app
@@ -212,8 +220,7 @@ module OctridevGithub
           access_token: 'access_token'
         }.freeze
         REQUIRED_FIELDS = %i[access_token].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The OAuth access token used to authenticate to the GitHub
@@ -243,8 +250,7 @@ module OctridevGithub
           access_token: 'access_token'
         }.freeze
         REQUIRED_FIELDS = %i[access_token].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The access_token of the OAuth or GitHub application.
@@ -273,8 +279,7 @@ module OctridevGithub
           access_token: 'access_token'
         }.freeze
         REQUIRED_FIELDS = %i[access_token].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The access_token of the OAuth or GitHub application.
@@ -303,8 +308,7 @@ module OctridevGithub
           access_token: 'access_token'
         }.freeze
         REQUIRED_FIELDS = %i[access_token].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The OAuth access token used to authenticate to the GitHub
@@ -393,8 +397,7 @@ module OctridevGithub
           maintain: 'maintain'
         }.freeze
         REQUIRED_FIELDS = %i[admin pull push].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :admin, :pull, :triage, :push, :maintain
@@ -424,8 +427,7 @@ module OctridevGithub
           lexical_commit_sha: 'lexical_commit_sha'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :lexical_search_ok, :lexical_commit_sha

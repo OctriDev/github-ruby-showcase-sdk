@@ -9,6 +9,7 @@ module OctridevGithub
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Integer)
       return hash if hash.is_a?(::Hash)
+
       raise SdkValidationError.new(
         'WebhookRegistryPackagePublishedRegistryPackagePackageVersionNugetMetadataItemId',
         'variant',

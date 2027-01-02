@@ -7,204 +7,304 @@
 module OctridevGithub
   module ActionsGetWorkflowWorkflowId
   end
+
   module ActionsPolicyConditions
   end
+
   module ActionsPolicyEnterpriseConditions
   end
+
   module ActionsPolicyOrgConditions
   end
+
   module ActionsPolicyRepoConditions
   end
+
   module ActionsRule
   end
+
   module AgentAutomationsListAutomationTasksResponseTasksItemArtifactsItemData
   end
+
   module AgentAutomationsListAvailableAutomationTriggersResponseItemFieldsItemSchema
   end
+
   module AgentTasksCreateTaskInRepoResponseArtifactsItemData
   end
+
   module AgentTasksListTasksForRepoResponseTasksItemArtifactsItemData
   end
+
   module AgentTasksListTasksResponseTasksItemArtifactsItemData
   end
+
   module CommitAuthor
   end
+
   module CommitCommitter
   end
+
   module CopilotSeatDetailsAssigningTeam
   end
+
   module CopilotSpaceCollaborator
   end
+
   module CopilotSpaceOwner
   end
+
   module DependabotListAlertsForEnterpriseHas
   end
+
   module DependabotListAlertsForOrgHas
   end
+
   module DeploymentPayload
   end
+
   module EnvironmentProtectionRulesItem
   end
+
   module EventPayload
   end
+
   module GitCreateBlobUnprocessableEntityError
   end
+
   module InstallationAccount
   end
+
   module IntegrationInstallationRequestAccount
   end
+
   module IntegrationOwner
   end
+
   module IssueEventForIssue
   end
+
   module IssueLabelsItem
   end
+
   module IssuesAddAssigneesRequestAssigneesItem
   end
+
   module IssuesCreateRequestLabelsItem
   end
+
   module IssuesUpdateRequestAssigneesItem
   end
+
   module IssuesUpdateRequestLabelsItem
   end
+
   module IssuesUpdateRequestType
   end
+
   module NullableDeploymentPayload
   end
+
   module NullableIntegrationOwner
   end
+
   module NullableIssueLabelsItem
   end
+
   module NullableSecretScanningFirstDetectedLocation
   end
+
   module OrgRules
   end
+
   module OrgRulesetConditions
   end
+
   module OrgsUpdateUnprocessableEntityError
   end
+
   module PendingDeploymentReviewersItemReviewer
   end
+
   module ProjectsGetOrgItemFields
   end
+
   module ProjectsGetUserItemFields
   end
+
   module ProjectsListItemsForOrgFields
   end
+
   module ProjectsListItemsForUserFields
   end
+
   module ProjectsListViewItemsForOrgFields
   end
+
   module ProjectsListViewItemsForUserFields
   end
+
   module ProjectsV2ItemSimpleContent
   end
+
   module PullRequestMergeAsyncResultDetails
   end
+
   module ReposCreateDeploymentRequestPayload
   end
+
   module ReposCreateOrUpdateFileContentsConflictError
   end
+
   module ReposGetContentResponse
   end
+
   module ReposGetPagesDeploymentPagesDeploymentId
   end
+
   module RepositoryRule
   end
+
   module RepositoryRuleDetailed
   end
+
   module RepositoryRulesetConditionsValue
   end
+
   module ReposUpdateInformationAboutPagesSiteRequestSource
   end
+
   module RuleSuiteRuleEvaluationsItemMetadata
   end
+
   module SecretScanningLocationDetails
   end
+
   module SecurityAdvisoriesListGlobalAdvisoriesAffects
   end
+
   module SecurityAdvisoriesListGlobalAdvisoriesCwes
   end
+
   module TimelineIssueEvents
   end
+
   module UsersGetAuthenticatedResponse
   end
+
   module UsersGetByIdResponse
   end
+
   module UsersGetByUsernameResponse
   end
+
   module WebhookConfigInsecureSsl
   end
+
   module WebhookDeploymentCreatedDeploymentPayload
   end
+
   module WebhookDeploymentStatusCreatedDeploymentPayload
   end
+
   module WebhookPackagePublishedPackagePackageVersionBody
   end
+
   module WebhookPackagePublishedPackagePackageVersionNugetMetadataItemValue
   end
+
   module WebhookProjectsV2ItemEditedChanges
   end
+
   module WebhookPullRequestAssignedPullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestAutoMergeDisabledPullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestAutoMergeEnabledPullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestDequeuedPullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestEnqueuedPullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestLabeledPullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestLockedPullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestReviewCommentCreatedPullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestReviewCommentDeletedPullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestReviewCommentEditedPullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestReviewDismissedPullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestReviewEditedPullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestReviewRequested
   end
+
   module WebhookPullRequestReviewRequestRemoved
   end
+
   module WebhookPullRequestReviewSubmittedPullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestReviewThreadResolvedPullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestReviewThreadUnresolvedPullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestStackedPullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestSynchronizePullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestUnassignedPullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestUnlabeledPullRequestRequestedReviewersItem
   end
+
   module WebhookPullRequestUnlockedPullRequestRequestedReviewersItem
   end
+
   module WebhookRegistryPackagePublishedRegistryPackagePackageVersionBody
   end
+
   module WebhookRegistryPackagePublishedRegistryPackagePackageVersionNpmMetadataAuthor
   end
+
   module WebhookRegistryPackagePublishedRegistryPackagePackageVersionNpmMetadataBugs
   end
+
   module WebhookRegistryPackagePublishedRegistryPackagePackageVersionNpmMetadataDirectories
   end
+
   module WebhookRegistryPackagePublishedRegistryPackagePackageVersionNpmMetadataDist
   end
+
   module WebhookRegistryPackagePublishedRegistryPackagePackageVersionNpmMetadataRepository
   end
+
   module WebhookRegistryPackagePublishedRegistryPackagePackageVersionNugetMetadataItemId
   end
+
   module WebhookRegistryPackagePublishedRegistryPackagePackageVersionNugetMetadataItemValue
   end
+
   module WebhooksPullRequest5RequestedReviewersItem
   end
 end

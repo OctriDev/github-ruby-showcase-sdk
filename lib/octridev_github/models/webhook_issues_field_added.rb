@@ -54,8 +54,7 @@ module OctridevGithub
       description: 'description'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[description].freeze
 
     attr_reader :id, :name, :color, :description
@@ -86,8 +85,7 @@ module OctridevGithub
       description: 'description'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[description].freeze
 
     attr_reader :id, :name, :color, :description
@@ -178,8 +176,7 @@ module OctridevGithub
       description: 'description'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[description].freeze
 
     attr_reader :id, :name, :color, :description
@@ -210,8 +207,7 @@ module OctridevGithub
       description: 'description'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[description].freeze
 
     attr_reader :id, :name, :color, :description
@@ -479,7 +475,7 @@ module OctridevGithub
     SINGLE_SELECT = 'single_select'
     MULTI_SELECT = 'multi_select'
     NUMBER = 'number'
-    VALUES = ['text', 'date', 'single_select', 'multi_select', 'number'].freeze
+    VALUES = %w[text date single_select multi_select number].freeze
     def self.from_value(value)
       value
     end

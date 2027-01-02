@@ -46,7 +46,7 @@ module OctridevGithub
       )
         Validation.validate_length('summary', summary, max: 1024)
 
-        Validation.validate_length('description', description, max: 65535)
+        Validation.validate_length('description', description, max: 65_535)
 
         SdkClient.request(
           'POST',

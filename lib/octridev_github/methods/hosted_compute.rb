@@ -8,6 +8,7 @@ module OctridevGithub
     module HostedCompute
       class HostedComputeListNetworkConfigurationsForOrgResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           network_configurations: 'network_configurations'
@@ -154,7 +155,7 @@ module OctridevGithub
       module HostedComputeUpdateNetworkConfigurationForOrgComputeService
         NONE = 'none'
         ACTIONS = 'actions'
-        VALUES = ['none', 'actions'].freeze
+        VALUES = %w[none actions].freeze
         def self.from_value(value)
           value
         end
@@ -163,7 +164,7 @@ module OctridevGithub
       module HostedComputeCreateNetworkConfigurationForOrgComputeService
         NONE = 'none'
         ACTIONS = 'actions'
-        VALUES = ['none', 'actions'].freeze
+        VALUES = %w[none actions].freeze
         def self.from_value(value)
           value
         end
@@ -234,6 +235,7 @@ module OctridevGithub
             )
             items = SdkClient.page_value(page, :network_configurations) || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -259,10 +261,12 @@ module OctridevGithub
             )
             items = SdkClient.page_value(page, :network_configurations) || []
             break if items.empty?
+
             next_page_number = page_number + 1
             has_more = !next_page_number.nil? && next_page_number != page_number
             y << HostedComputeListNetworkConfigurationsForOrgPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             page_number = next_page_number
           end
         end

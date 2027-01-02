@@ -7,6 +7,7 @@ module OctridevGithub
   # Configuration for code scanning default setup.
   class CodeScanningDefaultSetup
     include ::Enumerable
+
     FIELDS = {
       state: 'state',
       languages: 'languages',
@@ -100,9 +101,9 @@ module OctridevGithub
     RUBY = 'ruby'
     TYPESCRIPT = 'typescript'
     SWIFT = 'swift'
-    VALUES = [
-      'actions', 'c-cpp', 'csharp', 'go', 'java-kotlin', 'javascript-typescript', 'javascript',
-      'python', 'ruby', 'typescript', 'swift'
+    VALUES = %w[
+      actions c-cpp csharp go java-kotlin javascript-typescript javascript
+      python ruby typescript swift
     ].freeze
     def self.from_value(value)
       value
@@ -112,7 +113,7 @@ module OctridevGithub
   module CodeScanningDefaultSetupQuerySuite
     DEFAULT = 'default'
     EXTENDED = 'extended'
-    VALUES = ['default', 'extended'].freeze
+    VALUES = %w[default extended].freeze
     def self.from_value(value)
       value
     end
@@ -121,7 +122,7 @@ module OctridevGithub
   module CodeScanningDefaultSetupRunnerType
     STANDARD = 'standard'
     LABELED = 'labeled'
-    VALUES = ['standard', 'labeled'].freeze
+    VALUES = %w[standard labeled].freeze
     def self.from_value(value)
       value
     end
@@ -138,7 +139,7 @@ module OctridevGithub
   module CodeScanningDefaultSetupState
     CONFIGURED = 'configured'
     NOT_CONFIGURED = 'not-configured'
-    VALUES = ['configured', 'not-configured'].freeze
+    VALUES = %w[configured not-configured].freeze
     def self.from_value(value)
       value
     end
@@ -147,7 +148,7 @@ module OctridevGithub
   module CodeScanningDefaultSetupThreatModel
     REMOTE = 'remote'
     REMOTE_AND_LOCAL = 'remote_and_local'
-    VALUES = ['remote', 'remote_and_local'].freeze
+    VALUES = %w[remote remote_and_local].freeze
     def self.from_value(value)
       value
     end
@@ -232,9 +233,9 @@ module OctridevGithub
     PYTHON = 'python'
     RUBY = 'ruby'
     SWIFT = 'swift'
-    VALUES = [
-      'actions', 'c-cpp', 'csharp', 'go', 'java-kotlin', 'javascript-typescript', 'python', 'ruby',
-      'swift'
+    VALUES = %w[
+      actions c-cpp csharp go java-kotlin javascript-typescript python ruby
+      swift
     ].freeze
     def self.from_value(value)
       value
@@ -244,7 +245,7 @@ module OctridevGithub
   module CodeScanningDefaultSetupUpdateQuerySuite
     DEFAULT = 'default'
     EXTENDED = 'extended'
-    VALUES = ['default', 'extended'].freeze
+    VALUES = %w[default extended].freeze
     def self.from_value(value)
       value
     end
@@ -253,7 +254,7 @@ module OctridevGithub
   module CodeScanningDefaultSetupUpdateRunnerType
     STANDARD = 'standard'
     LABELED = 'labeled'
-    VALUES = ['standard', 'labeled'].freeze
+    VALUES = %w[standard labeled].freeze
     def self.from_value(value)
       value
     end
@@ -262,7 +263,7 @@ module OctridevGithub
   module CodeScanningDefaultSetupUpdateState
     CONFIGURED = 'configured'
     NOT_CONFIGURED = 'not-configured'
-    VALUES = ['configured', 'not-configured'].freeze
+    VALUES = %w[configured not-configured].freeze
     def self.from_value(value)
       value
     end
@@ -271,7 +272,7 @@ module OctridevGithub
   module CodeScanningDefaultSetupUpdateThreatModel
     REMOTE = 'remote'
     REMOTE_AND_LOCAL = 'remote_and_local'
-    VALUES = ['remote', 'remote_and_local'].freeze
+    VALUES = %w[remote remote_and_local].freeze
     def self.from_value(value)
       value
     end
@@ -286,8 +287,7 @@ module OctridevGithub
       run_url: 'run_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] ID of the corresponding run.

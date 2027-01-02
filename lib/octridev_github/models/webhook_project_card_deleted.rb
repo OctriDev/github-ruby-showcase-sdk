@@ -37,10 +37,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -88,8 +106,17 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[after_id column_id creator note].freeze
 
-    attr_reader :after_id, :column_id, :column_url, :content_url, :created_at, :creator, :node_id,
-                :note, :project_url, :updated_at, :url
+    attr_reader :after_id,
+                :column_id,
+                :column_url,
+                :content_url,
+                :created_at,
+                :creator,
+                :node_id,
+                :note,
+                :project_url,
+                :updated_at,
+                :url
     # @return [Boolean] Whether or not the card is archived
     attr_reader :archived
     # @return [Integer] The project card's ID
@@ -203,7 +230,7 @@ module OctridevGithub
     USER = 'User'
     ORGANIZATION = 'Organization'
     MANNEQUIN = 'Mannequin'
-    VALUES = ['Bot', 'User', 'Organization', 'Mannequin'].freeze
+    VALUES = %w[Bot User Organization Mannequin].freeze
     def self.from_value(value)
       value
     end

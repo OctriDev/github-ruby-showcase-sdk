@@ -93,6 +93,7 @@ module OctridevGithub
   # Feed
   class Feed
     include ::Enumerable
+
     FIELDS = {
       timeline_url: 'timeline_url',
       user_url: 'user_url',
@@ -114,9 +115,15 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :timeline_url, :user_url, :current_user_public_url, :current_user_url,
-                :current_user_actor_url, :current_user_organization_url,
-                :current_user_organization_urls, :security_advisories_url, :links
+    attr_reader :timeline_url,
+                :user_url,
+                :current_user_public_url,
+                :current_user_url,
+                :current_user_actor_url,
+                :current_user_organization_url,
+                :current_user_organization_urls,
+                :security_advisories_url,
+                :links
     # @return [String] A feed of discussions for a given repository.
     attr_reader :repository_discussions_url
     # @return [String] A feed of discussions for a given repository and category.
@@ -249,20 +256,85 @@ module OctridevGithub
       description created_at updated_at pushed_at homepage language mirror_url license
     ].freeze
 
-    attr_reader :id, :node_id, :name, :full_name, :private, :html_url, :description, :fork, :url,
-                :forks_url, :keys_url, :collaborators_url, :teams_url, :hooks_url, :issue_events_url,
-                :events_url, :assignees_url, :branches_url, :tags_url, :blobs_url, :git_tags_url,
-                :git_refs_url, :trees_url, :statuses_url, :languages_url, :stargazers_url,
-                :contributors_url, :subscribers_url, :subscription_url, :commits_url, :git_commits_url,
-                :comments_url, :issue_comment_url, :contents_url, :compare_url, :merges_url,
-                :archive_url, :downloads_url, :issues_url, :pulls_url, :milestones_url,
-                :notifications_url, :labels_url, :releases_url, :deployments_url, :created_at,
-                :updated_at, :pushed_at, :git_url, :ssh_url, :clone_url, :svn_url, :homepage, :size,
-                :stargazers_count, :watchers_count, :language, :has_issues, :has_projects,
-                :has_downloads, :has_wiki, :has_pages, :has_discussions, :has_pull_requests,
-                :forks_count, :mirror_url, :archived, :disabled, :open_issues_count, :allow_forking,
-                :is_template, :web_commit_signoff_required, :topics, :visibility, :forks, :open_issues,
-                :watchers, :default_branch, :public
+    attr_reader :id,
+                :node_id,
+                :name,
+                :full_name,
+                :private,
+                :html_url,
+                :description,
+                :fork,
+                :url,
+                :forks_url,
+                :keys_url,
+                :collaborators_url,
+                :teams_url,
+                :hooks_url,
+                :issue_events_url,
+                :events_url,
+                :assignees_url,
+                :branches_url,
+                :tags_url,
+                :blobs_url,
+                :git_tags_url,
+                :git_refs_url,
+                :trees_url,
+                :statuses_url,
+                :languages_url,
+                :stargazers_url,
+                :contributors_url,
+                :subscribers_url,
+                :subscription_url,
+                :commits_url,
+                :git_commits_url,
+                :comments_url,
+                :issue_comment_url,
+                :contents_url,
+                :compare_url,
+                :merges_url,
+                :archive_url,
+                :downloads_url,
+                :issues_url,
+                :pulls_url,
+                :milestones_url,
+                :notifications_url,
+                :labels_url,
+                :releases_url,
+                :deployments_url,
+                :created_at,
+                :updated_at,
+                :pushed_at,
+                :git_url,
+                :ssh_url,
+                :clone_url,
+                :svn_url,
+                :homepage,
+                :size,
+                :stargazers_count,
+                :watchers_count,
+                :language,
+                :has_issues,
+                :has_projects,
+                :has_downloads,
+                :has_wiki,
+                :has_pages,
+                :has_discussions,
+                :has_pull_requests,
+                :forks_count,
+                :mirror_url,
+                :archived,
+                :disabled,
+                :open_issues_count,
+                :allow_forking,
+                :is_template,
+                :web_commit_signoff_required,
+                :topics,
+                :visibility,
+                :forks,
+                :open_issues,
+                :watchers,
+                :default_branch,
+                :public
     # @return [SimpleUser] A GitHub user.
     attr_reader :owner
     # @return [ForkEventForkeePullRequestCreationPolicy] The policy controlling
@@ -291,6 +363,7 @@ module OctridevGithub
 
   class ForkEvent
     include EventPayload
+
     FIELDS = {
       action: 'action',
       forkee: 'forkee'
@@ -326,7 +399,7 @@ module OctridevGithub
   module ForkEventForkeePullRequestCreationPolicy
     ALL = 'all'
     COLLABORATORS_ONLY = 'collaborators_only'
-    VALUES = ['all', 'collaborators_only'].freeze
+    VALUES = %w[all collaborators_only].freeze
     def self.from_value(value)
       value
     end
@@ -342,8 +415,7 @@ module OctridevGithub
       html_url: 'html_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[page_name title summary].freeze
 
     attr_reader :page_name, :title, :summary, :action, :sha, :html_url
@@ -368,6 +440,7 @@ module OctridevGithub
 
   class GollumEvent
     include EventPayload
+
     FIELDS = {
       pages: 'pages'
     }.freeze
@@ -401,6 +474,7 @@ module OctridevGithub
 
   class IssueCommentEvent
     include EventPayload
+
     FIELDS = {
       action: 'action',
       issue: 'issue',
@@ -445,6 +519,7 @@ module OctridevGithub
 
   class IssuesEvent
     include EventPayload
+
     FIELDS = {
       action: 'action',
       issue: 'issue',
@@ -508,8 +583,7 @@ module OctridevGithub
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[href type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :href, :type
@@ -534,6 +608,7 @@ module OctridevGithub
 
   class MemberEvent
     include EventPayload
+
     FIELDS = {
       action: 'action',
       member: 'member'
@@ -570,6 +645,7 @@ module OctridevGithub
 
   class PublicEvent
     include EventPayload
+
     FIELDS = {}.freeze
     REQUIRED_FIELDS = [].freeze
     DECODERS = {}.freeze
@@ -598,6 +674,7 @@ module OctridevGithub
 
   class PullRequestEvent
     include EventPayload
+
     FIELDS = {
       action: 'action',
       number: 'number',

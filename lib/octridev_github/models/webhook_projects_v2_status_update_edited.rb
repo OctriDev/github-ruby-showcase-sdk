@@ -10,8 +10,7 @@ module OctridevGithub
       to: 'to'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[from to].freeze
 
     attr_reader :from, :to
@@ -258,7 +257,7 @@ module OctridevGithub
     AT_RISK = 'AT_RISK'
     OFF_TRACK = 'OFF_TRACK'
     COMPLETE = 'COMPLETE'
-    VALUES = ['INACTIVE', 'ON_TRACK', 'AT_RISK', 'OFF_TRACK', 'COMPLETE'].freeze
+    VALUES = %w[INACTIVE ON_TRACK AT_RISK OFF_TRACK COMPLETE].freeze
     def self.from_value(value)
       value
     end
@@ -270,7 +269,7 @@ module OctridevGithub
     AT_RISK = 'AT_RISK'
     OFF_TRACK = 'OFF_TRACK'
     COMPLETE = 'COMPLETE'
-    VALUES = ['INACTIVE', 'ON_TRACK', 'AT_RISK', 'OFF_TRACK', 'COMPLETE'].freeze
+    VALUES = %w[INACTIVE ON_TRACK AT_RISK OFF_TRACK COMPLETE].freeze
     def self.from_value(value)
       value
     end

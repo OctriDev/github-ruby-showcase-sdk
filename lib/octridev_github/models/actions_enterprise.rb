@@ -9,8 +9,7 @@ module OctridevGithub
       organization_ids: 'organization_ids'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_Integer] The organization IDs that the ruleset applies to.
@@ -74,8 +73,7 @@ module OctridevGithub
       exclude: 'exclude'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Array of organization names or patterns to
@@ -145,8 +143,7 @@ module OctridevGithub
       property_values: 'property_values'
     }.freeze
     REQUIRED_FIELDS = %i[name property_values].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the organization property to target

@@ -90,7 +90,7 @@ module OctridevGithub
   module SecretScanningCustomPatternState
     PUBLISHED = 'published'
     UNPUBLISHED = 'unpublished'
-    VALUES = ['published', 'unpublished'].freeze
+    VALUES = %w[published unpublished].freeze
     def self.from_value(value)
       value
     end
@@ -107,8 +107,7 @@ module OctridevGithub
       must_not_match: 'must_not_match'
     }.freeze
     REQUIRED_FIELDS = %i[name pattern].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the custom pattern.
@@ -287,9 +286,9 @@ module OctridevGithub
     MUST_MATCH = 'must_match'
     MUST_NOT_MATCH = 'must_not_match'
     CUSTOM_PATTERN_VERSION_MISMATCH = 'custom_pattern_version_mismatch'
-    VALUES = [
-      'invalid', 'unprocessable', 'start_delimiter', 'end_delimiter', 'name', 'must_match',
-      'must_not_match', 'custom_pattern_version_mismatch'
+    VALUES = %w[
+      invalid unprocessable start_delimiter end_delimiter name must_match
+      must_not_match custom_pattern_version_mismatch
     ].freeze
     def self.from_value(value)
       value

@@ -9,8 +9,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The URL of the policy
@@ -39,8 +38,7 @@ module OctridevGithub
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The html URL of the policy
@@ -188,7 +186,7 @@ module OctridevGithub
     REPOSITORY = 'Repository'
     ORGANIZATION = 'Organization'
     ENTERPRISE = 'Enterprise'
-    VALUES = ['Repository', 'Organization', 'Enterprise'].freeze
+    VALUES = %w[Repository Organization Enterprise].freeze
     def self.from_value(value)
       value
     end
@@ -594,8 +592,7 @@ module OctridevGithub
       exclude: 'exclude'
     }.freeze
     REQUIRED_FIELDS = %i[include exclude].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Array of workflow file paths or glob patterns to
@@ -660,13 +657,11 @@ module OctridevGithub
 
   module ActionsPolicyRepoConditions
     def self.from_hash(hash)
-      begin
-        return ActionsPolicyRepoConditionsObject.from_hash(hash)
-      rescue ::StandardError
-        return hash if hash.is_a?(::Hash)
+      ActionsPolicyRepoConditionsObject.from_hash(hash)
+    rescue ::StandardError
+      return hash if hash.is_a?(::Hash)
 
-        raise
-      end
+      raise
     end
   end
 end

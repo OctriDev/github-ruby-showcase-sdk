@@ -49,8 +49,7 @@ module OctridevGithub
           message: 'message'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :message
@@ -78,8 +77,7 @@ module OctridevGithub
           ignored: 'ignored'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether to block all notifications from a thread.
@@ -144,8 +142,7 @@ module OctridevGithub
           url: 'url'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :message, :url
@@ -173,8 +170,7 @@ module OctridevGithub
           count: 'count'
         }.freeze
         REQUIRED_FIELDS = %i[count].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :count
@@ -203,8 +199,7 @@ module OctridevGithub
           ignored: 'ignored'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Determines if notifications should be received from this

@@ -56,8 +56,7 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[color default description id name node_id url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[description].freeze
 
     attr_reader :default, :description, :id, :node_id
@@ -120,10 +119,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -181,8 +198,19 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[closed_at creator description due_on].freeze
 
-    attr_reader :closed_at, :closed_issues, :created_at, :creator, :description, :due_on, :html_url,
-                :id, :labels_url, :node_id, :open_issues, :updated_at, :url
+    attr_reader :closed_at,
+                :closed_issues,
+                :created_at,
+                :creator,
+                :description,
+                :due_on,
+                :html_url,
+                :id,
+                :labels_url,
+                :node_id,
+                :open_issues,
+                :updated_at,
+                :url
     # @return [Integer] The number of the milestone.
     attr_reader :number
     # @return [WebhookPullRequestReviewEditedPullRequestMilestoneState] The state
@@ -292,7 +320,13 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[description parent].freeze
 
-    attr_reader :deleted, :html_url, :members_url, :node_id, :parent, :privacy, :repositories_url,
+    attr_reader :deleted,
+                :html_url,
+                :members_url,
+                :node_id,
+                :parent,
+                :privacy,
+                :repositories_url,
                 :slug
     # @return [String] Description of the team
     attr_reader :description
@@ -356,10 +390,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -479,11 +531,39 @@ module OctridevGithub
       active_lock_reason assignee auto_merge body closed_at merge_commit_sha merged_at milestone user
     ].freeze
 
-    attr_reader :links, :active_lock_reason, :assignee, :assignees, :base, :body, :closed_at,
-                :comments_url, :commits_url, :created_at, :diff_url, :draft, :head, :html_url, :id,
-                :issue_url, :labels, :locked, :merge_commit_sha, :merged_at, :node_id, :number,
-                :patch_url, :requested_reviewers, :requested_teams, :review_comment_url,
-                :review_comments_url, :state, :statuses_url, :title, :updated_at, :url, :user
+    attr_reader :links,
+                :active_lock_reason,
+                :assignee,
+                :assignees,
+                :base,
+                :body,
+                :closed_at,
+                :comments_url,
+                :commits_url,
+                :created_at,
+                :diff_url,
+                :draft,
+                :head,
+                :html_url,
+                :id,
+                :issue_url,
+                :labels,
+                :locked,
+                :merge_commit_sha,
+                :merged_at,
+                :node_id,
+                :number,
+                :patch_url,
+                :requested_reviewers,
+                :requested_teams,
+                :review_comment_url,
+                :review_comments_url,
+                :state,
+                :statuses_url,
+                :title,
+                :updated_at,
+                :url,
+                :user
     # @return [WebhookPullRequestReviewEditedPullRequestAuthorAssociation] How the
     #   author is associated with the repository.
     attr_reader :author_association
@@ -623,7 +703,7 @@ module OctridevGithub
     USER = 'User'
     ORGANIZATION = 'Organization'
     MANNEQUIN = 'Mannequin'
-    VALUES = ['Bot', 'User', 'Organization', 'Mannequin'].freeze
+    VALUES = %w[Bot User Organization Mannequin].freeze
     def self.from_value(value)
       value
     end
@@ -634,7 +714,7 @@ module OctridevGithub
     USER = 'User'
     ORGANIZATION = 'Organization'
     MANNEQUIN = 'Mannequin'
-    VALUES = ['Bot', 'User', 'Organization', 'Mannequin'].freeze
+    VALUES = %w[Bot User Organization Mannequin].freeze
     def self.from_value(value)
       value
     end
@@ -649,9 +729,9 @@ module OctridevGithub
     MEMBER = 'MEMBER'
     NONE = 'NONE'
     OWNER = 'OWNER'
-    VALUES = [
-      'COLLABORATOR', 'CONTRIBUTOR', 'FIRST_TIMER', 'FIRST_TIME_CONTRIBUTOR', 'MANNEQUIN', 'MEMBER',
-      'NONE', 'OWNER'
+    VALUES = %w[
+      COLLABORATOR CONTRIBUTOR FIRST_TIMER FIRST_TIME_CONTRIBUTOR MANNEQUIN MEMBER
+      NONE OWNER
     ].freeze
     def self.from_value(value)
       value
@@ -662,7 +742,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -672,7 +752,7 @@ module OctridevGithub
     MERGE = 'merge'
     SQUASH = 'squash'
     REBASE = 'rebase'
-    VALUES = ['merge', 'squash', 'rebase'].freeze
+    VALUES = %w[merge squash rebase].freeze
     def self.from_value(value)
       value
     end
@@ -682,7 +762,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end

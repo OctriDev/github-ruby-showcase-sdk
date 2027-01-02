@@ -8,6 +8,7 @@ module OctridevGithub
     module Actions
       class ActionsGetActionsCacheUsageByRepoForOrgResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           repository_cache_usages: 'repository_cache_usages'
@@ -47,6 +48,7 @@ module OctridevGithub
 
       class ActionsListHostedRunnersForOrgResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           runners: 'runners'
@@ -191,6 +193,7 @@ module OctridevGithub
 
       class ActionsListCustomImagesForOrgResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           images: 'images'
@@ -230,6 +233,7 @@ module OctridevGithub
 
       class ActionsListCustomImageVersionsForOrgResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           image_versions: 'image_versions'
@@ -269,6 +273,7 @@ module OctridevGithub
 
       class ActionsGetHostedRunnersGithubOwnedImagesForOrgResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           images: 'images'
@@ -308,6 +313,7 @@ module OctridevGithub
 
       class ActionsGetHostedRunnersPartnerImagesForOrgResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           images: 'images'
@@ -347,6 +353,7 @@ module OctridevGithub
 
       class ActionsGetHostedRunnersMachineSpecsForOrgResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           machine_specs: 'machine_specs'
@@ -386,13 +393,13 @@ module OctridevGithub
 
       class ActionsGetHostedRunnersPlatformsForOrgResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           platforms: 'platforms'
         }.freeze
         REQUIRED_FIELDS = %i[total_count platforms].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :total_count, :platforms

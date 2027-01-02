@@ -11,8 +11,7 @@ module OctridevGithub
       human_name: 'human_name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :vcs, :tfvc_project, :human_name
@@ -38,6 +37,7 @@ module OctridevGithub
   # A repository import from an external source.
   class Import
     include ::Enumerable
+
     FIELDS = {
       vcs: 'vcs',
       use_lfs: 'use_lfs',
@@ -76,10 +76,28 @@ module OctridevGithub
       vcs status_text failed_step error_message import_percent commit_count push_percent authors_count
     ].freeze
 
-    attr_reader :vcs, :use_lfs, :svc_root, :tfvc_project, :status, :status_text, :failed_step,
-                :error_message, :import_percent, :commit_count, :push_percent, :has_large_files,
-                :large_files_size, :large_files_count, :project_choices, :message, :authors_count,
-                :url, :html_url, :authors_url, :repository_url, :svn_root
+    attr_reader :vcs,
+                :use_lfs,
+                :svc_root,
+                :tfvc_project,
+                :status,
+                :status_text,
+                :failed_step,
+                :error_message,
+                :import_percent,
+                :commit_count,
+                :push_percent,
+                :has_large_files,
+                :large_files_size,
+                :large_files_count,
+                :project_choices,
+                :message,
+                :authors_count,
+                :url,
+                :html_url,
+                :authors_url,
+                :repository_url,
+                :svn_root
     # @return [String] The URL of the originating repository.
     attr_reader :vcs_url
 
@@ -123,10 +141,10 @@ module OctridevGithub
     DETECTION_FOUND_MULTIPLE = 'detection_found_multiple'
     DETECTION_FOUND_NOTHING = 'detection_found_nothing'
     DETECTION_NEEDS_AUTH = 'detection_needs_auth'
-    VALUES = [
-      'auth', 'error', 'none', 'detecting', 'choose', 'auth_failed', 'importing', 'mapping',
-      'waiting_to_push', 'pushing', 'complete', 'setup', 'unknown', 'detection_found_multiple',
-      'detection_found_nothing', 'detection_needs_auth'
+    VALUES = %w[
+      auth error none detecting choose auth_failed importing mapping
+      waiting_to_push pushing complete setup unknown detection_found_multiple
+      detection_found_nothing detection_needs_auth
     ].freeze
     def self.from_value(value)
       value
@@ -172,9 +190,21 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[owner].freeze
 
-    attr_reader :id, :guid, :state, :lock_repositories, :exclude_metadata, :exclude_git_data,
-                :exclude_attachments, :exclude_releases, :exclude_owner_projects, :org_metadata_only,
-                :url, :created_at, :updated_at, :node_id, :archive_url
+    attr_reader :id,
+                :guid,
+                :state,
+                :lock_repositories,
+                :exclude_metadata,
+                :exclude_git_data,
+                :exclude_attachments,
+                :exclude_releases,
+                :exclude_owner_projects,
+                :org_metadata_only,
+                :url,
+                :created_at,
+                :updated_at,
+                :node_id,
+                :archive_url
     # @return [NullableSimpleUser] A GitHub user.
     attr_reader :owner
     # @return [Array_of_Repository] The repositories included in the migration.
@@ -231,8 +261,7 @@ module OctridevGithub
       import_url: 'import_url'
     }.freeze
     REQUIRED_FIELDS = %i[id remote_id remote_name email name url import_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :remote_id, :remote_name, :email, :name, :url, :import_url
@@ -264,8 +293,7 @@ module OctridevGithub
       size: 'size'
     }.freeze
     REQUIRED_FIELDS = %i[ref_name path oid size].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :ref_name, :path, :oid, :size

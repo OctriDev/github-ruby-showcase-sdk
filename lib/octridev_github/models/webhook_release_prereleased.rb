@@ -36,9 +36,26 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
                 :url
 
     def initialize(**attributes)
@@ -93,8 +110,18 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[label digest uploader].freeze
 
-    attr_reader :browser_download_url, :content_type, :created_at, :download_count, :id, :label,
-                :node_id, :size, :digest, :updated_at, :uploader, :url
+    attr_reader :browser_download_url,
+                :content_type,
+                :created_at,
+                :download_count,
+                :id,
+                :label,
+                :node_id,
+                :size,
+                :digest,
+                :updated_at,
+                :uploader,
+                :url
     # @return [String] The file name of the asset.
     attr_reader :name
     # @return [WebhookReleasePrereleasedReleaseAssetsItemState] State of the
@@ -152,10 +179,28 @@ module OctridevGithub
     }.freeze
     NULLABLE_FIELDS = %i[email].freeze
 
-    attr_reader :avatar_url, :deleted, :email, :events_url, :followers_url, :following_url, :gists_url,
-                :gravatar_id, :html_url, :id, :login, :name, :node_id, :organizations_url,
-                :received_events_url, :repos_url, :site_admin, :starred_url, :subscriptions_url, :type,
-                :url, :user_view_type
+    attr_reader :avatar_url,
+                :deleted,
+                :email,
+                :events_url,
+                :followers_url,
+                :following_url,
+                :gists_url,
+                :gravatar_id,
+                :html_url,
+                :id,
+                :login,
+                :name,
+                :node_id,
+                :organizations_url,
+                :received_events_url,
+                :repos_url,
+                :site_admin,
+                :starred_url,
+                :subscriptions_url,
+                :type,
+                :url,
+                :user_view_type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -189,11 +234,18 @@ module OctridevGithub
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[plus1 minus1 confused eyes heart hooray laugh rocket total_count url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :plus1, :minus1, :confused, :eyes, :heart, :hooray, :laugh, :rocket, :total_count,
+    attr_reader :plus1,
+                :minus1,
+                :confused,
+                :eyes,
+                :heart,
+                :hooray,
+                :laugh,
+                :rocket,
+                :total_count,
                 :url
 
     def initialize(**attributes)
@@ -267,9 +319,23 @@ module OctridevGithub
       author body created_at name published_at tarball_url updated_at zipball_url
     ].freeze
 
-    attr_reader :assets, :assets_url, :author, :body, :created_at, :discussion_url, :html_url, :id,
-                :name, :node_id, :published_at, :reactions, :tarball_url, :upload_url, :updated_at,
-                :url, :zipball_url
+    attr_reader :assets,
+                :assets_url,
+                :author,
+                :body,
+                :created_at,
+                :discussion_url,
+                :html_url,
+                :id,
+                :name,
+                :node_id,
+                :published_at,
+                :reactions,
+                :tarball_url,
+                :upload_url,
+                :updated_at,
+                :url,
+                :zipball_url
     # @return [Boolean] Whether the release is a draft or published
     attr_reader :draft
     # @return [Boolean] Whether or not the release is immutable.
@@ -400,7 +466,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -410,7 +476,7 @@ module OctridevGithub
     BOT = 'Bot'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['Bot', 'User', 'Organization'].freeze
+    VALUES = %w[Bot User Organization].freeze
     def self.from_value(value)
       value
     end

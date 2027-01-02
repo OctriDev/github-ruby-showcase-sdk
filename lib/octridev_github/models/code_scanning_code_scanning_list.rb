@@ -7,7 +7,7 @@ module OctridevGithub
   module CodeScanningListAlertsForOrgSort
     CREATED = 'created'
     UPDATED = 'updated'
-    VALUES = ['created', 'updated'].freeze
+    VALUES = %w[created updated].freeze
     def self.from_value(value)
       value
     end
@@ -16,7 +16,7 @@ module OctridevGithub
   module CodeScanningListAlertsForRepoSort
     CREATED = 'created'
     UPDATED = 'updated'
-    VALUES = ['created', 'updated'].freeze
+    VALUES = %w[created updated].freeze
     def self.from_value(value)
       value
     end

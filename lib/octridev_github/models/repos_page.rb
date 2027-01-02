@@ -90,7 +90,7 @@ module OctridevGithub
   module PageBuildType
     LEGACY = 'legacy'
     WORKFLOW = 'workflow'
-    VALUES = ['legacy', 'workflow'].freeze
+    VALUES = %w[legacy workflow].freeze
     def self.from_value(value)
       value
     end
@@ -100,7 +100,7 @@ module OctridevGithub
     PENDING = 'pending'
     VERIFIED = 'verified'
     UNVERIFIED = 'unverified'
-    VALUES = ['pending', 'verified', 'unverified'].freeze
+    VALUES = %w[pending verified unverified].freeze
     def self.from_value(value)
       value
     end
@@ -110,7 +110,7 @@ module OctridevGithub
     BUILT = 'built'
     BUILDING = 'building'
     ERRORED = 'errored'
-    VALUES = ['built', 'building', 'errored'].freeze
+    VALUES = %w[built building errored].freeze
     def self.from_value(value)
       value
     end
@@ -121,8 +121,7 @@ module OctridevGithub
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[message].freeze
 
     attr_reader :message
@@ -199,8 +198,7 @@ module OctridevGithub
       status: 'status'
     }.freeze
     REQUIRED_FIELDS = %i[url status].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :url, :status
@@ -232,8 +230,7 @@ module OctridevGithub
       preview_url: 'preview_url'
     }.freeze
     REQUIRED_FIELDS = %i[id status_url page_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Object] The ID of the GitHub Pages deployment. This is the Git SHA

@@ -12,8 +12,7 @@ module OctridevGithub
           alert_recipients: 'alert_recipients'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether alerts are enabled for this budget. Rejected for
@@ -135,8 +134,7 @@ module OctridevGithub
           alert_recipients: 'alert_recipients'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether alerts are enabled for this budget. Ignored for
@@ -225,7 +223,7 @@ module OctridevGithub
         REPOSITORY = 'repository'
         MULTI_USER_CUSTOMER = 'multi_user_customer'
         USER = 'user'
-        VALUES = ['organization', 'repository', 'multi_user_customer', 'user'].freeze
+        VALUES = %w[organization repository multi_user_customer user].freeze
         def self.from_value(value)
           value
         end

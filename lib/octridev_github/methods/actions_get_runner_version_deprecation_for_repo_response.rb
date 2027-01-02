@@ -54,8 +54,7 @@ module OctridevGithub
           work_folder: 'work_folder'
         }.freeze
         REQUIRED_FIELDS = %i[name runner_group_id labels].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the new runner.
@@ -92,8 +91,7 @@ module OctridevGithub
           labels: 'labels'
         }.freeze
         REQUIRED_FIELDS = %i[labels].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The names of the custom labels to add to the
@@ -123,8 +121,7 @@ module OctridevGithub
           labels: 'labels'
         }.freeze
         REQUIRED_FIELDS = %i[labels].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The names of the custom labels to set for the
@@ -151,6 +148,7 @@ module OctridevGithub
 
       class ActionsListWorkflowRunsForRepoResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           workflow_runs: 'workflow_runs'
@@ -190,6 +188,7 @@ module OctridevGithub
 
       class ActionsListWorkflowRunArtifactsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           artifacts: 'artifacts'
@@ -229,6 +228,7 @@ module OctridevGithub
 
       class ActionsListJobsForWorkflowRunAttemptResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           jobs: 'jobs'
@@ -268,6 +268,7 @@ module OctridevGithub
 
       class ActionsListJobsForWorkflowRunResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           jobs: 'jobs'
@@ -350,8 +351,7 @@ module OctridevGithub
           enable_debug_logging: 'enable_debug_logging'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether to enable debug logging for the re-run.
@@ -380,8 +380,7 @@ module OctridevGithub
           enable_debug_logging: 'enable_debug_logging'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether to enable debug logging for the re-run.
@@ -407,6 +406,7 @@ module OctridevGithub
 
       class ActionsListRepoSecretsResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           secrets: 'secrets'
@@ -450,8 +450,7 @@ module OctridevGithub
           key_id: 'key_id'
         }.freeze
         REQUIRED_FIELDS = %i[encrypted_value key_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Value for your secret, encrypted with LibSodium using the
@@ -480,6 +479,7 @@ module OctridevGithub
 
       class ActionsListRepoVariablesResponse
         include ::Enumerable
+
         FIELDS = {
           total_count: 'total_count',
           variables: 'variables'
@@ -523,8 +523,7 @@ module OctridevGithub
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[name value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the variable.
